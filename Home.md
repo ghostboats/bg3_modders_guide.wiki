@@ -1,0 +1,1 @@
+Welcome to the bg3_modders_guide wiki! I was making documentation to make sure I dont have to keep searching for things so I figured I might as well share it with anyone else who might find it useful!
