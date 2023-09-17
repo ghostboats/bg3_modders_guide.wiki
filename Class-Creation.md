@@ -1,5 +1,6 @@
 # Introduction
 Oddly enough, creating a class might be the best thing you can do to first dive into mod creation for baulders gate 3. Im still learning, but it was a helpful way to dive in for a complete novice like me.
+*I will only be covering what I say in the goals. BG3 has a wealth of options when it comes to modding and Larian did a great job making everything fairly modular, in my eyes at least. It would be very valuable to see what you can do by visiting the file insights page as I will only scratch the surface here.
 # Goals (In order, sort of)
 * Cover basic topics for character creation
   * ClassDescriptions.lsx
