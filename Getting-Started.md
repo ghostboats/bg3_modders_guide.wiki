@@ -16,5 +16,18 @@ TLDR: SETUP IMPORTANT, FOLLOW ALONG
 3. Download the bg3 mod manager from https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.9.7. As the name suggests, it will help you manage your mods 👍. The page includes install and setup instructions so I will not include them here, follow them there where they will be up to date.
 4. Download the bg3 modders multitool from https://github.com/ShinyHobo/BG3-Modders-Multitool/releases/tag/v0.11.1. This tool has alot of uses but we will cover them as we need them. Extract files for now.
 5. Download the export tool from https://github.com/Norbyte/lslib/releases. Like the multitool, many uses we will cover later. Just extract files for now.
-6. We should have a few file explorer windows open now:
-1. 1. 
+6. We should have a few file explorer windows open now. Here they are and what to do with them:
+   1. bg3-modders-multitool : Create a shortcut of the bg3-modders-multitool application and move it to bg3-mods folder. Then move the entire bg3-modders-multitool to bg3-mods.
+   2. BG3ModManager_Latest : Create a shortcut of the BG3ModManager application and move it to bg3-mods folder. Then move the entire bg3-modders-multitool to bg3-mods.
+   3. ExportTool-v{whatever version number its on} : Go one directory deep by clicking on ExportTool-v{whatever version number its on}. Create a shortcut of the ConverterApp application and move it to bg3-mods folder. Take the entire folder you are currently in, ExportTool-v{whatever version number its on}, and move it to bg3-mods.
+   4. bg3-mods : Just chilling
+
+*Again, it doesn't need to be like this, it's just how I work with it. If you understand file structures well, do what is comfortable to you.
+
+Here is how they look before I moved everything around:
+![img 1](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/6c8a580d-455a-4013-b6c2-e9c58ec55578)
+
+With all the files/folders moved, the only folder we should need atm is bg3-mods. Here is what it looks like now:
+![img 2](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/009c583a-933c-44e1-b627-88a6e1260569)
+
+
