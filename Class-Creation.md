@@ -121,11 +121,54 @@ Public\Quickster\ClassDescription\ClassDescription.lsx
 You can see that I changed the information in the version tag, i dont think it actually matter but for the sake of clarity you should adjust it to your version information, which is probably just 1's and 0's like mine. Anyways, all the attributes for our class will be within that ClassDescription node. Lets get started with our attributes:
 
 ### attribute id's
-* **BaseHp** : The base health of the class. Your characters class seems to be this plus 1 though FYI?
-  > any integer
-* **CharacterCreationPose** : Self explanatory, typically use a default one unless you plan to make a new pose.
-  > UUID
-* **Description** : Description seen when your class is selected on creation
-  > Handle
-* **Name** : Name of your class
-  > Handle
+* **BaseHp** : While not required, I see very few cases where you will not want to set a base health for your class. Calling it base health feels like a lie. Im assuming all classes are created from a true base class which must have 1 hp because for some reason it adds your BaseHp value plus one to you character when you start the game (NEED TO CONFIRM). We should put some thought into our class so in my case, the class is going to be a high movement speed melee fighter. He should be zipping in and out of fights without worry but if he does get hit it could be lethal to balance such mobility and damage. I will give him 6 hp for now.
+
+* **CharacterCreationPose** : Since we are not creating any new assets in the class creation portion, dont worry about this for now. It basically is for what pose your character does as the name implies. Lets just yoink an existing one from the Shared ClassDescriptions.lsx, which is typically 0f07ec6e-4ef0-434e-9a51-1353260ccff8.
+
+* **Description** : Description seen when your class is selected on character creation menu. This is technically not required I believe but you will get some generic "Missing Text" message or something where you description should be ingame if you dont include this. We will generate a new handle and place it here. If you went through the [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), you already know what to do but for any lazy skippers I will include it once here since im a lazy skipper myself. Hopefully no one skips this part tho... Anyways, lets open up our multitool which has a handy UUID/Handle generator. I would suggest indexing first. In most versions of the tool, we will see something along the lines of "v4 UUID/TranslatedString Handle Generator". In our case, we need a handle, so click the handle checkbox and then click generate. This "hc25377a0g8e44g4645g90c5gee05d6c5e31b" was generated for me. Click it to copy it, then paste it as our value for Description attribute. We have a handle to reference now. I will cover its use later on but click here if you are impatient and want to do things out of order and like to be confused.
+ 
+* **Name** : Like description, the name of your class that we see on character creation screen. We will generate another handle, like for description. I generated heb6d4970g5238g4bb8ga932g9dd4357d61ed.
+
+* **HpPerLevel** : How much health your class will get when they level up. Keeping in mind my class, I give it 4.
+
+* **LearningStrategy** : I am unsure if this is required or what it does, sorry. Leave it as 1 for now.
+
+* **Name** : Name, so Quickster for me.
+
+* **ProgressionTableUUID** : A UUID that references a progression table, which we will make later. For now untick the handle checkbox (last reminder) and generate a UUID. I got b283c957-2267-484a-a6c0-f98479c55e53.
+
+* **SoundClassType** : Might not need, just use another classes. I used Paladin.
+
+* **UUID** : A unique UUID for your class. I generated e7b0f304-da32-410e-9e58-6efea9272673.
+
+Here is how my file looks after doing all the above:
+Public\Quickster\ClassDescription\ClassDescription.lsx
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="1" minor="0" revision="0" build="1"/>
+    <region id="ClassDescriptions">
+        <node id="root">
+            <children>
+                <node id="ClassDescription">
+                    <attribute id="BaseHp" type="int32" value="6"/>
+                    <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
+                    <attribute id="Description" type="TranslatedString" handle="hc25377a0g8e44g4645g90c5gee05d6c5e31b" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="heb6d4970g5238g4bb8ga932g9dd4357d61ed" version="1"/>
+                    <attribute id="HpPerLevel" type="int32" value="4"/>
+                    <attribute id="LearningStrategy" type="uint8" value="1"/>
+                    <attribute id="Name" type="FixedString" value="Quickster"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="6"/>
+                    <attribute id="ProgressionTableUUID" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
+                    <attribute id="SoundClassType" type="FixedString" value="Paladin"/>
+                    <attribute id="UUID" type="guid" value="e7b0f304-da32-410e-9e58-6efea9272673"/>
+            </children>
+        </node>
+    </region>
+</save>
+```
+
+That should be it for now. Remember this is the barebone skeleton of a class just so we can walk around in the world. There are many more ClassDescription attributes we will cover as we make our mod more complex. For now, lets move onto the next file, Progressions.lsx.
+
+## Progressions.lsx
+Navigate to the Progressions folder and open up Progressions.lsx. 
