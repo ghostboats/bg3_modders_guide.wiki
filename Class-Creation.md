@@ -25,5 +25,13 @@ Lets take a look at that Quickster folder we made in [getting started](https://g
 
 *<sub>If you are unsure about how to make the loca or lsx files, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name</sub> 
 
+
 As your mod gets more intricate, you will need to add more folders/files but this should be all we need to get started making a class.
 
+# Creating a basic class
+Creating a class or a mod in general typically involves creating some sort of .lsx file which corresponds to a .lsx (technically it corresponds to another file type i think but lets just say .lsx for simplicity) in one of the .pak files that already exists in the base game. For example, if we were to unpack Shared.pak, we would find a whole bunch of file, one of them being ClassDescriptions.lsx. The ClassDescriptions.lsx we made above will need to match the ClassDescription.lsx, in terms of format(not content). Basically, if something exists in the base game that we want to mimic, we need to create the corresponding file and entry for it. Enough background, lets do it.
+
+
+*<sub>You can either open files individually or just open the whole mod folder. If you wanted to match me so its easier to follow along, I did the latter and opened up my mod folder, Quickster
+### ClassDescription.lsx
+Lets get started with ClassDescription.lsx since its the best jumping off point imo. We will start by opening up our mod folder in visual studio
