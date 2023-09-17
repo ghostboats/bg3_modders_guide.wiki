@@ -11,7 +11,7 @@ Oddly enough, creating a class might be the best thing you can do to first dive 
 # The basics
 *<sub>If you havent taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
 
-Lets take a look at that Quickster folder we made in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started). All of our mod files and folders will go in here. We will cover it when we get to it, but this folder will essentially be packed by our multitool to be used as our mod. As far as im aware, we will only need a few folders to get our mod up and running so lets get started. Lets go folder by folder, and in order if we can since many of the folders we make will have subfolders.
+Lets take a look at that Quickster folder we made in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started). All of our mod files and folders will go in here. We will cover it when we get to it, but this folder will essentially be packed by our multitool to be used as our mod. As far as im aware, we will only need a few folders to get our mod up and running so lets get started. Lets go folder by folder, and in order if we can since many of the folders we make will have subfolders. As your mod gets more intricate, you will need to add more folders/files but the following should be all we need to get started making a class.
 * Localization : Starting off, we can make a folder called Localization inside your mod folder, in my case my folder called Quickster. This folder/subfolder will deal with your ingame text. For example, we will later include our class name and description so it appears as so on the character creation screen.
    * English : Should be the language of your ingame text. If you are reading this, im guessing yours should also be English.
       *Quickster.loca : The actual file that has the text. It is not properly readable so when we do start to add any text, we will be converting this to an xml file which we will cover later. For now, I will just make a loca file with my mod name, Quickster.loca.(Capitalize the first letter)
@@ -25,8 +25,6 @@ Lets take a look at that Quickster folder we made in [getting started](https://g
 
 *<sub>If you are unsure about how to make the loca or lsx files, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name</sub> 
 
-
-As your mod gets more intricate, you will need to add more folders/files but this should be all we need to get started making a class.
 
 # Creating a basic class
 Creating a class or a mod in general typically involves creating some sort of .lsx file which corresponds to a .lsx (technically it corresponds to another file type i think but lets just say .lsx for simplicity) in one of the .pak files that already exists in the base game. For example, if we were to unpack Shared.pak, we would find a whole bunch of file, one of them being ClassDescriptions.lsx. The ClassDescriptions.lsx we made above will need to match the ClassDescription.lsx, in terms of format(not content). Basically, if something exists in the base game that we want to mimic, we need to create the corresponding file and entry for it. Enough background, lets do it.
