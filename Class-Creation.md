@@ -9,4 +9,4 @@ Oddly enough, creating a class might be the best thing you can do to first dive 
 * More coming, lemme catch up with the above first
 
 # The basics
-*<sub>If you havent taken a look at getting started, I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
+*<sub>If you havent taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
