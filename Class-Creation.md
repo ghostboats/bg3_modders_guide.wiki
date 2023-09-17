@@ -14,7 +14,7 @@ Oddly enough, creating a class might be the best thing you can do to first dive 
 Lets take a look at that Quickster folder we made in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started). All of our mod files and folders will go in here. We will cover it when we get to it, but this folder will essentially be packed by our multitool to be used as our mod. As far as im aware, we will only need a few folders to get our mod up and running so lets get started. Lets go folder by folder, and in order if we can since many of the folders we make will have subfolders.
 * Localization : Starting off, we can make a folder called Localization inside your mod folder, in my case my folder called Quickster. This folder/subfolder will deal with your ingame text. For example, we will later include our class name and description so it appears as so on the character creation screen.
    * English : Should be the language of your ingame text. If you are reading this, im guessing yours should also be English.
-      *Quickster.loca : The actual file that has the text. It is not properly readable so when we do start to add any text, we will be converting this to an xml file which we will cover later. For now, I will just make a loca file with my mod name, Quickster.loca. If you are unsure about how to make the loca file, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name (Capitalize the first letter)
+      *Quickster.loca : The actual file that has the text. It is not properly readable so when we do start to add any text, we will be converting this to an xml file which we will cover later. For now, I will just make a loca file with my mod name, Quickster.loca.(Capitalize the first letter)
 * Mods : Not fully sure what else this will house aside from meta.lsx. Maybe it is not required 
 * Public : The bulk of the work we do will be in this folder and its subfolders.
    * Quickster : This folder name should be the name of your mod. (Capitalize the first letter)
@@ -22,6 +22,7 @@ Lets take a look at that Quickster folder we made in [getting started](https://g
          * ClassDescription.lsx : Where we will add the base information about our new class
       *  Progressions : Will house your class progression information files
          * Progressions.lsx : Where you will create your progression table for your class
+*<sub>If you are unsure about how to make the loca file, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name</sub> 
 
 As your mod gets more intricate, you will need to add more folders/files but this should be all we need to get started making a class.
 
