@@ -30,5 +30,5 @@ Here is how they look before I moved everything around/made Quickster:
 With all the files/folders moved, the only folder we should need atm is bg3-mods. Here is what it looks like now:
 ![img 2](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/0c6119b4-2f0a-4b3b-a9e5-85ec7c9fd9b1)
 
-Great, I think we are ready to go. Jump over to [class creation](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation) to start modding 👍 
+Great, I think we are ready to go. Jump over to [class creation](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation) to start modding. Remember to check out file insights to understand what sort of options you have when messing around with your files. Good luck, you got this👍 
 
