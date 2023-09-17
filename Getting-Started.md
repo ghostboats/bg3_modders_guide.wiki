@@ -37,3 +37,5 @@ This isnt that important but something I did to help speed things up. Use your q
 
 Great, I think we are ready to go. Jump over to [class creation](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation) to start modding. Remember to check out file insights to understand what sort of options you have when messing around with your files. Good luck, you got this👍 
 
+# Learn About/Prepare Your Tools
+TODO
