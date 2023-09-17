@@ -102,7 +102,8 @@ Lets get started with ClassDescription.lsx since its the best jumping off point 
 <sub>Note the "..." to indicate more lines after. I have chosen to show just this first class and subclass entry for an example.</sub>
 
 As I said before, we are only going to concern ourself with the most basic stuff to make a class here. As you may have guessed from looking, classes are organized between opening and closing child tags. Each child block houses a class or subclass. In our example we have our base class, Berserker, and right below it is its subclass entry. Lets start by copying the general format we see above, essentially only taking the tags of the xml:
-Public\Quickster\ClassDescription\ClassDescription.lsx:
+
+**Public\Quickster\ClassDescription\ClassDescription.lsx**
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
