@@ -31,7 +31,7 @@ Creating a class or a mod in general typically involves creating some sort of .l
 
 
 *<sub>You can either open files individually or just open the whole folder we created on the desktop (bg3_mods) in getting started. If you wanted to match me so its easier to follow along, I did the latter and opened up the folder bg_mods.
-### ClassDescription.lsx
+## ClassDescription.lsx
 Lets get started with ClassDescription.lsx since its the best jumping off point imo. We will start by opening up our mod folder in visual studio and navigating to the ClassDescription.lsx file we created. Lets take a look at a entry in the Shared.pak ClassDescription file for reference on how to start our ClassDescription.lsx:
 ```<?xml version="1.0" encoding="UTF-8"?>
 <save>
@@ -103,7 +103,8 @@ Lets get started with ClassDescription.lsx since its the best jumping off point 
 
 As I said before, we are only going to concern ourself with the most basic stuff to make a class here. As you may have guessed from looking, classes are organized between opening and closing child tags. Each child block houses a class or subclass. In our example we have our base class, Berserker, and right below it is its subclass entry. Lets start by copying the general format we see above, essentially only taking the tags of the xml:
 
-**Public\Quickster\ClassDescription\ClassDescription.lsx**
+                               
+<div dir="rtl">**Public\Quickster\ClassDescription\ClassDescription.lsx**</div>
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
@@ -119,4 +120,12 @@ As I said before, we are only going to concern ourself with the most basic stuff
 ```
 You can see that I changed the information in the version tag, i dont think it actually matter but for the sake of clarity you should adjust it to your version information, which is probably just 1's and 0's like mine. Anyways, all the attributes for our class will be within that ClassDescription node. Lets get started with our attributes:
 
-<attribute id="BaseHp" type="int32" value=""/>
+### attribute id's
+* **BaseHp** : The base health of the class. Your characters class seems to be this plus 1 though FYI?
+  > any integer
+* **CharacterCreationPose** : Self explanatory, typically use a default one unless you plan to make a new pose.
+  > UUID
+* **Description** : Description seen when your class is selected on creation
+  > Handle
+* **Name** : Name of your class
+  > Handle
