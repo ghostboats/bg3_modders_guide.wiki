@@ -23,7 +23,7 @@ Lets take a look at that Quickster folder we made in [getting started](https://g
       *  Progressions : Will house your class progression information files
          * Progressions.lsx : Where you will create your progression table for your class
 
-*<sub>If you are unsure about how to make the loca file, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name</sub> 
+*<sub>If you are unsure about how to make the loca or lsx files, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name</sub> 
 
 As your mod gets more intricate, you will need to add more folders/files but this should be all we need to get started making a class.
 
