@@ -143,6 +143,7 @@ You can see that I changed the information in the version tag, i dont think it a
 * **UUID** : A unique UUID for your class. I generated e7b0f304-da32-410e-9e58-6efea9272673.
 
 Here is how my file looks after doing all the above:
+
 Public\Quickster\ClassDescription\ClassDescription.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -243,3 +244,26 @@ Public\Quickster\Progressions\Progressions.lsx
     </region>
 </save>
 ```
+
+
+
+Here is how my file looks after doing all the above:
+
+Public\Quickster\Progressions\Progressions.lsx
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="1" minor="0" revision="1" build="1"/>
+    <region id="Progressions">
+        <node id="root">
+            <children>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="1"/>
+                    <attribute id="Name" type="LSString" value="Quickster"/>
+                    <attribute id="ProgressionType" type="uint8" value="0"/>
+                    <attribute id="TableUUID" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
+                    <attribute id="UUID" type="guid" value="cfc536d4-10fa-4342-a447-dd952f4a6df7"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
