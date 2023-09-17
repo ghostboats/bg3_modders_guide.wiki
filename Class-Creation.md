@@ -111,8 +111,10 @@ As I said before, we are only going to concern ourself with the most basic stuff
     <region id="ClassDescriptions">
         <node id="root">
             <children>
+                <node id="ClassDescription">
             </children>
         </node>
     </region>
 </save>
 ```
+You can see that I changed the information in the version tag, i dont think it actually matter but for the sake of clarity you should adjust it to your version information, which is probably just 1's and 0's like mine. Anyways, all the attributes for our class will be within that ClassDescription node. Lets get started with our attributes:
