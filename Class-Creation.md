@@ -10,3 +10,5 @@ Oddly enough, creating a class might be the best thing you can do to first dive 
 
 # The basics
 *<sub>If you havent taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
+
+Lets take a look at that Quickster folder we made in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started). All of our mod files and folders will go in here. We will cover it when we get to it, but this folder will essentially be packed by our multitool to be used as our mod. We could take a look at the 
