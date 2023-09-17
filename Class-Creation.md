@@ -250,6 +250,7 @@ Public\Quickster\Progressions\Progressions.lsx
 Here is how my file looks after doing all the above:
 
 Public\Quickster\Progressions\Progressions.lsx
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
     <version major="1" minor="0" revision="1" build="1"/>
@@ -267,3 +268,30 @@ Public\Quickster\Progressions\Progressions.lsx
         </node>
     </region>
 </save>
+```
+
+## AbilityDistributionPreset.lsx
+The last file we need to touch. The AbilityDistributionPreset file is mean to set up your classes starting ability points. Lets grab a entry in the game data that we can copy and paste to our AbilityDistributionPreset.lsx. The entry is pretty self explantory, just set the ability points how you want for your class. I set mine below. Remember the classUUID we generated before in ClassDescriptions.lsx? Make sure to put that for your ClassUUID here as well as generate another UUID for this AbilityDistributionPreset (less detail on repetitive stuff as we go along since im assuming you are following this guide from the beginning). 
+Public\Quickster\AbilityDistributionPreset\AbilityDistributionPreset.lsx
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="1" minor="0" revision="1" build="1"/>
+    <region id="AbilityDistributionPresets">
+        <node id="root">
+            <children>
+                <node id="AbilityDistributionPreset">
+                    <attribute id="Charisma" type="int32" value="10"/>
+                    <attribute id="ClassUUID" type="guid" value="e7b0f304-da32-410e-9e58-6efea9272673"/>
+                    <attribute id="Constitution" type="int32" value="12"/>
+                    <attribute id="Dexterity" type="int32" value="15"/>
+                    <attribute id="Intelligence" type="int32" value="14"/>
+                    <attribute id="Strength" type="int32" value="8"/>
+                    <attribute id="UUID" type="guid" value="cfb21b13-3ac5-4c9d-9dea-2657a88747ed"/>
+                    <attribute id="Wisdom" type="int32" value="13"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
+```
