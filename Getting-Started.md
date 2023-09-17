@@ -20,14 +20,15 @@ TLDR: SETUP IMPORTANT, FOLLOW ALONG
    1. bg3-modders-multitool : Create a shortcut of the bg3-modders-multitool application and move it to bg3-mods folder. Then move the entire bg3-modders-multitool to bg3-mods.
    2. BG3ModManager_Latest : Create a shortcut of the BG3ModManager application and move it to bg3-mods folder. Then move the entire bg3-modders-multitool to bg3-mods.
    3. ExportTool-v{whatever version number its on} : Go one directory deep by clicking on ExportTool-v{whatever version number its on}. Create a shortcut of the ConverterApp application and move it to bg3-mods folder. Take the entire folder you are currently in, ExportTool-v{whatever version number its on}, and move it to bg3-mods.
-   4. bg3-mods : Just chilling
+   4. bg3-mods : Create a folder that has the name of your mod. As I mentioned above, the example we will be doing later will be for creating a class called Quickster, so I will be naming my folder Quickster.
 
 *Again, it doesn't need to be like this, it's just how I work with it. If you understand file structures well, do what is comfortable to you.
 
-Here is how they look before I moved everything around:
+Here is how they look before I moved everything around/made Quickster:
 ![img 1](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/6c8a580d-455a-4013-b6c2-e9c58ec55578)
 
 With all the files/folders moved, the only folder we should need atm is bg3-mods. Here is what it looks like now:
-![img 2](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/009c583a-933c-44e1-b627-88a6e1260569)
+![img 2](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/0c6119b4-2f0a-4b3b-a9e5-85ec7c9fd9b1)
+
 
 
