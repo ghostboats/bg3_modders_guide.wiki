@@ -22,6 +22,8 @@ Lets take a look at that Quickster folder we made in [getting started](https://g
          * ClassDescription.lsx : Where we will add the base information about our new class
       *  Progressions : Will house your class progression information files
          * Progressions.lsx : Where you will create your progression table for your class
+      *  CharacterCreationPresets : House your ability points presets
+         * AbilityDistributionPreset.lsx : Where you set the starting ability points for your class
 
 *<sub>If you are unsure about how to make the loca or lsx files, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name</sub> 
 
@@ -272,7 +274,7 @@ Public\Quickster\Progressions\Progressions.lsx
 
 ## AbilityDistributionPreset.lsx
 The last file we need to touch. The AbilityDistributionPreset file is mean to set up your classes starting ability points. Lets grab a entry in the game data that we can copy and paste to our AbilityDistributionPreset.lsx. The entry is pretty self explantory, just set the ability points how you want for your class. I set mine below. Remember the classUUID we generated before in ClassDescriptions.lsx? Make sure to put that for your ClassUUID here as well as generate another UUID for this AbilityDistributionPreset (less detail on repetitive stuff as we go along since im assuming you are following this guide from the beginning). 
-Public\Quickster\AbilityDistributionPreset\AbilityDistributionPreset.lsx
+Public\Quickster\CharacterCreationPresets\AbilityDistributionPreset.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
