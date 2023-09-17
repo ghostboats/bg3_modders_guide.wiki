@@ -105,7 +105,7 @@ As I said before, we are only going to concern ourself with the most basic stuff
 
                                
 
-<div style="text-align: right">**Public\Quickster\ClassDescription\ClassDescription.lsx**</div>
+<div dir="rtl">**Public\Quickster\ClassDescription\ClassDescription.lsx**</div>
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
