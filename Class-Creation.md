@@ -7,4 +7,5 @@ Oddly enough, creating a class might be the best thing you can do to first dive 
 * Create the most basic yet playable class possible
 * Selectors
   *add different relevent selectors stuff here
-* Create a subclass
+* Create two subclasses
+* More coming, lemme catch up with the above first
