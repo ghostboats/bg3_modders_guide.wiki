@@ -11,7 +11,7 @@ Oddly enough, creating a class might be the best thing you can do to first dive 
 # The basics
 *<sub>If you havent taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
 
-Lets take a look at that Quickster folder we made in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started). All of our mod files and folders will go in here. We will cover it when we get to it, but this folder will essentially be packed by our multitool to be used as our mod. As far as im aware, we will only need a few folders and files to get our mod up and running. The bulk of the files we will deal with are .lsx files which are basiaclly xml files. As your mod gets more intricate, you will need to add more folders/files but the following should be all we need to get started making a class.
+Lets take a look at that Quickster folder we made in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started). All of our mod files and folders will go in here. We will cover it when we get to it, but this folder will essentially be packed by our multitool to be used as our mod. As far as im aware, we will only need a few folders and files to get our mod up and running. The bulk of the files we will deal with are .lsx files which are basically xml files. As your mod gets more intricate, you will need to add more folders/files but the following should be all we need to get started making a class. Please make the following folders, subfolders, and files. Note the indentation on entries to indicate the file tree structure, ie. Localization folder has the English folder in it and so forth.
 * Localization : Starting off, we can make a folder called Localization inside your mod folder, in my case my folder called Quickster. This folder/subfolder will deal with your ingame text. For example, we will later include our class name and description so it appears as so on the character creation screen.
    * English : Should be the language of your ingame text. If you are reading this, im guessing yours should also be English.
       *Quickster.loca : The actual file that has the text. It is not properly readable so when we do start to add any text, we will be converting this to an xml file which we will cover later. For now, I will just make a loca file with my mod name, Quickster.loca.(Capitalize the first letter)
@@ -32,7 +32,7 @@ Creating a class or a mod in general typically involves creating some sort of .l
 
 *<sub>You can either open files individually or just open the whole folder we created on the desktop (bg3_mods) in getting started. If you wanted to match me so its easier to follow along, I did the latter and opened up the folder bg_mods.
 ### ClassDescription.lsx
-Lets get started with ClassDescription.lsx since its the best jumping off point imo. We will start by opening up our mod folder in visual studio and navigating to the ClassDescription.lsx file we created. Lets take a look at a entry in the Shared.pak ClassDescription file for reference on how to start:
+Lets get started with ClassDescription.lsx since its the best jumping off point imo. We will start by opening up our mod folder in visual studio and navigating to the ClassDescription.lsx file we created. Lets take a look at a entry in the Shared.pak ClassDescription file for reference on how to start our ClassDescription.lsx:
 ```<?xml version="1.0" encoding="UTF-8"?>
 <save>
     <version major="4" minor="0" revision="9" build="314"/>
@@ -99,5 +99,19 @@ Lets get started with ClassDescription.lsx since its the best jumping off point 
     </region>
 </save>
 ```
-As I said before, we are only going to concern ourself with the most basic stuff to make a class here, so lets copy the general format we see above, essentially only taking the tags of the xml:
-/ClassDescription.lsx
+<sub>Note the "..." to indicate more lines after. I have chosen to show just this first class and subclass entry for an example.</sub>
+
+As I said before, we are only going to concern ourself with the most basic stuff to make a class here. As you may have guessed from looking, classes are organized between opening and closing child tags. Each child block houses a class or subclass. In our example we have our base class, Berserker, and right below it is its subclass entry. Lets start by copying the general format we see above, essentially only taking the tags of the xml:
+Public\Quickster\ClassDescription\ClassDescription.lsx:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="1" minor="0" revision="0" build="1"/>
+    <region id="ClassDescriptions">
+        <node id="root">
+            <children>
+            </children>
+        </node>
+    </region>
+</save>
+```
