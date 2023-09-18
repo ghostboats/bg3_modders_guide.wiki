@@ -288,6 +288,7 @@ Public\Quickster\Progressions\Progressions.lsx
 
 ## AbilityDistributionPreset.lsx
 The last file we need to touch. The AbilityDistributionPreset file is mean to set up your classes starting ability points. Lets grab a entry in the game data that we can copy and paste to our AbilityDistributionPreset.lsx. The entry is pretty self explantory, just set the ability points how you want for your class. I set mine below. Remember the classUUID we generated before in ClassDescriptions.lsx? Make sure to put that for your ClassUUID here as well as generate another UUID for this AbilityDistributionPreset (less detail on repetitive stuff as we go along since im assuming you are following this guide from the beginning). 
+
 Public\Quickster\CharacterCreationPresets\AbilityDistributionPreset.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
