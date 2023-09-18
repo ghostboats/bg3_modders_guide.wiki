@@ -15,7 +15,7 @@ Lets take a look at that Quickster folder we made in [getting started](https://g
 * Localization : Starting off, we can make a folder called Localization inside your mod folder, in my case my folder called Quickster. This folder/subfolder will deal with your ingame text. For example, we will later include our class name and description so it appears as so on the character creation screen.
    * English : Should be the language of your ingame text. If you are reading this, im guessing yours should also be English.
       *Quickster.loca : The actual file that has the text. It is not properly readable so when we do start to add any text, we will be converting this to an xml file which we will cover later. For now, I will just make a loca file with my mod name, Quickster.loca.(Capitalize the first letter)
-* Mods : Not fully sure what else this will house aside from meta.lsx. Maybe it is not required 
+* Mods : This will let the multitool know the folder it is housed in is a unpacked mod. WHen you pack your mod, a new folder will appear here with you mod name and inside it, a meta.lsx. This is very important and we may need to make some changes to it if your mod isnt working right away.
 * Public : The bulk of the work we do will be in this folder and its subfolders.
    * Quickster : This folder name should be the name of your mod. (Capitalize the first letter)
       * ClassDescriptions : Will house your ClassDescriptions.lsx
@@ -110,7 +110,7 @@ Public\Quickster\ClassDescription\ClassDescription.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
-    <version major="1" minor="0" revision="0" build="1"/>
+  <version major="4" minor="0" revision="9" build="328"/>
     <region id="ClassDescriptions">
         <node id="root">
             <children>
@@ -121,7 +121,7 @@ Public\Quickster\ClassDescription\ClassDescription.lsx
     </region>
 </save>
 ```
-You can see that I changed the information in the version tag, i dont think it actually matter but for the sake of clarity you should adjust it to your version information, which is probably just 1's and 0's like mine. Anyways, all the attributes for our class will be within that ClassDescription node. Lets get started with our attributes:
+The version major number and revision need to be up to date, maybe build to? I think it has to match the same fields in your meta.lsx. Anyways, all the attributes for our class will be within that ClassDescription node. Lets get started with our attributes:
 
 ### attribute id's
 * **BaseHp** : While not required, I see very few cases where you will not want to set a base health for your class. Calling it base health feels like a lie. Im assuming all classes are created from a true base class which must have 1 hp because for some reason it adds your BaseHp value plus one to you character when you start the game (NEED TO CONFIRM). We should put some thought into our class so in my case, the class is going to be a high movement speed melee fighter. He should be zipping in and out of fights without worry but if he does get hit it could be lethal to balance such mobility and damage. I will give him 6 hp for now.
@@ -154,7 +154,7 @@ Public\Quickster\ClassDescription\ClassDescription.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
-    <version major="1" minor="0" revision="0" build="1"/>
+    <version major="4" minor="0" revision="9" build="314"/>
     <region id="ClassDescriptions">
         <node id="root">
             <children>
@@ -240,7 +240,7 @@ Public\Quickster\Progressions\Progressions.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
-    <version major="1" minor="0" revision="1" build="1"/>
+    <version major="4" minor="0" revision="9" build="328"/>
     <region id="Progressions">
         <node id="root">
             <children>
@@ -260,7 +260,7 @@ Public\Quickster\Progressions\Progressions.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
-    <version major="1" minor="0" revision="1" build="1"/>
+    <version major="4" minor="0" revision="9" build="328"/>
     <region id="Progressions">
         <node id="root">
             <children>
@@ -283,7 +283,7 @@ Public\Quickster\CharacterCreationPresets\AbilityDistributionPreset.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
-    <version major="1" minor="0" revision="1" build="1"/>
+    <version major="4" minor="0" revision="9" build="307"/>
     <region id="AbilityDistributionPresets">
         <node id="root">
             <children>
