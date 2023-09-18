@@ -1,5 +1,5 @@
 # Introduction
-This guide is intended to help you create a class mod from start to finish alongside me. It may be slow at times but its built that way since im slow :) Oddly enough, creating a class might be the best thing you can do to first dive into mod creation for baulders gate 3. Im still learning, but it was a helpful way to start for a complete novice like me. I will only be covering what I say in the goals since this is to help people get started with class creation. BG3 has a wealth of options when it comes to modding and Larian did a great job making everything fairly modular, in my eyes at least. It would be very valuable to see what you can do by visiting the [file insights page](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights) as I will only scratch the surface here.
+This guide is intended to help you create a class mod from start to finish alongside me. It may be slow at times but it's built that way since I'm slow :) Oddly enough, creating a class might be the best thing you can do to first dive into mod creation for baulders gate 3. I'm still learning, but it was a helpful way to start for a complete novice like me. I will only be covering what I say in the goals since this is to help people get started with class creation. BG3 has a wealth of options when it comes to modding and Larian did a great job making everything fairly modular, in my eyes at least. It would be very valuable to see what you can do by visiting the [file insights page](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights) as I will only scratch the surface here.
 # Goals
 * Cover basic topics for character creation
 * Create the most basic yet playable class possible
@@ -13,8 +13,8 @@ This guide is intended to help you create a class mod from start to finish along
 *<sub>If you havent taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
 
 Lets take a look at that Quickster folder we made in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started). All of our mod files and folders will go in here. We will cover it when we get to it, but this folder will essentially be packed by our multitool to be used as our mod. As far as im aware, we will only need a few folders and files to get our mod up and running. The bulk of the files we will deal with are .lsx files which are basically xml files. As your mod gets more intricate, you will need to add more folders/files but the following should be all we need to get started making a class. Please make the following folders, subfolders, and files. Note the indentation on entries to indicate the file tree structure, ie. Localization folder has the English folder in it and so forth.
-* Localization : Starting off, we can make a folder called Localization inside your mod folder, in my case my folder called Quickster. This folder/subfolder will deal with your ingame text. For example, we will later include our class name and description so it appears as so on the character creation screen.
-   * English : Should be the language of your ingame text. If you are reading this, im guessing yours should also be English.
+* Localization : Starting off, we can make a folder called Localization inside your mod folder, in my case my folder called Quickster. This folder/subfolder will deal with your ingame text. For example, we will later include our class name and description, so it appears as so on the character creation screen.
+   * English : Should be the language of your ingame text. If you are reading this, I'm guessing yours should also be English.
       *Quickster.loca : The actual file that has the text. It is not properly readable so when we do start to add any text, we will be converting this to an xml file which we will cover later. For now, I will just make a loca file with my mod name, Quickster.loca.(Capitalize the first letter)
 * Mods : This will let the multitool know the folder it is housed in is an unpacked mod. When you pack your mod, a new folder will appear here with your mod name and inside it, a meta.lsx. This is very important, and we may need to make some changes to it if your mod isn't working right away when we load up the game.
 * Public : The bulk of the work we do will be in this folder and its subfolders.
@@ -30,7 +30,7 @@ Lets take a look at that Quickster folder we made in [getting started](https://g
 
 
 # Creating a basic class
-Creating a class or a mod in general typically involves creating some sort of .lsx file which corresponds to a .lsx (technically it corresponds to another file type i think but lets just say .lsx for simplicity) in one of the .pak files that already exists in the base game. For example, if we were to unpack Shared.pak, we would find a whole bunch of files, one of them being ClassDescriptions.lsx. The ClassDescriptions.lsx we made above will need to match the ClassDescription.lsx, in terms of format(not content). Basically, if something exists in the base game that we want to mimic, we need to create the corresponding file and entry for it. Enough background, lets do it.
+Creating a class or a mod in general typically involves creating some sort of .lsx file which corresponds to a .lsx (technically it corresponds to another file type I think but lets just say .lsx for simplicity) in one of the .pak files that already exists in the base game. For example, if we were to unpack Shared.pak, we would find a whole bunch of files, one of them being ClassDescriptions.lsx. The ClassDescriptions.lsx we made above will need to match the ClassDescription.lsx, in terms of format (not content). Basically, if something exists in the base game that we want to mimic, we need to create the corresponding file and entry for it. Enough background, let's do it.
 
 
 *<sub>You can either open files individually or just open the whole folder we created on the desktop (bg3_mods) in getting started. If you wanted to match me so its easier to follow along, I did the latter and opened up the folder bg_mods.
@@ -104,7 +104,7 @@ Lets get started with ClassDescription.lsx since its the best jumping off point 
 ```
 <sub>Note the "..." to indicate more lines after. I have chosen to show just this first class and subclass entry for an example.</sub>
 
-As I said before, we are only going to concern ourself with the most basic stuff to make a class here. As you may have guessed from looking, classes are organized between opening and closing child tags. Each child block houses a class or subclass. In our example we have our base class, Berserker, and right below it is its subclass entry. Lets start by copying the general format we see above, essentially only taking the tags of the xml:
+As I said before, we are only going to concern ourselves with the most basic stuff to make a class here. As you may have guessed from looking, classes are organized between opening and closing child tags. Each child block houses a class or subclass. In our example we have our base class, Berserker, and right below it is its subclass entry. Let's start by copying the general format we see above, essentially only taking the tags of the xml:
 
                                
 Public\Quickster\ClassDescription\ClassDescription.lsx
@@ -122,14 +122,14 @@ Public\Quickster\ClassDescription\ClassDescription.lsx
     </region>
 </save>
 ```
-The version major number and revision need to be up to date, maybe build to? I think it has to match the same fields in your meta.lsx. Anyways, all the attributes for our class will be within that ClassDescription node. Lets get started with our attributes:
+The version major number and revision need to be up to date, maybe build to? I think it has to match the same fields in your meta.lsx. Anyways, all the attributes for our class will be within that ClassDescription node. Let's get started with our attributes:
 
 ### attribute id's
 * **BaseHp** : While not required, I see very few cases where you will not want to set a base health for your class. Calling it base health feels like a lie. Im assuming all classes are created from a true base class which must have 1 hp because for some reason it adds your BaseHp value plus one to you character when you start the game (NEED TO CONFIRM). We should put some thought into our class so in my case, the class is going to be a high movement speed melee fighter. He should be zipping in and out of fights without worry but if he does get hit it could be lethal to balance such mobility and damage. I will give him 6 hp for now.
 
-* **CharacterCreationPose** : Since we are not creating any new assets in the class creation portion, dont worry about this for now. It basically is for what pose your character does as the name implies. Lets just yoink an existing one from the Shared ClassDescriptions.lsx, which is typically 0f07ec6e-4ef0-434e-9a51-1353260ccff8.
+* **CharacterCreationPose** : Since we are not creating any new assets in the class creation portion, don't worry about this for now. It basically is for what pose your character does as the name implies. Let's just yoink an existing one from the Shared ClassDescriptions.lsx, which is typically 0f07ec6e-4ef0-434e-9a51-1353260ccff8.
 
-* **Description** : Description seen when your class is selected on character creation menu. This is technically not required I believe but you will get some generic "Missing Text" message or something where you description should be ingame if you dont include this. We will generate a new handle and place it here. If you went through the [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started)(TODO, I GOT LAZY), you already know what to do but for any lazy skippers I will include it once here since im a lazy skipper myself. Hopefully no one skips this part tho... Anyways, lets open up our multitool which has a handy UUID/Handle generator. I would suggest indexing first. In most versions of the tool, we will see something along the lines of "v4 UUID/TranslatedString Handle Generator". In our case, we need a handle, so click the handle checkbox and then click generate. This "hc25377a0g8e44g4645g90c5gee05d6c5e31b" was generated for me. Click it to copy it, then paste it as our value for Description attribute. We have a handle to reference now. I will cover its use later on but click here if you are impatient and want to do things out of order and like to be confused.
+* **Description** : Description seen when your class is selected on character creation menu. This is technically not required I believe but you will get some generic "Missing Text" message or something where you description should be ingame if you don't include this. We will generate a new handle and place it here. If you went through the [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started)(TODO, I GOT LAZY), you already know what to do but for any lazy skippers I will include it once here since im a lazy skipper myself. Hopefully no one skips this part tho... Anyways, lets open up our multitool which has a handy UUID/Handle generator. I would suggest indexing first. In most versions of the tool, we will see something along the lines of "v4 UUID/TranslatedString Handle Generator". In our case, we need a handle, so click the handle checkbox and then click generate. This "hc25377a0g8e44g4645g90c5gee05d6c5e31b" was generated for me. Click it to copy it, then paste it as our value for Description attribute. We have a handle to reference now. I will cover its use later on but click here if you are impatient and want to do things out of order and like to be confused.
  
 * **Name** : Like description, the name of your class that we see on character creation screen. We will generate another handle, like for description. I generated heb6d4970g5238g4bb8ga932g9dd4357d61ed.
 
@@ -143,7 +143,7 @@ The version major number and revision need to be up to date, maybe build to? I t
 
 * **ProgressionTableUUID** : A UUID that references a progression table, which we will make later. For now untick the handle checkbox (last reminder) and generate a UUID. I got b283c957-2267-484a-a6c0-f98479c55e53.
 
-* **SoundClassType** : Might not need, just use another classes. I used Paladin.
+* **SoundClassType** : Might not need, just use another class's SoundClassType for now. I used Paladin.
 
 * **SpellCastingAbility** : Like PrimaryAbility but for spell scaling.
 
@@ -288,7 +288,7 @@ Public\Quickster\Progressions\Progressions.lsx
 ```
 
 ## AbilityDistributionPreset.lsx
-The last file we need to touch. The AbilityDistributionPreset file is mean to set up your classes starting ability points. Lets grab a entry in the game data that we can copy and paste to our AbilityDistributionPreset.lsx. The entry is pretty self explantory, just set the ability points how you want for your class. I set mine below. Remember the classUUID we generated before in ClassDescriptions.lsx? Make sure to put that for your ClassUUID here as well as generate another UUID for this AbilityDistributionPreset (less detail on repetitive stuff as we go along since im assuming you are following this guide from the beginning). 
+The last file we need to touch. The AbilityDistributionPreset file is meant to set up your classes starting ability points. Let's grab an entry in the game data that we can copy and paste to our AbilityDistributionPreset.lsx. The entry is pretty self explanatory, just set the ability points how you want for your class. I set mine below. Remember the classUUID we generated before in ClassDescriptions.lsx? Make sure to put that for your ClassUUID here as well as generate another UUID for this AbilityDistributionPreset (less detail on repetitive stuff as we go along since I'm assuming you are following this guide from the beginning). 
 
 Public\Quickster\CharacterCreationPresets\AbilityDistributionPreset.lsx
 ```
