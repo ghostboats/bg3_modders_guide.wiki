@@ -234,7 +234,7 @@ Navigate to the Progressions folder and open up Progressions.lsx. Lets look at t
 </save>
 ```
 
-The Progressions.lsx is a bit more intimidating imo but nothing you cant handle superstar 👍 Progression tables are used to basically give your class whatever things (passives, subclass selection, spell slots, etc) it needs when it levels up, or progresses. It will make more sense when we get more complex with it. Lets trim the fat again. Here is what we want to start with:
+The Progressions.lsx is a bit more intimidating imo but nothing you cant handle superstar 👍 Progression tables are used to basically give your class whatever things (passives, subclass selection, spell slots, etc) it needs when it levels up, or progresses. While you dont need to add any of these things, you class does require a level 1 progression to make it past the character creation page since its basically a level 1 level up menu. It will make more sense when we get more complex with it. Lets trim the fat again. Here is what we want to start with:
 
 Public\Quickster\Progressions\Progressions.lsx
 ```
@@ -252,7 +252,16 @@ Public\Quickster\Progressions\Progressions.lsx
 </save>
 ```
 
+### attribute id's
+* **Level** : The level for this progression. Another way to say what happens to your class when they reach a certain level. Class creation is basically level, we put 1 here.
+ 
+* **Name** : The name of your class. I put Quickster.
 
+* **ProgressionType** : There are 3 different progression types the game will look for. Class Progression = 0, 1 = Subclass Progression, and 2 = Race Progression. We are only making a class for now, so I put 0.
+
+* **TableUUID** : Remember the ProgressionTableUUID we generated in our ClassDescriptions.lsx? Here is where we put it. Since progressions happen each level, a progression table encompasses all progressions for all levels. Each unique progression from 1-5 combine together to make a progression table. The UUID i generated before was b283c957-2267-484a-a6c0-f98479c55e53 so I will use that.
+
+* **UUID** : A unique UUID for your progression. I generated cfc536d4-10fa-4342-a447-dd952f4a6df7.
 
 Here is how my file looks after doing all the above:
 
