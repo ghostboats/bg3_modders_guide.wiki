@@ -138,9 +138,13 @@ You can see that I changed the information in the version tag, i dont think it a
 
 * **Name** : Name, so Quickster for me.
 
+* **PrimaryAbility** : What you scale off of. 1 = dex, 2 = str, 3 = con, 4 = int, 5 = wis, 6 = chr
+
 * **ProgressionTableUUID** : A UUID that references a progression table, which we will make later. For now untick the handle checkbox (last reminder) and generate a UUID. I got b283c957-2267-484a-a6c0-f98479c55e53.
 
 * **SoundClassType** : Might not need, just use another classes. I used Paladin.
+
+* **SpellCastingAbility** : Like PrimaryAbility but for spell scaling.
 
 * **UUID** : A unique UUID for your class. I generated e7b0f304-da32-410e-9e58-6efea9272673.
 
@@ -165,6 +169,7 @@ Public\Quickster\ClassDescription\ClassDescription.lsx
                     <attribute id="PrimaryAbility" type="uint8" value="6"/>
                     <attribute id="ProgressionTableUUID" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
                     <attribute id="SoundClassType" type="FixedString" value="Paladin"/>
+                    <attribute id="SpellCastingAbility" type="uint8" value="2"/>
                     <attribute id="UUID" type="guid" value="e7b0f304-da32-410e-9e58-6efea9272673"/>
                 </node>
             </children>
