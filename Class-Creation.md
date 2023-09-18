@@ -3,8 +3,8 @@ This guide is intended to help you create a class mod from start to finish along
 # Goals
 * Cover basic topics for character creation
 * Create the most basic yet playable class possible
-* Selectors
-  *add different relevent selectors stuff here
+* Cover Selectors
+* Cover boosts and PassivesAdded/Removed
 * Create two subclasses
 * More coming, lemme catch up with the above first
 
