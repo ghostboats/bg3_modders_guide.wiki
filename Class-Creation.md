@@ -3,6 +3,7 @@ This guide is intended to help you create a class mod from start to finish along
 # Goals
 * Cover basic topics for character creation
 * Create the most basic yet playable class possible
+* Add class skills and bonus ability points
 * Cover Selectors
 * Cover Boosts and PassivesAdded/Removed
 * Create two subclasses
@@ -319,3 +320,6 @@ Almost ready to start running around as your new class. First lets pack up our f
 <sub>Your mod fixer should also be there, like in the image<sub>
 
 Lets open up our BGModManager application. If you don't see your mod name at all (it should be on the right hand side if this is the first time you opened the manager since creating your mod pak), hit refresh and it should appear. Drag your mod to the left side and hit ctrl + s to save the mod load order. Alright, its time! Hit ctrl + shift + g to launch the game!
+
+# Class Skills/Proficiences and Bonus Ability Points
+
