@@ -15,7 +15,7 @@ Lets take a look at that Quickster folder we made in [getting started](https://g
 * Localization : Starting off, we can make a folder called Localization inside your mod folder, in my case my folder called Quickster. This folder/subfolder will deal with your ingame text. For example, we will later include our class name and description so it appears as so on the character creation screen.
    * English : Should be the language of your ingame text. If you are reading this, im guessing yours should also be English.
       *Quickster.loca : The actual file that has the text. It is not properly readable so when we do start to add any text, we will be converting this to an xml file which we will cover later. For now, I will just make a loca file with my mod name, Quickster.loca.(Capitalize the first letter)
-* Mods : This will let the multitool know the folder it is housed in is a unpacked mod. WHen you pack your mod, a new folder will appear here with you mod name and inside it, a meta.lsx. This is very important and we may need to make some changes to it if your mod isnt working right away.
+* Mods : This will let the multitool know the folder it is housed in is an unpacked mod. When you pack your mod, a new folder will appear here with your mod name and inside it, a meta.lsx. This is very important, and we may need to make some changes to it if your mod isn't working right away when we load up the game.
 * Public : The bulk of the work we do will be in this folder and its subfolders.
    * Quickster : This folder name should be the name of your mod. (Capitalize the first letter)
       * ClassDescriptions : Will house your ClassDescriptions.lsx
