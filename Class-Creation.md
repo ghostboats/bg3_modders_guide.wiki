@@ -1,7 +1,7 @@
 # Introduction
 This guide is intended to help you create a class mod from start to finish alongside me. It may be slow at times but it's built that way since I'm slow :) Oddly enough, creating a class might be the best thing you can do to first dive into mod creation for baulders gate 3. I'm still learning, but it was a helpful way to start for a complete novice like me. I will only be covering what I say in the goals since this is to help people get started with class creation. BG3 has a wealth of options when it comes to modding and Larian did a great job making everything fairly modular, in my eyes at least. It would be very valuable to see what you can do by visiting the [file insights page](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights) as I will only scratch the surface here.
 # Goals
-* [Cover basic topics for character creation](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#the-basics)
+* [Setup for class creation](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#the-basics)
 * [Create the most basic class possible](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#creating-a-basic-class)
 * [Pack and load your mod](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#packing--loading-your-mod)
 * [Add class skills/proficiencies and bonus ability points](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#class-skillsproficiences-and-bonus-ability-points)
@@ -10,7 +10,7 @@ This guide is intended to help you create a class mod from start to finish along
 * Create two SubClasses
 * More coming, lemme catch up with the above first
 
-# The basics
+# Setup for class creation
 *<sub>If you haven't taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
 
 Lets take a look at that Quickster folder we made in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started). All of our mod files and folders will go in here. We will cover it when we get to it, but this folder will essentially be packed by our multitool to be used as our mod. As far as im aware, we will only need a few folders and files to get our mod up and running. The bulk of the files we will deal with are .lsx files which are basically xml files. As your mod gets more intricate, you will need to add more folders/files but the following should be all we need to get started making a class. Please make the following folders, subfolders, and files. Note the indentation on entries to indicate the file tree structure, ie. Localization folder has the English folder in it and so forth.
@@ -28,10 +28,10 @@ Lets take a look at that Quickster folder we made in [getting started](https://g
       *  CharacterCreationPresets : House your ability points presets
          * AbilityDistributionPreset.lsx : Where you set the starting ability points for your class
 
-*<sub>If you are unsure about how to make the loca or lsx files, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name</sub> 
+*<sub>If you are unsure about how to make the loca or lsx files, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name. When you convert via the multitool, make sure you specify the file name and extension</sub> 
 
 
-# Creating a basic playable class
+# Create the most basic class possible
 Creating a class or a mod in general typically involves creating some sort of .lsx file which corresponds to a .lsx (technically it corresponds to another file type I think but lets just say .lsx for simplicity) in one of the .pak files that already exists in the base game. For example, if we were to unpack Shared.pak, we would find a whole bunch of files, one of them being ClassDescriptions.lsx. The ClassDescriptions.lsx we made above will need to match the ClassDescription.lsx, in terms of format (not content). Basically, if something exists in the base game that we want to mimic, we need to create the corresponding file and entry for it. Enough background, let's do it.
 
 
@@ -316,7 +316,7 @@ Public\Quickster\CharacterCreationPresets\AbilityDistributionPreset.lsx
 </save>
 ```
 
-# Packing & Loading Your Mod
+# Pack and load your mod
 Almost ready to start running around as your new class. Here is a few images to reference to make sure you are all caught up. First is my project folder for my mod, Quickster. It has all my files and folders for my mod. After that is location of my mod files, which starting from my root folder has the path of Quickster\Public\Quickster\.
 ![img 6](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/6eda143a-e0de-412f-9d7c-15f4fb96c961)
 ![img 7](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/1ad348c3-9c0c-4470-a132-1a69ba4324ca)
@@ -338,5 +338,6 @@ While we have a working character at this point, it is definitely lacking a lot 
 * DefaultValues : Make a folder called DefaultValues. This folder will deal with default selection options on character creation and more. 
    * Abilities.lsx : Used to set the default selected bonus ability points for your class (the +2 and +1).
    * Skills.lsx : Used to set the default selected skills for your class.
-* Lists : Not sure how to describe this folder, it has lists you can reference in other files🥇
-   * AbilityLists.lsx : I think these are what options you character can choose from when selecting Ability Points.
+* Lists : Not sure how to describe this folder, it has lists you can reference in other files🥇 (like spell lists, ability lists, etc)
+   * AbilityLists.lsx : Used to set what options you class can select for its bonus ability points
+
