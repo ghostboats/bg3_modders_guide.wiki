@@ -403,3 +403,28 @@ Public\Quickster\Lists\AbilityLists.lsx
   </region>
 </save>
 ```
+
+### Linking
+We have created our files but we dont have anything that refers to them. Our progressions.lsx determines what sort of stuff we see upon character creation/levelups. Since we need to see this menu for bonus ability points when our character is created, we need this tied to our level one progression. Open up our progressions file we made before. I will cover this more later (TODO link), but we need to add a selector in our progressions table. Below you can see how I did it, but make sure to include your uuid, not mine.
+
+Public\Quickster\Progressions\Progressions.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="9" build="328" />
+  <region id="Progressions">
+    <node id="root">
+      <children>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="1" />
+          <attribute id="Name" type="LSString" value="Quickster" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="Selectors" type="LSString" value="SelectAbilityBonus(98ef1592-87ad-4b85-9583-70c3b12037a9,AbilityBonus,2,1)"/>
+          <attribute id="TableUUID" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53" />
+          <attribute id="UUID" type="guid" value="cfc536d4-10fa-4342-a447-dd952f4a6df7" />
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
