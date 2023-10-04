@@ -341,3 +341,5 @@ While we have a working character at this point, it is definitely lacking a lot 
 * Lists : Not sure how to describe this folder, it has lists you can reference in other files🥇 (like spell lists, ability lists, etc)
    * AbilityLists.lsx : Used to set what options you class can select for its bonus ability points
 
+
+## Abilities.lsx
