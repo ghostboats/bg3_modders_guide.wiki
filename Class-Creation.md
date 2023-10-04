@@ -325,6 +325,5 @@ You should see your class in character creation. You may get some message about 
 ![backrooms](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/6f341706-d5de-4d6e-a581-e3ee6a4044fb)
 
 
-# Class Skills/Proficiences and Bonus Ability Points
-
-$${\color{blue}Blue}$$
+# Class Skills/Proficiencies and Bonus Ability Points
+While we have a working character at this point, it is definitely lacking a lot of common options on character creation. You will see that there is no way to spec bonus ability points and that you don't have any skills or proficiencies for the class, among other things. Let's address the more generic things like that and worry about things that would be specific to your class like a passive selection menu on character creation for example, for later.
