@@ -1,6 +1,6 @@
 # **File Insights**
 
-Here you can information about different nodes,attributes, etc of files and the different options for them.
+Here you can information about different nodes, attributes, etc of files and the different options for them.
 # Jump To
 1) General Information
 2) Meta.lsx
