@@ -332,7 +332,7 @@ You should see your class in character creation. You may get some message about 
 ![backrooms](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/6f341706-d5de-4d6e-a581-e3ee6a4044fb)
 
 
-# Class Skills/Proficiencies and Bonus Ability Points
+# Add class skills/proficiencies and bonus ability points
 While we have a working character at this point, it is definitely lacking a lot of common options on character creation. You will see that there is no way to spec bonus ability points and that you don't have any skills or proficiencies for the class, among other things. Let's address the more generic things like that and worry about things that would be specific to your class like a passive selection menu on character creation for example, for later. Like before, we will need to create some more folders and files inside out existing mod folder. Make your way to the {mod_name}\Public\{mod_name}\ directory so in my case, Quickster\Public\Quickster\, and begin making the required folders/files.
 
 * DefaultValues : Make a folder called DefaultValues. This folder will deal with default selection options on character creation and more. 
