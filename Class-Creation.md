@@ -327,3 +327,4 @@ You should see your class in character creation. You may get some message about 
 
 # Class Skills/Proficiences and Bonus Ability Points
 
+Hi here is some text <span style="color: red">this is red</span>.
