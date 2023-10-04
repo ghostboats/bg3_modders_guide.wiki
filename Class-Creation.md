@@ -336,7 +336,7 @@ You should see your class in character creation. You may get some message about 
 While we have a working character at this point, it is definitely lacking a lot of common options on character creation. You will see that there is no way to spec bonus ability points and that you don't have any skills or proficiencies for the class, among other things. Let's address the more generic things like that and worry about things that would be specific to your class like a passive selection menu on character creation for example, for later. Like before, we will need to create some more folders and files inside out existing mod folder. Make your way to the {mod_name}\Public\{mod_name}\ directory so in my case, Quickster\Public\Quickster\, and begin making the required folders/files.
 
 * DefaultValues : Make a folder called DefaultValues. This folder will deal with default selection options on character creation and more. 
-   * Abilities.lsx : 
-   * Skills.lsx : 
+   * Abilities.lsx : Used to set the default selected bonus ability points for your class (the +2 and +1).
+   * Skills.lsx : Used to set the default selected skills for your class.
 * Lists : Not sure how to describe this folder, it has lists you can reference in other files🥇
    * AbilityLists.lsx : I think these are what options you character can choose from when selecting Ability Points.
