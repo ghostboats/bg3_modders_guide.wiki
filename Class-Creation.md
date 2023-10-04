@@ -343,7 +343,20 @@ While we have a working character at this point, it is definitely lacking a lot 
 
 
 ## Abilities.lsx
-This file is used in conjunction with our Progressions Lets grab an entry from an existing Abilities.lsx entry
+Lets grab an entry from an existing Abilities.lsx entry and modify it for our use. This file is used to determine what abilities the class will get the +2 and +1 bonus when you apply your points. Let me cover the attributes I changed and below you can see an example of the file after.
+
+### attribute id's
+* **Add** : What you plan on having as the default. I set dex and charisma for my class.
+
+* **Level** : The level for this. We are using this value at level 1 (character creation) so I set at 1.
+
+* **TableUUID** : This refers to a progression table. We need to use the same progression table we have been using. The UUID i generated before was b283c957-2267-484a-a6c0-f98479c55e53 so I will use that.
+
+* **UUID** : A unique UUID for ability default. I generated 370eaae8-7b5b-47a9-b04a-0c2ebdd510cb.
+
+Here is how my file looks after doing all the above:
+
+Public\Quickster\DefaultValues\Abilities.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
