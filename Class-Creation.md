@@ -404,6 +404,39 @@ Public\Quickster\Lists\AbilityLists.lsx
 </save>
 ```
 
+## Skill.lsx
+Lets grab an entry from an existing Skills.lsx entry and modify it for our use. This file is used to determine what our default selected skills will be (for our class specifically). Like Abiities.lsx, we will need to create a SkillList.lsx entry for the default settings we make here. Let me cover the attributes I changed and below you can see an example of the file after.
+
+### attribute id's
+* **Add** : What you plan on having as the default. I set dex and charisma for my class.
+
+* **Level** : The level for this. We are using this value at level 1 (character creation) so I set at 1.
+
+* **TableUUID** : This refers to a progression table. We need to use the same progression table we have been using. The UUID i generated before was b283c957-2267-484a-a6c0-f98479c55e53 so I will use that.
+
+* **UUID** : A unique UUID for ability default. I generated 72369441-dd7d-4908-9481-06417ca665bb.
+
+Here is how my file looks after doing all the above:
+Public\Quickster\DefaultValues\Skills.lsx
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="2" revision="0" build="333"/>
+    <region id="DefaultValues">
+        <node id="root">
+            <children>
+                <node id="DefaultValue">
+                    <attribute id="Add" type="LSString" value="Persuasion;Deception"/>
+                    <attribute id="Level" type="int32" value="1"/>
+                    <attribute id="TableUUID" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
+                    <attribute id="UUID" type="guid" value="72369441-dd7d-4908-9481-06417ca665bb"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
+```
+
 ### Linking
 We have created our files but we dont have anything that refers to them. Our progressions.lsx determines what sort of stuff we see upon character creation/levelups. Since we need to see this menu for bonus ability points when our character is created, we need this tied to our level one progression. Open up our progressions file we made before. I will cover this more later (TODO link), but we need to add a selector in our progressions table. Below you can see how I did it, but make sure to include your uuid, not mine.
 
@@ -428,3 +461,4 @@ Public\Quickster\Progressions\Progressions.lsx
   </region>
 </save>
 ```
+
