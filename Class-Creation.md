@@ -343,3 +343,22 @@ While we have a working character at this point, it is definitely lacking a lot 
 
 
 ## Abilities.lsx
+This file is used in conjunction with our Progressions Lets grab an entry from an existing Abilities.lsx entry
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="2" revision="0" build="333"/>
+    <region id="DefaultValues">
+        <node id="root">
+            <children>
+                <node id="DefaultValue">
+                    <attribute id="Add" type="LSString" value="Charisma;Intelligence"/>
+                    <attribute id="Level" type="int32" value="1"/>
+                    <attribute id="TableUUID" type="guid" value="98cafd28-0703-426b-9622-d6c4e128bef1"/>
+                    <attribute id="UUID" type="guid" value="bda7d8b9-2cb6-4691-a0f3-e0e2cf8416d3"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
+```
