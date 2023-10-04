@@ -317,7 +317,12 @@ Public\Quickster\CharacterCreationPresets\AbilityDistributionPreset.lsx
 ```
 
 # Packing & Loading Your Mod
-Almost ready to start running around as your new class. First lets pack up our files. I suggest you pin your mod folder(in my case, Quickster) to your quick access. Open up the multitool app. If you haven configured the multitool yet, visit the [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started) but basically make sure your packed mods get placed in the mods folder in the required %appdata% subdirectory. Lets drag our folder over to the multitool to start packing. It should ask you to submit an author and description for the mod. It is doing this to create the [meta.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#metalsx) file. Once done packing, navigate to the mods folder to make sure your mod is there. In my case, Quickster.pak:
+Almost ready to start running around as your new class. Here is a few images to reference to make sure you are all caught up. First is my project folder for my mod, Quickster. It has all my files and folders for my mod. After that is location of my mod files, which starting from my root folder has the path of Quickster\Public\Quickster\.
+![img 6](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/6eda143a-e0de-412f-9d7c-15f4fb96c961)
+![img 7](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/1ad348c3-9c0c-4470-a132-1a69ba4324ca)
+
+
+Anyways, lets pack up our files. I suggest you pin your mod folder(in my case, Quickster) to your quick access. Open up the multitool app. If you haven configured the multitool yet, visit the [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started) but basically make sure your packed mods get placed in the mods folder in the required %appdata% subdirectory. Lets drag our folder over to the multitool to start packing. It should ask you to submit an author and description for the mod. It is doing this to create the [meta.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#metalsx) file. Once done packing, navigate to the mods folder to make sure your mod is there. In my case, Quickster.pak:
 ![img 5](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/b9cc5fb0-c098-4fe1-81f6-43ee242f131f)
 <sub>Your mod fixer should also be there, like in the image<sub>
 
@@ -328,4 +333,18 @@ You should see your class in character creation. You may get some message about 
 
 
 # Class Skills/Proficiencies and Bonus Ability Points
-While we have a working character at this point, it is definitely lacking a lot of common options on character creation. You will see that there is no way to spec bonus ability points and that you don't have any skills or proficiencies for the class, among other things. Let's address the more generic things like that and worry about things that would be specific to your class like a passive selection menu on character creation for example, for later.
+While we have a working character at this point, it is definitely lacking a lot of common options on character creation. You will see that there is no way to spec bonus ability points and that you don't have any skills or proficiencies for the class, among other things. Let's address the more generic things like that and worry about things that would be specific to your class like a passive selection menu on character creation for example, for later. Like before, we will need to create some more folders and files inside out existing mod folder. Make your way to the {mod_name}\Public\{mod_name}\ directory so in my case, Quickster\Public\Quickster\, and begin making the required folders/files.
+
+* Localization : Starting off, we can make a folder called Localization inside your mod folder, in my case my folder called Quickster. This folder/subfolder will deal with your ingame text. For example, we will later include our class name and description, so it appears as so on the character creation screen.
+   * English : Should be the language of your ingame text. If you are reading this, I'm guessing yours should also be English.
+      * Quickster.loca : The actual file that has the text you will see in the game for your mod. It is not properly readable so when we do start to add any text, we will adding it to the xml file below. We dont need to make this file but once we convert out Quickster.xml file below with the multitool, we will get out Quickster.loca file (Capitalize the first letter when you make it in the multitool)
+      * Quickster.xml : The readable version of the localization file for our mod. We will use the multitool to convert this to the .loca file.
+* Mods : This will let the multitool know the folder it is housed in is an unpacked mod. When you pack your mod, a new folder will appear here with your mod name and inside it, a meta.lsx. This is very important, and we may need to make some changes to it if your mod isn't working right away when we load up the game.
+* Public : The bulk of the work we do will be in this folder and its subfolders.
+   * Quickster : This folder name should be the name of your mod. (Capitalize the first letter)
+      * ClassDescriptions : Will house your ClassDescriptions.lsx
+         * ClassDescription.lsx : Where we will add the base information about our new class
+      *  Progressions : Will house your class progression information files
+         * Progressions.lsx : Where you will create your progression table for your class
+      *  CharacterCreationPresets : House your ability points presets
+         * AbilityDistributionPreset.lsx : Where you set the starting ability points for your class
