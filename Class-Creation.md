@@ -321,5 +321,9 @@ Almost ready to start running around as your new class. First lets pack up our f
 
 Lets open up our BGModManager application. If you don't see your mod name at all (it should be on the right hand side if this is the first time you opened the manager since creating your mod pak), hit refresh and it should appear. Drag your mod to the left side and hit ctrl + s to save the mod load order. Alright, its time! Hit ctrl + shift + g to launch the game!
 
+You should see your class in character creation. You may get some message about the story not matching or something like that when you hit new game. This happens when you have existing saves, just hit esc to cancel the cut scene and hit ok on the message. If you are seeing the following picture below instead of character creation, you may have forgotten to install the mod fixer or there is some issue with the mod fixer.
+![backrooms](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/6f341706-d5de-4d6e-a581-e3ee6a4044fb)
+
+
 # Class Skills/Proficiences and Bonus Ability Points
 
