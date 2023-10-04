@@ -6,7 +6,7 @@ This guide is intended to help you create a class mod from start to finish along
 * [Add class skills/proficiencies and bonus ability points](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#class-skillsproficiences-and-bonus-ability-points)
 * Cover Selectors
 * Cover Boosts and PassivesAdded/Removed
-* Create two subclasses
+* Create two SubClasses
 * More coming, lemme catch up with the above first
 
 # The basics
