@@ -335,16 +335,8 @@ You should see your class in character creation. You may get some message about 
 # Class Skills/Proficiencies and Bonus Ability Points
 While we have a working character at this point, it is definitely lacking a lot of common options on character creation. You will see that there is no way to spec bonus ability points and that you don't have any skills or proficiencies for the class, among other things. Let's address the more generic things like that and worry about things that would be specific to your class like a passive selection menu on character creation for example, for later. Like before, we will need to create some more folders and files inside out existing mod folder. Make your way to the {mod_name}\Public\{mod_name}\ directory so in my case, Quickster\Public\Quickster\, and begin making the required folders/files.
 
-* Localization : Starting off, we can make a folder called Localization inside your mod folder, in my case my folder called Quickster. This folder/subfolder will deal with your ingame text. For example, we will later include our class name and description, so it appears as so on the character creation screen.
-   * English : Should be the language of your ingame text. If you are reading this, I'm guessing yours should also be English.
-      * Quickster.loca : The actual file that has the text you will see in the game for your mod. It is not properly readable so when we do start to add any text, we will adding it to the xml file below. We dont need to make this file but once we convert out Quickster.xml file below with the multitool, we will get out Quickster.loca file (Capitalize the first letter when you make it in the multitool)
-      * Quickster.xml : The readable version of the localization file for our mod. We will use the multitool to convert this to the .loca file.
-* Mods : This will let the multitool know the folder it is housed in is an unpacked mod. When you pack your mod, a new folder will appear here with your mod name and inside it, a meta.lsx. This is very important, and we may need to make some changes to it if your mod isn't working right away when we load up the game.
-* Public : The bulk of the work we do will be in this folder and its subfolders.
-   * Quickster : This folder name should be the name of your mod. (Capitalize the first letter)
-      * ClassDescriptions : Will house your ClassDescriptions.lsx
-         * ClassDescription.lsx : Where we will add the base information about our new class
-      *  Progressions : Will house your class progression information files
-         * Progressions.lsx : Where you will create your progression table for your class
-      *  CharacterCreationPresets : House your ability points presets
-         * AbilityDistributionPreset.lsx : Where you set the starting ability points for your class
+* DefaultValues : Make a folder called DefaultValues. This folder will deal with default selection options on character creation and more. 
+   * Abilities.lsx : 
+   * Skills.lsx : 
+* Lists : Not sure how to describe this folder, it has lists you can reference in other files🥇
+   * AbilityLists.lsx : I think these are what options you character can choose from when selecting Ability Points.
