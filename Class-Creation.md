@@ -375,3 +375,31 @@ Public\Quickster\DefaultValues\Abilities.lsx
     </region>
 </save>
 ```
+
+## AbilityLists.lsx
+Did you load up your game all excited to see your new preselected options for abilities like I did? Then you were also still met with no menu for bonus ability points. We made a file for the default values for the list of options but not the list of options themselves! Lets grab an entry from an existing AbilityLists.lsx entry and modify it for our use. This file is used to determine what items should make up the list of bonus abilities (the +2 and +1 bonus when you apply your points). Let me cover the attributes I changed and below you can see an example of the file after.
+
+### attribute id's
+* **Abilities** : We want all abilities to be able to have a bonus point given to them if we want so lets add all the attributes in the game like most classes would have.
+
+* **UUID** : A unique UUID for ability default. I generated 98ef1592-87ad-4b85-9583-70c3b12037a9.
+
+Here is how my file looks after doing all the above:
+
+Public\Quickster\Lists\AbilityLists.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="9" build="328" />
+  <region id="AbilityLists">
+    <node id="root">
+      <children>
+        <node id="AbilityList">
+          <attribute id="Abilities" type="LSString" value="Strength, Dexterity, Constitution, Intelligence, Wisdom, Charisma" />
+          <attribute id="UUID" type="guid" value="98ef1592-87ad-4b85-9583-70c3b12037a9" />
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
