@@ -441,7 +441,7 @@ Public\Quickster\DefaultValues\Skills.lsx
 Like Abilities.lsx and AbilityList.lsx, we need to create a Skills.lsx for SkillsList.lsx. This will allow your class to pick certain skills/proficiencies, with the Skills.lsx holding the default ones when you click to open the menu for it.
 
 ### attribute id's
-* **Skills** : Will take a list of skills you want your class to be able to select on skill selection on character creation.
+* **Skills** : Will take a list of skills you want your class to be able to select on skill selection on character creation. My class will be speed based and a bit of magic to maybe give buffs to mobility? Idk, so anyways I added Athletics, Acrobatics, Arcana, SleightOfHand, Perception for values.
 
 * **UUID** : A unique UUID for ability default. I generated 30dea46e-feae-4637-85ce-d4cc7a5ae256.
 
@@ -456,7 +456,7 @@ Public\Quickster\Lists\SkillLists.lsx
     <node id="root">
       <children>
         <node id="SkillList">
-          <attribute id="Skills" type="LSString" value="Arcana, Insight, Investigation, History, Persuasion, Deception"/>
+          <attribute id="Skills" type="LSString" value="Athletics, Acrobatics, Arcana, SleightOfHand, Perception"/>
           <attribute id="UUID" type="guid" value="30dea46e-feae-4637-85ce-d4cc7a5ae256"/>
         </node>
       </children>
