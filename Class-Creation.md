@@ -124,7 +124,7 @@ Public\Quickster\ClassDescription\ClassDescription.lsx
     </region>
 </save>
 ```
-The version major number and revision need to be up to date, maybe build to? I think it has to match the same fields in your meta.lsx. Anyways, all the attributes for our class will be within that ClassDescription node. Let's get started with our attributes:
+The version major number and revision need to be up to date, maybe build to? I think it has to match the same fields in your meta.lsx which has to be up to date with the current bg3 patch i believe. Anyways, all the attributes for our class will be within that ClassDescription node. Let's get started with our attributes:
 
 ### attribute id's
 * **BaseHp** : While not required, I see very few cases where you will not want to set a base health for your class. Calling it base health feels like a lie. Im assuming all classes are created from a true base class which must have 1 hp because for some reason it adds your BaseHp value plus one to you character when you start the game (NEED TO CONFIRM). We should put some thought into our class so in my case, the class is going to be a high movement speed melee fighter. He should be zipping in and out of fights without worry but if he does get hit it could be lethal to balance such mobility and damage. I will give him 6 hp for now.
