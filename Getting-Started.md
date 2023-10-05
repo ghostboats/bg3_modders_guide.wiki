@@ -15,6 +15,7 @@ TLDR: SETUP IMPORTANT, FOLLOW ALONG
 2. Download visual studio code. You can use whatever code editor you want, but I will be using visual studio code when dealing with my files. 
 3. Download the bg3 mod manager from https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.9.7. As the name suggests, it will help you manage your mods 👍. The page includes install and setup instructions so I will not include them here, follow them there where they will be up to date.
 4. Download the mod fixer from https://www.nexusmods.com/baldursgate3/mods/141. Character creation bugs out without this.
+   1. You need to get the mod fixer working with the mod manager. You can open the mod manager and drag the mod fixer to it or drop the mod fixer in the Mods folder for baulders gate 3 found in the %APPDATA% (not your mod files)
 5. Download the bg3 modders multitool from https://github.com/ShinyHobo/BG3-Modders-Multitool/releases/tag/v0.11.1. This tool has alot of uses but we will cover them as we need them. Extract files for now.
 6. Download the export tool from https://github.com/Norbyte/lslib/releases. Like the multitool, many uses we will cover later. Just extract files for now.
 7. We should have a few file explorer windows open now. Here they are and what to do with them:
