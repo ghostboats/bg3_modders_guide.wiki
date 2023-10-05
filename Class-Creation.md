@@ -437,6 +437,34 @@ Public\Quickster\DefaultValues\Skills.lsx
 </save>
 ```
 
+## SkillList.lsx
+Like Abilities.lsx and AbilityList.lsx, we need to create a Skills.lsx for SkillsList.lsx. This will allow your class to pick certain skills/proficiencies, with the Skills.lsx holding the default ones when you click to open the menu for it.
+
+### attribute id's
+* **Skills** : Will take a list of skills you want your class to be able to select on skill selection on character creation.
+
+* **UUID** : A unique UUID for ability default. I generated 30dea46e-feae-4637-85ce-d4cc7a5ae256.
+
+Here is how my file looks after doing all the above:
+
+Public\Quickster\Lists\SkillLists.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="2" revision="0" build="333" />
+  <region id="SkillLists">
+    <node id="root">
+      <children>
+        <node id="SkillList">
+          <attribute id="Skills" type="LSString" value="Arcana, Insight, Investigation, History, Persuasion, Deception" />
+          <attribute id="UUID" type="guid" value="30dea46e-feae-4637-85ce-d4cc7a5ae256" />
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
+
 ### Linking
 We have created our files but we dont have anything that refers to them. Our progressions.lsx determines what sort of stuff we see upon character creation/levelups. Since we need to see this menu for bonus ability points when our character is created, we need this tied to our level one progression. Open up our progressions file we made before. I will cover this more later (TODO link), but we need to add a selector in our progressions table. Below you can see how I did it, but make sure to include your uuid, not mine.
 
