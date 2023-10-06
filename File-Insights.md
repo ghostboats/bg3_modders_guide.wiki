@@ -5,11 +5,12 @@ Here you can information about different nodes, attributes, etc of files and the
 1) General Information
 2) Meta.lsx
 3) ClassDescriptions.lsx
-4) Progressions.lsx
+4) [Progressions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#progressionslsx)
 
 
 # Meta.lsx
 (TODO)
+
 Use : Metadata for your mod. All .paks need a meta.lsx file
 ### attribute id's
 
@@ -28,6 +29,7 @@ Use : Base classes information. When creating a new class, this is most likely w
 
 # Progressions.lsx
 (TODO)
+
 Use : Determines what sort of things (passives, spells, etc) your class gets at certain progressions ie. levels
 ### attribute id's
 * **Level** : 
