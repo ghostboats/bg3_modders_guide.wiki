@@ -8,7 +8,8 @@ Here you can information about different nodes, attributes, etc of files and the
 4) Progressions.lsx
 
 
-# Meta.lsx (TODO)
+# Meta.lsx
+(TODO)
 Use : Metadata for your mod. All .paks need a meta.lsx file
 ### attribute id's
 
@@ -25,7 +26,8 @@ Use : Base classes information. When creating a new class, this is most likely w
 * **Name** : Name of your class
   > Handle
 
-# Progressions.lsx (TODO)
+# Progressions.lsx
+(TODO)
 Use : Determines what sort of things (passives, spells, etc) your class gets at certain progressions ie. levels
 ### attribute id's
 * **Level** : 
