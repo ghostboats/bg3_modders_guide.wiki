@@ -588,3 +588,30 @@ Public\Quickster\Progressions\Progressions.lsx
   </region>
 </save>
 ```
+
+Now that we have indicated a passive is to be selected at level 1/character creation, lets create the actual file associated with that UUID, PassiveLists.lsx
+
+## PassiveLists.lsx
+
+
+Here is how my file looks after doing all the above:
+
+Public\Quickster\Lists\PassiveLists.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="2" revision="0" build="333"/>
+  <region id="PassiveLists">
+    <node id="root">
+      <children>
+        <node id="PassiveList">
+          <attribute id="Passives" type="LSString" value="Quickster_GottaRun,Quickster_LongJump"/>
+          <attribute id="UUID" type="guid" value="cbbe590a-d630-4fa0-b135-c16bdf929ad0"/>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
+
+COMING SOON (Last update oct 6)
