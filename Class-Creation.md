@@ -34,7 +34,8 @@ This guide is intended to help you create a class mod from start to finish along
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#abilitieslsx">Abilities.lsx</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#abilitylistslsx">AbilityLists.lsx</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#skilllsx">Skills.lsx</a></li>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#skilllistslsx">SkillLists.lsx</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#skilllistlsx">SkillLists.lsx</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#skilllistlsx">Linking</a></li>
 </ul>
 </details>
 
@@ -531,7 +532,7 @@ Public\Quickster\Lists\SkillLists.lsx
 </save>
 ```
 
-### Linking
+## Linking
 We have created our files but we dont have anything that refers to them. Our progressions.lsx determines what sort of stuff we see upon character creation/levelups. Since we need to see this menu for bonus ability points when our character is created, we need this tied to our level one progression. Open up our progressions file we made before. I will cover this more later (TODO link), but we need to add a selector in our progressions table. Below you can see how I did it, but make sure to include your uuid's that you made for AbilityList.lsx and SkillLists.lsx, not mine.
 
 Public\Quickster\Progressions\Progressions.lsx
