@@ -9,11 +9,8 @@ This guide is intended to help you create a class mod from start to finish along
 
 <details>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#create-the-most-basic-class-possible">Create the most basic class possible</a></summary>
-<ul style="margin-top: 0; margin-bottom: 0; padding-left: 20px;">
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#classdescriptionlsx">ClassDescriptions.lsx</a></li>
-</ul>
+- [ClassDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#classdescriptionlsx)
 </details>
-
 <details>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations">Localizations</a></summary>
 <ul>
