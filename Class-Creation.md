@@ -318,7 +318,7 @@ Public\Quickster\CharacterCreationPresets\AbilityDistributionPreset.lsx
 ```
 
 # Localizations
-Do you remember earlier in our ClassDescriptions.lsx, we generated two handles? We need to put those to use. Inside that Localization/English folder, create your localization file for your mod, so for me Quickster.loca.xml. When you pack your mod it should convert to a loca file. Lets take a look at my xml file.
+If we were to load up our class right now, we would see a generic skull icon where our class is and some wierd text, I think a bunch of ?'s since we havent added any text to be displayed for our class and its description (and the icon but I will cover that later TODO). Do you remember earlier in our ClassDescriptions.lsx, we generated two handles? We need to put those to use. Inside that Localization/English folder, create your localization file for your mod, so for me Quickster.loca.xml. When you pack your mod it should convert to a loca file. Lets take a look at my xml file.
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -327,7 +327,7 @@ Do you remember earlier in our ClassDescriptions.lsx, we generated two handles? 
 	<content contentuid="hc25377a0g8e44g4645g90c5gee05d6c5e31b" version="1">Gifted a magical set of boots by a mysterious god, the quickster attains speeds once thought impossible.</content>
 </contentList>
 ```
-You can see that I took the handles I made for DisplayName and Description in ClassDescriptions.lsx and made them my contentuid in this file. I then write the text I want displayed for that handle.
+You can see that I took the handles I made for DisplayName and Description in ClassDescriptions.lsx and made them my contentuid in this file. I then write the text I want displayed for that handle. TODO FLESH OUT SECTION ON LOCALIZATIONS
 
  
 # Pack and load your mod
@@ -504,3 +504,4 @@ Public\Quickster\Progressions\Progressions.lsx
 </save>
 ```
 
+Great, we can load this up and see our class and all its glorious default settings. Right now we have alot of basic stuff that most classes have. All we did was override alot of default settings. So let's actually make something unique about this class. We already used the selector attribute, let's see what else we can do with selectors.
