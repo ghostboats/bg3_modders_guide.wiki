@@ -33,7 +33,7 @@ This guide is intended to help you create a class mod from start to finish along
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#abilitieslsx">Abilities.lsx</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#abilitylistslsx">AbilityLists.lsx</a></li>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#skillslsx">Skills.lsx</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#skilllsx">Skills.lsx</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#skilllistslsx">SkillLists.lsx</a></li>
 </ul>
 </details>
