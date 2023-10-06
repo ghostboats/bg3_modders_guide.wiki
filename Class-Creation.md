@@ -567,7 +567,7 @@ Great, we can load this up and see our class and all its glorious default settin
 We have already implemented a selector when we added our skills and ability bonuses so you may have a guess as to what they do. I hope you do because im not totally sure myself 👍 If I had to take a stab at it, it appears to be used for when you need to make some sort of selection menu, as the name applies. For example, if we wanted our character to choose between two different passives, we need to make a selector for it so it will make a menu for us to pick one of the passives on character creation/level up. Inside the selector ()'s, you will need to add the parameters for it. Typically this is the uuid as the first parameter and the next ones deciding how many options you can choose, the default, etc deliminated by commas. It would be different for each selector which I cover in file info. You saw how adding the selectors for skills and ability bonus added those extra menus onto the screen (if you tried to load you mod up before it, you would have saw it didnt have the menus for them), so lets make a menu for a passive selection by adding another selector. You can find more selector options in [file info](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#progressionslsx), it would be very useful to see what you can do. Lets get started on adding that passive selection menu by creating a new entry in our selection attribute.
 
 ## Update selector attribute
-As I mentioned, there are different selector functions, but we are focusing on SelectPassives(). Like all selectors we will need to generate a UUID for this as well as fill in the other parameters. This happens in our Progressions.lsx in case you forgot. SelectPassives()'s selectors takes 3 parameters (TODO as far as i know). In this order they are UUID, level (TODO, i think), and the name you use to link to a file we go over later [ProgressionDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#progressiondescriptionslsx) (. Look at my file below for an example after I added them in.
+As I mentioned, there are different selector functions, but we are focusing on SelectPassives(). Like all selectors we will need to generate a UUID for this as well as fill in the other parameters. This happens in our Progressions.lsx in case you forgot. SelectPassives()'s selectors takes 3 parameters (TODO as far as i know). In this order they are UUID, level (TODO, i think), and the name you use to link to a file we go over later [ProgressionDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#progressiondescriptionslsx). Look at my file below for an example after I added them in.
 
 Public\Quickster\Progressions\Progressions.lsx
 ```
@@ -615,6 +615,43 @@ Public\Quickster\Lists\PassiveLists.lsx
         <node id="PassiveList">
           <attribute id="Passives" type="LSString" value="Quickster_GottaRun,Quickster_LongJump"/>
           <attribute id="UUID" type="guid" value="cbbe590a-d630-4fa0-b135-c16bdf929ad0"/>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
+
+# ProgressionDescriptions.lsx
+Earlier I mentioned how in our SelectPassives parameter, our last one relates to a file called ProgressionDescriptions.lsx. This file will handle linking the description of our progression (in this case a passive) to a localization entry, so handles like we had for ClassDescriptions.lsx.
+
+
+### attribute id's
+* **Description** : The level for this progression. Another way to say what happens to your class when they reach a certain level. Class creation is basically level, we put 1 here.
+ 
+* **Name** : The name of your class. I put Quickster.
+
+* **DisplayName** : There are 3 different progression types the game will look for. Class Progression = 0, 1 = Subclass Progression, and 2 = Race Progression. We are only making a class for now, so I put 0.
+
+* **SelectorId** : This will link to the string you entered as your third parameter in SelectPassives(). In my case, I named it Quickster_Passives_Level1 since the name makes sense to me for what it is.
+
+* **UUID** : A unique UUID for your progression description. I generated 2f0a696f-92ee-41cc-bbc7-28de32eaa323.
+
+Here is how my file looks after doing all the above:
+
+Public\Quickster\Progressions\Progressions.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="2" revision="9" build="333"/>
+  <region id="ProgressionDescriptions">
+    <node id="root">
+      <children>
+        <node id="ProgressionDescription">
+          <attribute id="Description" type="TranslatedString" handle="hdb36d078g9bdeg43d6gac66g42018a93c1d1" version="1"/>
+          <attribute id="DisplayName" type="TranslatedString" handle="ha63af070gd0b9g4d3dg8cb9g4fbec3b31698" version="1"/>
+          <attribute id="SelectorId" type="FixedString" value="Quickster_Passives_Level1"/>
+          <attribute id="UUID" type="guid" value="2f0a696f-92ee-41cc-bbc7-28de32eaa323"/>
         </node>
       </children>
     </node>
