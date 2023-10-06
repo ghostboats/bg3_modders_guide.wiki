@@ -4,7 +4,7 @@ Here you can information about different nodes, attributes, etc of files and the
 # Jump To
 1) General Information
 2) Meta.lsx
-3) ClassDescriptions.lsx
+3) [ClassDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#classdescriptionslsx)
 4) [Progressions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#progressionslsx)
 
 
@@ -16,6 +16,8 @@ Use : Metadata for your mod. All .paks need a meta.lsx file
 
 
 # ClassDescriptions.lsx
+(TODO)
+
 Use : Base classes information. When creating a new class, this is most likely where to start.
 ### attribute id's
 * **BaseHp** : The base health of the class. Your characters class seems to be this plus 1 though FYI?
