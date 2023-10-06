@@ -371,7 +371,7 @@ Public\Quickster\CharacterCreationPresets\AbilityDistributionPreset.lsx
 </save>
 ```
 
-# Localizations
+# Localizations[⬆️](#goals)
 <sub>*You will be updating your localization file a lot so I'm going to broadly cover it here once but please understand that anytime you need some sort of display text and you generate a handle, you will need to update your localization file. I won't cover it again beyond this, so if you see something about adding a handle, know you need to create the appropriate entry in your localization file because I won't specify that I am doing that anymore.</sub>
 
 If we were to load up our class right now, we would see a generic skull icon where our class is and some weird text, I think a bunch of ?'s since we haven't added any text to be displayed for our class and its description (and the icon but I will cover that later TODO). Do you remember earlier in our ClassDescriptions.lsx, we generated two handles? We need to put those to use. Inside that Localization/English folder, create your localization file for your mod, so for me Quickster.loca.xml. When you pack your mod, it should convert to a loca file. Let's take a look at my xml file.
@@ -386,7 +386,7 @@ If we were to load up our class right now, we would see a generic skull icon whe
 You can see that I took the handles I made for DisplayName and Description in ClassDescriptions.lsx and made them my contentuid in this file. I then write the text I want displayed for that handle. TODO FLESH OUT SECTION ON LOCALIZATIONS
 
  
-# Pack and load your mod
+# Pack and load your mod[⬆️](#goals)
 Almost ready to start running around as your new class. Here is a few images to reference to make sure you are all caught up. First is my project folder for my mod, Quickster. It has all my files and folders for my mod. After that is location of my mod files, which starting from my root folder has the path of Quickster\Public\Quickster\.
 ![img 6](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/6eda143a-e0de-412f-9d7c-15f4fb96c961)
 ![img 7](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/1ad348c3-9c0c-4470-a132-1a69ba4324ca)
@@ -402,7 +402,7 @@ You should see your class in character creation. You may get some message about 
 ![backrooms](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/6f341706-d5de-4d6e-a581-e3ee6a4044fb)
 
 
-# Add class skills/proficiencies and bonus ability points
+# Add class skills/proficiencies and bonus ability points[⬆️](#goals)
 While we have a working character at this point, it is definitely lacking a lot of common options on character creation. You will see that there is no way to spec bonus ability points and that you don't have any skills or proficiencies for the class, among other things. Let's address the more generic things like that and worry about things that would be specific to your class like a passive selection menu on character creation for example, for later. Like before, we will need to create some more folders and files inside out existing mod folder. Make your way to the {mod_name}\Public\{mod_name}\ directory so in my case, Quickster\Public\Quickster\, and begin making the required folders/files.
 
 * DefaultValues : Make a folder called DefaultValues. This folder will deal with default selection options on character creation and more. 
@@ -564,7 +564,7 @@ Great, we can load this up and see our class and all its glorious default settin
 
 *<sub>Up to this point you could have probably copy and pasted alot of this since most classes would require the basic setup I did above. At this point things will be more specific to what my class needs. Understand why im doing it and think about how it could be useful for your class.</sub>
 
-# Selectors
+# Selectors[⬆️](#goals)
 We have already implemented a selector when we added our skills and ability bonuses so you may have a guess as to what they do. I hope you do because im not totally sure myself 👍 If I had to take a stab at it, it appears to be used for when you need to make some sort of selection menu, as the name applies. For example, if we wanted our character to choose between two different passives, we need to make a selector for it so it will make a menu for us to pick one of the passives on character creation/level up. Inside the selector ()'s, you will need to add the parameters for it. Typically this is the uuid as the first parameter and the next ones deciding how many options you can choose, the default, etc deliminated by commas. It would be different for each selector which I cover in file info. You saw how adding the selectors for skills and ability bonus added those extra menus onto the screen (if you tried to load you mod up before it, you would have saw it didnt have the menus for them), so lets make a menu for a passive selection by adding another selector. You can find more selector options in [file info](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#progressionslsx), it would be very useful to see what you can do. Lets get started on adding that passive selection menu by creating a new entry in our selection attribute.
 
 ## Update selector attribute
@@ -623,7 +623,7 @@ Public\Quickster\Lists\PassiveLists.lsx
 </save>
 ```
 
-# ProgressionDescriptions.lsx
+## ProgressionDescriptions.lsx
 Earlier I mentioned how in our SelectPassives parameter, our last one relates to a file called ProgressionDescriptions.lsx. This file will handle linking the description of our progression (in this case a passive) to a localization entry, so handles like we had for ClassDescriptions.lsx.
 
 
