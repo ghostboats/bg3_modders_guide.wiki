@@ -3,6 +3,7 @@ This guide is intended to help you create a class mod from start to finish along
 # Goals
 * [Setup for modding](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#setup-for-modding)
 * [Create the most basic class possible](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#create-the-most-basic-class-possible)
+* [Localizations](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations)
 * [Pack and load your mod](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#pack-and-load-your-mod)
 * [Add class skills/proficiencies and bonus ability points](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#add-class-skillsproficiencies-and-bonus-ability-points)
 * Cover Selectors
