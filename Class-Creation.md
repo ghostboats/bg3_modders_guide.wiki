@@ -373,7 +373,7 @@ Public\Quickster\CharacterCreationPresets\AbilityDistributionPreset.lsx
 ```
 
 # Localizations
-If we were to load up our class right now, we would see a generic skull icon where our class is and some wierd text, I think a bunch of ?'s since we havent added any text to be displayed for our class and its description (and the icon but I will cover that later TODO). Do you remember earlier in our ClassDescriptions.lsx, we generated two handles? We need to put those to use. Inside that Localization/English folder, create your localization file for your mod, so for me Quickster.loca.xml. When you pack your mod it should convert to a loca file. Lets take a look at my xml file.
+<sub>*You will be updating your localization file alot so im going to broadly cover it here once but please understand that anytime you need some sort of display text and you generate a handle, you will need to update your localization file. I wont cover it again beyond this, so if you see something about adding a handle, know you need to create the appropriate entry in your localization file because I wont specify that I am doing that anymore.</sub>If we were to load up our class right now, we would see a generic skull icon where our class is and some wierd text, I think a bunch of ?'s since we havent added any text to be displayed for our class and its description (and the icon but I will cover that later TODO). Do you remember earlier in our ClassDescriptions.lsx, we generated two handles? We need to put those to use. Inside that Localization/English folder, create your localization file for your mod, so for me Quickster.loca.xml. When you pack your mod it should convert to a loca file. Lets take a look at my xml file.
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
