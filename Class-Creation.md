@@ -1,4 +1,4 @@
-<a id="top"></a>
+<a name="introduction"></a>
 # Introduction
 This guide is intended to help you create a class mod from start to finish alongside me. It may be slow at times but it's built that way since I'm slow :) Oddly enough, creating a class might be the best thing you can do to first dive into mod creation for baulders gate 3. I'm still learning, but it was a helpful way to start for a complete novice like me. I will only be covering what I say in the goals since this is to help people get started with class creation. BG3 has a wealth of options when it comes to modding and Larian did a great job making everything fairly modular, in my eyes at least. It would be very valuable to see what you can do by visiting the [file insights page](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights) as I will only scratch the surface here. If you want to follow along with the mod I make in this tutorial from cloning the repo, the project dir is there.
 
@@ -66,7 +66,7 @@ This guide is intended to help you create a class mod from start to finish along
 More coming, lemme catch up with the above first
 
 
-# Setup for modding
+# Setup for modding ⬆️ [Back to Introduction](#introduction)
 *<sub>If you haven't taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
 
 Lets take a look at that Quickster folder we made in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started). All of our mod files and folders will go in here. We will cover it when we get to it, but this folder will essentially be packed by our multitool to be used as our mod. As far as im aware, we will only need a few folders and files to get our mod up and running. The bulk of the files we will deal with are .lsx files which are basically xml files. As your mod gets more intricate, you will need to add more folders/files but the following should be all we need to get started making a class. Please make the following folders, subfolders, and files. Note the indentation on entries to indicate the file tree structure, ie. Localization folder has the English folder in it and so forth.
