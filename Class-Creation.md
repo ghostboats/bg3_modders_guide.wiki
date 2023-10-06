@@ -66,8 +66,8 @@ This guide is intended to help you create a class mod from start to finish along
 More coming, lemme catch up with the above first
 
 <a href="#top">
-    <div style="display: inline-block; padding: 10px 15px; background-color: #3498db; color: white; border-radius: 50px; text-align: center; cursor: pointer; box-shadow: 2px 2px 4px rgba(0,0,0,0.2); font-weight: bold;">
-        Top
+    <div style="display: inline-block; padding: 10px; background-color: #3498db; border-radius: 50%; text-align: center; cursor: pointer; box-shadow: 2px 2px 4px rgba(0,0,0,0.2); font-weight: bold;">
+        ⬆️
     </div>
 </a>
 
