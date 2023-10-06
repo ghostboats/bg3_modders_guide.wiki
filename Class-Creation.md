@@ -1,3 +1,4 @@
+<a id="top"></a>
 # Introduction
 This guide is intended to help you create a class mod from start to finish alongside me. It may be slow at times but it's built that way since I'm slow :) Oddly enough, creating a class might be the best thing you can do to first dive into mod creation for baulders gate 3. I'm still learning, but it was a helpful way to start for a complete novice like me. I will only be covering what I say in the goals since this is to help people get started with class creation. BG3 has a wealth of options when it comes to modding and Larian did a great job making everything fairly modular, in my eyes at least. It would be very valuable to see what you can do by visiting the [file insights page](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights) as I will only scratch the surface here. If you want to follow along with the mod I make in this tutorial from cloning the repo, the project dir is there.
 
@@ -64,7 +65,11 @@ This guide is intended to help you create a class mod from start to finish along
 
 More coming, lemme catch up with the above first
 
-
+<a href="#top">
+    <div style="display: inline-block; padding: 10px 15px; background-color: #3498db; color: white; border-radius: 50px; text-align: center; cursor: pointer; box-shadow: 2px 2px 4px rgba(0,0,0,0.2); font-weight: bold;">
+        Top
+    </div>
+</a>
 
 # Setup for modding
 *<sub>If you haven't taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
