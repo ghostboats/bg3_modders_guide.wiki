@@ -85,7 +85,7 @@ Lets take a look at that Quickster folder we made in [getting started](https://g
 Creating a class or a mod in general typically involves creating some sort of .lsx file which corresponds to a .lsx (technically it corresponds to another file type I think but lets just say .lsx for simplicity) in one of the .pak files that already exists in the base game. For example, if we were to unpack Shared.pak, we would find a whole bunch of files, one of them being ClassDescriptions.lsx. The ClassDescriptions.lsx we made above will need to match the ClassDescription.lsx, in terms of format (not content). Basically, if something exists in the base game that we want to mimic, we need to create the corresponding file and entry for it. Enough background, let's do it.
 
 
-*<sub>You can either open files individually or just open the whole folder we created on the desktop (bg3_mods) in getting started. If you wanted to match me so its easier to follow along, I did the latter and opened up the folder bg_mods.
+*<sub>You can either open files individually with some editor or just open the whole folder we created (on the desktop (bg3_mods) in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started)), in visual studio code. If you wanted to match me so its easier to follow along, I did the latter and opened up the folder bg_mods. 
 ## ClassDescription.lsx
 Lets get started with ClassDescription.lsx since its the best jumping off point imo. We will start by opening up our mod folder in visual studio and navigating to the ClassDescription.lsx file we created. Lets take a look at a entry in the Shared.pak ClassDescription file for reference on how to start our ClassDescription.lsx:
 ```<?xml version="1.0" encoding="UTF-8"?>
