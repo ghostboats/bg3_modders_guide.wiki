@@ -5,45 +5,46 @@ This guide is intended to help you create a class mod from start to finish along
 ## Goals
 <details open>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#setup-for-modding">Setup for modding</a></summary>
-[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+<a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a>
 </details>
 
 <details open>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#create-the-most-basic-class-possible">Create the most basic class possible</a></summary>
-[ClassDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#classdescriptionlsx)
+<a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#classdescriptionlsx">ClassDescriptions.lsx</a>
 </details>
 
 <details open>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations">Localizations</a></summary>
-[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+<a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a>
 </details>
 
 <details open>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#pack-and-load-your-mod">Pack and load your mod</a></summary>
-[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+<a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a>
 </details>
 
 <details open>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#add-class-skillsproficiencies-and-bonus-ability-points">Add class skills/proficiencies and bonus ability points</a></summary>
-[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+<a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a>
 </details>
 
 <details open>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#Selectors">Selectors</a></summary>
-[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+<a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a>
 </details>
 
 <details open>
 <summary>Cover Boosts and PassivesAdded/Removed</summary>
-[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+<a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a>
 </details>
 
 <details open>
 <summary>Create two SubClasses</summary>
-[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+<a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a>
 </details>
 
 More coming, lemme catch up with the above first
+
 
 
 
