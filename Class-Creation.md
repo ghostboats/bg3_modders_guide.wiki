@@ -5,7 +5,7 @@ This guide is intended to help you create a class mod from start to finish along
 
 # Goals
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#setup-for-modding">Setup for modding</a></summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#setup-for-modding%EF%B8%8F">Setup for modding</a></summary>
 </details>
 
 <details>
