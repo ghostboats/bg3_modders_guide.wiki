@@ -38,7 +38,7 @@ This guide is intended to help you create a class mod from start to finish along
 <details>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#Selectors">Selectors</a></summary>
 <ul>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#updateselectorattribute">Update selector attribute</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#update-selector-attribute">Update selector attribute</a></li>
 </ul>
 </details>
 
