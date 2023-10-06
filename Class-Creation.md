@@ -8,28 +8,28 @@ This guide is intended to help you create a class mod from start to finish along
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#create-the-most-basic-class-possible">Create the most basic class possible</a></summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#create-the-most-basic-class-possible%EF%B8%8F">Create the most basic class possible</a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#classdescriptionlsx">ClassDescriptions.lsx</a></li>
 </ul>
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations">Localizations</a></summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations%EF%B8%8F">Localizations</a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a></li>
 </ul>
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#pack-and-load-your-mod">Pack and load your mod</a></summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#pack-and-load-your-mod%EF%B8%8F">Pack and load your mod</a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a></li>
 </ul>
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#add-class-skillsproficiencies-and-bonus-ability-points">Add class skills/proficiencies and bonus ability points</a></summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#add-class-skillsproficiencies-and-bonus-ability-points%EF%B8%8F">Add class skills/proficiencies and bonus ability points</a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#abilitieslsx">Abilities.lsx</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#abilitylistslsx">AbilityLists.lsx</a></li>
@@ -41,7 +41,7 @@ This guide is intended to help you create a class mod from start to finish along
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#Selectors">Selectors</a></summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#Selectors%EF%B8%8F">Selectors</a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#update-selector-attribute">Update selector attribute</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#passivelistslsx">PassiveLists.lsx</a></li>
@@ -86,7 +86,7 @@ Lets take a look at that Quickster folder we made in [getting started](https://g
 *<sub>If you are unsure about how to make the loca or lsx files, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name. When you convert via the multitool, make sure you specify the file name and extension</sub> 
 
 
-# Create the most basic class possible
+# Create the most basic class possible[⬆️](#goals)
 Creating a class or a mod in general typically involves creating some sort of .lsx file which corresponds to a .lsx (technically it corresponds to another file type I think but lets just say .lsx for simplicity) in one of the .pak files that already exists in the base game. For example, if we were to unpack Shared.pak, we would find a whole bunch of files, one of them being ClassDescriptions.lsx. The ClassDescriptions.lsx we made above will need to match the ClassDescription.lsx, in terms of format (not content). Basically, if something exists in the base game that we want to mimic, we need to create the corresponding file and entry for it. Enough background, let's do it.
 
 
