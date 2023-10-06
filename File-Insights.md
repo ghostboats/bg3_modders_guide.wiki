@@ -5,9 +5,10 @@ Here you can information about different nodes, attributes, etc of files and the
 1) General Information
 2) Meta.lsx
 3) ClassDescriptions.lsx
+4) Progressions.lsx
 
 
-# Meta.lsx
+# Meta.lsx (TODO)
 Use : Metadata for your mod. All .paks need a meta.lsx file
 ### attribute id's
 
@@ -16,10 +17,32 @@ Use : Metadata for your mod. All .paks need a meta.lsx file
 Use : Base classes information. When creating a new class, this is most likely where to start.
 ### attribute id's
 * **BaseHp** : The base health of the class. Your characters class seems to be this plus 1 though FYI?
-  > any integer
+  > Any integer
 * **CharacterCreationPose** : Self explanatory, typically use a default one unless you plan to make a new pose.
   > UUID
 * **Description** : Description seen when your class is selected on creation
   > Handle
 * **Name** : Name of your class
   > Handle
+
+# Progressions.lsx (TODO)
+Use : Determines what sort of things (passives, spells, etc) your class gets at certain progressions ie. levels
+### attribute id's
+* **Level** : 
+  > Any integer
+* **Name** : 
+  > String of your class name
+* **PassivesAdded** : 
+  > String of the passive name
+* **ProgressionType** : 
+  > Any integer
+* **Selectors** : 
+  > AddSpells()
+  > SelectSkills()
+  > SelectSpells()(TODO check)
+  > SelectPassives()
+  > SelectAbilityBonus()
+* **TableUUID** : 
+  > UUID
+* **UUID** : 
+  > UUID
