@@ -1,24 +1,50 @@
 # Introduction
 This guide is intended to help you create a class mod from start to finish alongside me. It may be slow at times but it's built that way since I'm slow :) Oddly enough, creating a class might be the best thing you can do to first dive into mod creation for baulders gate 3. I'm still learning, but it was a helpful way to start for a complete novice like me. I will only be covering what I say in the goals since this is to help people get started with class creation. BG3 has a wealth of options when it comes to modding and Larian did a great job making everything fairly modular, in my eyes at least. It would be very valuable to see what you can do by visiting the [file insights page](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights) as I will only scratch the surface here. If you want to follow along with the mod I make in this tutorial from cloning the repo, the project dir is there.
 
-<details open>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#create-the-most-basic-class-possible">Create the most basic class possible</a></summary>
-<br>
-
-[ClassDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#ClassDescriptions.lsx)
 
 ## Goals
-* [Setup for modding](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#setup-for-modding)
-* [Create the most basic class possible](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#create-the-most-basic-class-possible)
-* [Localizations](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations)
-* [Pack and load your mod](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#pack-and-load-your-mod)
-* [Add class skills/proficiencies and bonus ability points](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#add-class-skillsproficiencies-and-bonus-ability-points)
-* [Selectors](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#Selectors)
-* Cover Boosts and PassivesAdded/Removed
-* Create two SubClasses
-* More coming, lemme catch up with the above first
-
+<details open>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#setup-for-modding">Setup for modding</a></summary>
+[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
 </details>
+
+<details open>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#create-the-most-basic-class-possible">Create the most basic class possible</a></summary>
+[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+</details>
+
+<details open>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations">Localizations</a></summary>
+[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+</details>
+
+<details open>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#pack-and-load-your-mod">Pack and load your mod</a></summary>
+[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+</details>
+
+<details open>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#add-class-skillsproficiencies-and-bonus-ability-points">Add class skills/proficiencies and bonus ability points</a></summary>
+[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+</details>
+
+<details open>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#Selectors">Selectors</a></summary>
+[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+</details>
+
+<details open>
+<summary>Cover Boosts and PassivesAdded/Removed</summary>
+[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+</details>
+
+<details open>
+<summary>Create two SubClasses</summary>
+[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+</details>
+
+More coming, lemme catch up with the above first
+
 
 
 # Setup for modding
