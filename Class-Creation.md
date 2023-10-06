@@ -10,7 +10,7 @@ This guide is intended to help you create a class mod from start to finish along
 
 <details open>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#create-the-most-basic-class-possible">Create the most basic class possible</a></summary>
-[Placeholder text](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#)
+[ClassDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#classdescriptionlsx)
 </details>
 
 <details open>
