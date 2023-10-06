@@ -316,6 +316,19 @@ Public\Quickster\CharacterCreationPresets\AbilityDistributionPreset.lsx
 </save>
 ```
 
+# Localizations
+Do you remember earlier in our ClassDescriptions.lsx, we generated two handles? We need to put those to use. Inside that Localization/English folder, create your localization file for your mod, so for me Quickster.loca.xml. When you pack your mod it should convert to a loca file. Lets take a look at my xml file.
+
+```
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+	<content contentuid="heb6d4970g5238g4bb8ga932g9dd4357d61ed" version="1">Quickster</content>
+	<content contentuid="hc25377a0g8e44g4645g90c5gee05d6c5e31b" version="1">Gifted a magical set of boots by a mysterious god, the quickster attains speeds once thought impossible.</content>
+</contentList>
+```
+You can see that I took the handles I made for DisplayName and Description in ClassDescriptions.lsx and made them my contentuid in this file. I then write the text I want displayed for that handle.
+
+ 
 # Pack and load your mod
 Almost ready to start running around as your new class. Here is a few images to reference to make sure you are all caught up. First is my project folder for my mod, Quickster. It has all my files and folders for my mod. After that is location of my mod files, which starting from my root folder has the path of Quickster\Public\Quickster\.
 ![img 6](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/6eda143a-e0de-412f-9d7c-15f4fb96c961)
