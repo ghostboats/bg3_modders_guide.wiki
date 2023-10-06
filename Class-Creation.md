@@ -505,6 +505,7 @@ Public\Quickster\Progressions\Progressions.lsx
 ```
 
 Great, we can load this up and see our class and all its glorious default settings. Right now we have alot of basic stuff that most classes have. All we did was override alot of default settings. So let's actually make something unique about this class. We already used the selector attribute, let's see what else we can do with selectors.
+
 *<sub>Up to this point you could have probably copy and pasted alot of this since most classes would require the basic setup I did above. At this point things will be more specific to what my class needs. Understand why im doing it and think about how it could be useful for your class.</sub>
 
 # Selectors
