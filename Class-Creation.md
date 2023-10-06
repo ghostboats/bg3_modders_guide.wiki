@@ -592,6 +592,12 @@ Public\Quickster\Progressions\Progressions.lsx
 Now that we have indicated a passive is to be selected at level 1/character creation, lets create the actual file associated with that UUID, PassiveLists.lsx
 
 ## PassiveLists.lsx
+If you have been following along, you might have noticed the pattern, at least for selectors. We add a selector, with a uuid. Link that UUID to a list, and from the list we select default options. We did it a bit out of order before for the sake of starting off but lets follow that flow for getting this passive selection for our character, since I think it makes more sense this way and we already updated our Progressions.lsx for it. PassiveLists.lsx, like our other list items, needs a list of strings which refer to our passive options we want to present on the progression. Lets look at attributes we will be changing.
+
+### attribute id's
+* **Passives** : Will take a list of passives you want your class to be able to select on passive selection on character creation/progression. We will make the actual passive in another file, for now we just need the names to refer to them. I used Quickster_GottaRun and Quickster_LongJump since I have a passive already in mind. You can add more than two or less even.
+
+* **UUID** : A unique UUID for our list. We generated one already which we put in our progressions. I got cbbe590a-d630-4fa0-b135-c16bdf929ad0.
 
 
 Here is how my file looks after doing all the above:
