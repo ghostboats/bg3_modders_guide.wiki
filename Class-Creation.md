@@ -65,13 +65,13 @@ This guide is intended to help you create a class mod from start to finish along
 
 More coming, lemme catch up with the above first
 
+
+# Setup for modding
 <a href="#top">
     <div style="display: inline-block; padding: 10px; background-color: #3498db; border-radius: 50%; text-align: center; cursor: pointer; box-shadow: 2px 2px 4px rgba(0,0,0,0.2); font-weight: bold;">
         ⬆️
     </div>
 </a>
-
-# Setup for modding
 *<sub>If you haven't taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
 
 Lets take a look at that Quickster folder we made in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started). All of our mod files and folders will go in here. We will cover it when we get to it, but this folder will essentially be packed by our multitool to be used as our mod. As far as im aware, we will only need a few folders and files to get our mod up and running. The bulk of the files we will deal with are .lsx files which are basically xml files. As your mod gets more intricate, you will need to add more folders/files but the following should be all we need to get started making a class. Please make the following folders, subfolders, and files. Note the indentation on entries to indicate the file tree structure, ie. Localization folder has the English folder in it and so forth.
