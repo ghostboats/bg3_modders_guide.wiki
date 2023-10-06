@@ -7,9 +7,7 @@ This guide is intended to help you create a class mod from start to finish along
 
 [ClassDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#ClassDescriptions.lsx)
 
-</details>
-
-# Goals
+## Goals
 * [Setup for modding](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#setup-for-modding)
 * [Create the most basic class possible](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#create-the-most-basic-class-possible)
 * [Localizations](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations)
@@ -19,6 +17,9 @@ This guide is intended to help you create a class mod from start to finish along
 * Cover Boosts and PassivesAdded/Removed
 * Create two SubClasses
 * More coming, lemme catch up with the above first
+
+</details>
+
 
 # Setup for modding
 *<sub>If you haven't taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
