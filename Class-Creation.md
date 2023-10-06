@@ -662,5 +662,5 @@ Public\Quickster\Progressions\Progressions.lsx
 <sub>*Did you remember to update your localization file when you made your handles, like I said [here?](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations)</sub>
 
 
-
+[Return to top](#Introduction)
 COMING SOON (Last update oct 6)
