@@ -19,10 +19,10 @@ Use: Base classes information. When creating a new class, this is most likely wh
 ### attribute id's
 * **BaseHp** : The base health of the class. Your character's class seems to be this plus 1 though FYI?
   > Any integer
-* **CharacterCreationPose** : Self explanatory, typically use a default one unless you plan to make a new pose.
-  > UUID
+* **CharacterCreationPose** : A UUID value that must point to some asset of your character posing on character creation. Typically use a default one unless you plan to make a new pose which would be alot more work than worth.
+  > UUID which must link to some asset (TODO)
 * **ClassEquipment** : Determines the default equipment for the class upon creation.
-  > FixedString
+  > Some string relating to your class equipment asset (TODO)
 * **ClassHotbarColumns** : Specifies the number of hotbar columns available for the class abilities.
   > Any integer
 * **CommonHotbarColumns** : Determines the number of hotbar columns common across the class.
@@ -40,7 +40,7 @@ Use: Base classes information. When creating a new class, this is most likely wh
 * **Name** : Name of your class.
   > FixedString
 * **PrimaryAbility** : Indicates the primary ability for the class.
-  > uint8 (HOLDERS as exact meaning is not provided)
+  > Integer 1 to 6
 * **ProgressionTableUUID** : UUID for the progression table of the class.
   > UUID
 * **SoundClassType** : The type of sound linked with the class.
