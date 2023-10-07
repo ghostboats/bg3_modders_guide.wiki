@@ -15,16 +15,50 @@ Use : Metadata for your mod. All .paks need a meta.lsx file
 
 
 # ClassDescriptions.lsx[⬆️](#jump-to)
-Use : Base classes information. When creating a new class, this is most likely where to start.
+Use: Base classes information. When creating a new class, this is most likely where to start.
 ### attribute id's
-* **BaseHp** : The base health of the class. Your characters class seems to be this plus 1 though FYI?
+* **BaseHp** : The base health of the class. Your character's class seems to be this plus 1 though FYI?
   > Any integer
 * **CharacterCreationPose** : Self explanatory, typically use a default one unless you plan to make a new pose.
   > UUID
-* **Description** : Description seen when your class is selected on creation
+* **ClassEquipment** : Determines the default equipment for the class upon creation.
+  > FixedString
+* **ClassHotbarColumns** : Specifies the number of hotbar columns available for the class abilities.
+  > Any integer
+* **CommonHotbarColumns** : Determines the number of hotbar columns common across the class.
+  > Any integer
+* **Description** : Description seen when your class is selected on creation.
   > Handle
-* **Name** : Name of your class
+* **DisplayName** : Display name of the class in game menus.
   > Handle
+* **HpPerLevel** : Amount of health points gained per level.
+  > Any integer
+* **ItemsHotbarColumns** : Specifies the number of hotbar columns for items.
+  > Any integer
+* **LearningStrategy** : Determines how the class learns abilities.
+  > uint8 (HOLDERS as exact meaning is not provided)
+* **Name** : Name of your class.
+  > FixedString
+* **PrimaryAbility** : Indicates the primary ability for the class.
+  > uint8 (HOLDERS as exact meaning is not provided)
+* **ProgressionTableUUID** : UUID for the progression table of the class.
+  > UUID
+* **SoundClassType** : The type of sound linked with the class.
+  > FixedString
+* **SpellCastingAbility** : Indicates the ability score used for spellcasting.
+  > uint8 (HOLDERS as exact meaning is not provided)
+* **UUID** : Unique identifier for the class.
+  > UUID
+* **HasGod** : Specifies whether the class has a deity.
+  > bool
+* **MulticlassSpellcasterModifier** : Modifier applied when multiclassing with spellcasting classes.
+  > double
+* **MustPrepareSpells** : Determines if the class needs to prepare spells before casting.
+  > bool
+* **ParentGuid** : UUID of the parent class (for subclasses).
+  > UUID
+* **SpellList** : UUID of the list of spells available to the class.
+  > UUID
 
 # Progressions.lsx[⬆️](#jump-to)
 Use : Determines what sort of things (passives, spells, etc) your class gets at certain progressions ie. levels
