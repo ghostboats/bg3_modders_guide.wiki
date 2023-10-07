@@ -715,4 +715,4 @@ That should do it! Go load up your game and select your class. You should see a 
 [Return to top](#Introduction)
 
 
-COMING SOON (Last update oct 6)
+COMING SOON (Last update oct 7)
