@@ -162,7 +162,7 @@ Lets get started with ClassDescription.lsx since its the best jumping off point 
 ```
 <sub>Note the "..." to indicate more lines after. I have chosen to show just this first class and subclass entry for an example.</sub>
 
-As I said before, we are only going to concern ourselves with the most basic stuff to make a class here. As you may have guessed from looking, classes are organized between opening and closing child tags. Each child block houses a class or subclass. In our example we have our base class, Berserker, and right below it is its subclass entry. Let's start by copying the general format we see above, essentially only taking the tags of the xml:
+As I said before, we are only going to concern ourselves with the most basic stuff to make a class here. As you may have guessed from looking, classes are organized between opening and closing child tags. Each child block houses a class or subclass. In our example we have our base class, Berserker, and right below it is its subclass entry. We can see its a subclass by seeing that the attribute id ParentGuid has a value that matches the UUID of its parent above it. Let's start by copying the general format we see above, essentially only taking the tags of the xml. Lets not worry about subclasses for now:
 
                                
 Public\Quickster\ClassDescription\ClassDescription.lsx
