@@ -35,8 +35,8 @@ Use: Base classes information. When creating a new class, this is most likely wh
   > Any integer
 * **ItemsHotbarColumns** : Specifies the number of hotbar columns available for the characters items, typically 2
   > Any integer, suggest 2
-* **LearningStrategy** : Determines how the class learns abilities.
-  > uint8 (HOLDERS as exact meaning is not provided)
+* **LearningStrategy** : Determines how the class learns abilities, not to sure? (TODO)
+  > 0,1, or 2 i believe are the options
 * **Name** : Name of your class.
   > FixedString
 * **PrimaryAbility** : Indicates the primary ability for the class.
