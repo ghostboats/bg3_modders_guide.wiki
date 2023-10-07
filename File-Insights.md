@@ -23,18 +23,18 @@ Use: Base classes information. When creating a new class, this is most likely wh
   > UUID which must link to some asset (TODO)
 * **ClassEquipment** : Determines the default equipment for the class upon creation.
   > Some string relating to your class equipment asset (TODO)
-* **ClassHotbarColumns** : Specifies the number of hotbar columns available for the class abilities.
-  > Any integer
-* **CommonHotbarColumns** : Determines the number of hotbar columns common across the class.
-  > Any integer
+* **ClassHotbarColumns** : Specifies the number of hotbar columns available for the characters class abiities, typically 5 (althought it gives 6 ingame)?
+  > Any integer, suggest 5
+* **CommonHotbarColumns** : Specifies the number of hotbar columns available for the characters common abiities, typically 9 (althought it gives 8 ingame)?
+  > Any integer, suggest 9
 * **Description** : Description seen when your class is selected on creation.
   > Handle
 * **DisplayName** : Display name of the class in game menus.
   > Handle
 * **HpPerLevel** : Amount of health points gained per level.
   > Any integer
-* **ItemsHotbarColumns** : Specifies the number of hotbar columns for items.
-  > Any integer
+* **ItemsHotbarColumns** : Specifies the number of hotbar columns available for the characters items, typically 2
+  > Any integer, suggest 2
 * **LearningStrategy** : Determines how the class learns abilities.
   > uint8 (HOLDERS as exact meaning is not provided)
 * **Name** : Name of your class.
