@@ -46,7 +46,7 @@ Use: Base classes information. When creating a new class, this is most likely wh
 * **SoundClassType** : The type of sound linked with the class.
   > FixedString
 * **SpellCastingAbility** : Indicates the ability score used for spellcasting.
-  > uint8 (HOLDERS as exact meaning is not provided)
+  > Integer 1 to 6
 * **UUID** : Unique identifier for the class.
   > UUID
 * **HasGod** : Specifies whether the class has a deity.
