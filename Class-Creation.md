@@ -221,7 +221,7 @@ Public\Quickster\ClassDescription\ClassDescription.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
-    <version major="4" minor="0" revision="9" build="314"/>
+    <version major="4" minor="3" revision="0" build="333"/>
     <region id="ClassDescriptions">
         <node id="root">
             <children>
@@ -307,7 +307,7 @@ Public\Quickster\Progressions\Progressions.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
-    <version major="4" minor="0" revision="9" build="328"/>
+    <version major="4" minor="3" revision="0" build="333"/>
     <region id="Progressions">
         <node id="root">
             <children>
@@ -336,7 +336,7 @@ Public\Quickster\Progressions\Progressions.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
-    <version major="4" minor="0" revision="9" build="328"/>
+    <version major="4" minor="3" revision="0" build="333"/>
     <region id="Progressions">
         <node id="root">
             <children>
@@ -360,7 +360,7 @@ Public\Quickster\CharacterCreationPresets\AbilityDistributionPreset.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
-    <version major="4" minor="0" revision="9" build="307"/>
+    <version major="4" minor="3" revision="0" build="333"/>
     <region id="AbilityDistributionPresets">
         <node id="root">
             <children>
@@ -439,7 +439,7 @@ Public\Quickster\DefaultValues\Abilities.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
-    <version major="4" minor="2" revision="0" build="333"/>
+    <version major="4" minor="3" revision="0" build="333"/>
     <region id="DefaultValues">
         <node id="root">
             <children>
@@ -469,7 +469,7 @@ Public\Quickster\Lists\AbilityLists.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
-  <version major="4" minor="0" revision="9" build="328" />
+  <version major="4" minor="3" revision="0" build="333"/>
   <region id="AbilityLists">
     <node id="root">
       <children>
@@ -530,7 +530,7 @@ Public\Quickster\Lists\SkillLists.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
-  <version major="4" minor="2" revision="0" build="333"/>
+  <version major="4" minor="3" revision="0" build="333"/>
   <region id="SkillLists">
     <node id="root">
       <children>
@@ -551,7 +551,7 @@ Public\Quickster\Progressions\Progressions.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
-  <version major="4" minor="2" revision="0" build="333"/>
+  <version major="4" minor="3" revision="0" build="333"/>
   <region id="Progressions">
     <node id="root">
       <children>
@@ -583,7 +583,7 @@ Public\Quickster\Progressions\Progressions.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
-  <version major="4" minor="2" revision="0" build="333"/>
+  <version major="4" minor="3" revision="0" build="333"/>
   <region id="Progressions">
     <node id="root">
       <children>
@@ -618,7 +618,7 @@ Public\Quickster\Lists\PassiveLists.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
-  <version major="4" minor="2" revision="0" build="333"/>
+  <version major="4" minor="3" revision="0" build="333"/>
   <region id="PassiveLists">
     <node id="root">
       <children>
@@ -653,7 +653,7 @@ Public\Quickster\Progressions\Progressions.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
-  <version major="4" minor="2" revision="9" build="333"/>
+  <version major="4" minor="3" revision="0" build="333"/>
   <region id="ProgressionDescriptions">
     <node id="root">
       <children>
