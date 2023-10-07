@@ -662,7 +662,24 @@ Public\Quickster\Progressions\Progressions.lsx
 ```
 <sub>*Did you remember to update your localization file when you made your handles, like I said [here?](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations)</sub>
 
+## Passive.txt
+As our mod grows, we have to make sure we structure our project/mod folder and its subdirectories correctly. Before we start the next step take a moment to make a few folders.
 
+
+### data name
+* **DisplayName** : 
+ 
+* **Description** : 
+
+* **Icon** : 
+
+* **Properties** : 
+
+* **Boosts** : 
+
+Here is how my file looks after doing all the above:
+
+ 
 [Return to top](#Introduction)
 
 
