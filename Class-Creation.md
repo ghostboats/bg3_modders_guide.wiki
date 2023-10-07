@@ -1,3 +1,10 @@
+
+**Version Details:**
+- `MAJOR = 4`
+- `MINOR = 0`
+- `REVISION = 9`
+- `BUILD = 328`
+
 # Introduction
 This guide is intended to help you create a class mod from start to finish alongside me. It may be slow at times but it's built that way since I'm slow :) Oddly enough, creating a class might be the best thing you can do to first dive into mod creation for baulders gate 3. I'm still learning, but it was a helpful way to start for a complete novice like me. I will only be covering what I say in the goals since this is to help people get started with class creation. BG3 has a wealth of options when it comes to modding and Larian did a great job making everything fairly modular, in my eyes at least. It would be very valuable to see what you can do by visiting the [file insights page](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights) as I will only scratch the surface here. If you want to follow along with the mod I make in this tutorial from cloning the repo, the project dir is there.
 
@@ -94,7 +101,9 @@ Creating a class or a mod in general typically involves creating some sort of .l
 *<sub>You can either open files individually with some editor or just open the whole folder we created (on the desktop (bg3_mods) in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started)), in visual studio code. If you wanted to match me so its easier to follow along, I did the latter and opened up the folder bg_mods. 
 ## ClassDescription.lsx
 Lets get started with ClassDescription.lsx since its the best jumping off point imo. We will start by opening up our mod folder in visual studio and navigating to the ClassDescription.lsx file we created. Lets take a look at a entry in the Shared.pak ClassDescription file for reference on how to start our ClassDescription.lsx:
-```<?xml version="1.0" encoding="UTF-8"?>
+```
+<version major="`MAJOR`" minor="`MINOR`" revision="`REVISION`" build="`BUILD`"/>
+<?xml version="1.0" encoding="UTF-8"?>
 <save>
     <version major="4" minor="0" revision="9" build="314"/>
     <region id="ClassDescriptions">
@@ -169,7 +178,7 @@ Public\Quickster\ClassDescription\ClassDescription.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
-  <version major="4" minor="0" revision="9" build="328"/>
+  <version major="4" minor="3" revision="0" build="333"/>
     <region id="ClassDescriptions">
         <node id="root">
             <children>
@@ -180,7 +189,7 @@ Public\Quickster\ClassDescription\ClassDescription.lsx
     </region>
 </save>
 ```
-The version major number and revision need to be up to date, maybe build to? I think it has to match the same fields in your meta.lsx which has to be up to date with the current bg3 patch i believe. Anyways, all the attributes for our class will be within that ClassDescription node. Let's get started with our attributes:
+The version major number and revision need to be up to date, maybe build to? Keep up with patches. Anyways, all the attributes for our class will be within that ClassDescription node. Let's get started with our attributes:
 
 ### attribute id's
 * **BaseHp** : While not required, I see very few cases where you will not want to set a base health for your class. Calling it base health feels like a lie. Im assuming all classes are created from a true base class which must have 1 hp because for some reason it adds your BaseHp value plus one to you character when you start the game (NEED TO CONFIRM). We should put some thought into our class so in my case, the class is going to be a high movement speed melee fighter. He should be zipping in and out of fights without worry but if he does get hit it could be lethal to balance such mobility and damage. I will give him 6 hp for now.
