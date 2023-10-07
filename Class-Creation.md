@@ -663,7 +663,7 @@ Public\Quickster\Progressions\Progressions.lsx
 <sub>*Did you remember to update your localization file when you made your handles, like I said [here?](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations)</sub>
 
 ## Passive.txt
-As our mod grows, we have to make sure we structure our project/mod folder and its subdirectories correctly. Before we start the next step take a moment to make a few folders. Stats\Generated\Data\
+As our mod grows, we have to make sure we structure our project/mod folder and its subdirectories correctly. Before we start the next step take a moment to make a few folders. Inside our {mod_name}\Public\{mod_name} folder, we need to make a folder called Stats which has a folder called Generated in it. Inside Generated we want to make a folder called Data. And finally, inside that Data folder, we want to make a file called Passive.txt. Your data folder will be used for actions and effects you want characters to use/have. Things like interrupts, passives, spells, etc. You also probably noticed its not a xml/lsx file. This is the first text file we are looking at and its format is different from the lsx as expected. It simply contains entries, a type (in this case PassiveData), and data fields. 
 
 
 ### data name
@@ -679,6 +679,16 @@ As our mod grows, we have to make sure we structure our project/mod folder and i
 
 Here is how my file looks after doing all the above:
 
+Public\Quickster\Stats\Generated\Data\Passive.txt
+```
+new entry "TravellingSalesman_Traveller"
+type "PassiveData"
+data "DisplayName" ";1"
+data "Description" ";1"
+data "Icon" "PassiveFeature_FightingStyle_Archery"
+data "Properties" "Highlighted"
+data "Boosts" "ActionResourceMultiplier(Movement,175,0)"
+```
  
 [Return to top](#Introduction)
 
