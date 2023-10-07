@@ -710,6 +710,8 @@ data "Properties" "Highlighted"
 data "Boosts" "ApplyStatus(SELF,MOBILE_NO_AOO_SOURCE,100,1)"
 ```
  
+That should do it! Go load up your game and select your class. You should see a new selection menu appear for it where you can select your passive from the two. Once you get control of your character, test out the passive to make sure it works. In my case, I simply turned on turn based mode and could see my character could now move way past the default 10 m thanks to the Gotta Run! passive I added.
+
 [Return to top](#Introduction)
 
 
