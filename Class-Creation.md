@@ -15,6 +15,7 @@ This guide is intended to help you create a class mod from start to finish along
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#create-the-most-basic-class-possible%EF%B8%8F">Create the most basic class possible</a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#classdescriptionlsx">ClassDescriptions.lsx</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#progressionslsx">Progressions.lsx</a></li>
 </ul>
 </details>
 
@@ -86,7 +87,7 @@ Let's take a look at the parent/root folder we made for our mod in [getting star
       *  Progressions : Will house your class progression information files
          * Progressions.lsx : Where you will create your progression table for your class
       *  CharacterCreationPresets : House your ability points presets
-         * AbilityDistributionPreset.lsx : Where you set the starting ability points for your class
+         * AbilityDistributionPresets.lsx : Where you set the starting ability points for your class
 
 *<sub>If you are unsure about how to make the loca or lsx files, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name. When you convert via the multitool, make sure you specify the file name and extension</sub> 
 
@@ -350,10 +351,10 @@ Public\Quickster\Progressions\Progressions.lsx
 </save>
 ```
 
-## AbilityDistributionPreset.lsx
-The last file we need to touch. The AbilityDistributionPreset file is meant to set up your classes starting ability points. Let's grab an entry in the game data that we can copy and paste to our AbilityDistributionPreset.lsx. The entry is pretty self explanatory, just set the ability points how you want for your class. I set mine below. Remember the classUUID we generated before in ClassDescriptions.lsx? Make sure to put that for your ClassUUID here as well as generate another UUID for this AbilityDistributionPreset (less detail on repetitive stuff as we go along since I'm assuming you are following this guide from the beginning). 
+## AbilityDistributionPresets.lsx
+The last file we need to touch. The AbilityDistributionPresets file is meant to set up your classes starting ability points. Let's grab an entry in the game data that we can copy and paste to our AbilityDistributionPresets.lsx. The entry is pretty self explanatory, just set the ability points how you want for your class. I set mine below. Remember the classUUID we generated before in ClassDescriptions.lsx? Make sure to put that for your ClassUUID here as well as generate another UUID for this AbilityDistributionPreset (less detail on repetitive stuff as we go along since I'm assuming you are following this guide from the beginning). 
 
-Public\Quickster\CharacterCreationPresets\AbilityDistributionPreset.lsx
+Public\Quickster\CharacterCreationPresets\AbilityDistributionPresets.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
