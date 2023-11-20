@@ -482,7 +482,7 @@ Public\Quickster\Lists\AbilityLists.lsx
 </save>
 ```
 
-## Skill.lsx
+## Skills.lsx
 Lets grab an entry from an existing Skills.lsx entry and modify it for our use. This file is used to determine what our default selected skills will be (for our class specifically). Like Abiities.lsx, we will need to create a SkillList.lsx entry for the default settings we make here. Let me cover the attributes I changed and below you can see an example of the file after.
 
 ### attribute id's
@@ -515,8 +515,8 @@ Public\Quickster\DefaultValues\Skills.lsx
 </save>
 ```
 
-## SkillList.lsx
-Like Abilities.lsx and AbilityList.lsx, we need to create a Skills.lsx for SkillsList.lsx. This will allow your class to pick certain skills/proficiencies, with the Skills.lsx holding the default ones when you click to open the menu for it.
+## SkillLists.lsx
+Like Abilities.lsx and AbilityLists.lsx, we need to create a SkillLists.lsx for Skills.lsx. This will allow your class to pick certain skills/proficiencies, with the Skills.lsx holding the default ones when you click to open the menu for it.
 
 ### attribute id's
 * **Skills** : Will take a list of skills you want your class to be able to select on skill selection on character creation. My class will be speed based and a bit of magic to maybe give buffs to mobility? Idk, so anyways I added Athletics, Acrobatics, Arcana, SleightOfHand, Perception for values.
@@ -544,7 +544,7 @@ Public\Quickster\Lists\SkillLists.lsx
 ```
 
 ## Linking
-We have created our files but we dont have anything that refers to them. Our progressions.lsx determines what sort of stuff we see upon character creation/levelups. Since we need to see this menu for bonus ability points when our character is created, we need this tied to our level one progression. Open up our progressions file we made before. I will cover this more later (TODO link), but we need to add a selector in our progressions table. Below you can see how I did it, but make sure to include your uuid's that you made for AbilityList.lsx and SkillLists.lsx, not mine.
+We have created our files but we dont have anything that refers to them. Our progressions.lsx determines what sort of stuff we see upon character creation/levelups. Since we need to see this menu for bonus ability points when our character is created, we need this tied to our level one progression. Open up our progressions file we made before. I will cover this more later (TODO link), but we need to add a selector in our progressions table. Below you can see how I did it, but make sure to include your uuid's that you made for AbilityLists.lsx and SkillLists.lsx, not mine.
 
 Public\Quickster\Progressions\Progressions.lsx
 ```
