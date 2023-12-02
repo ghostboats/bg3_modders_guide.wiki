@@ -1,6 +1,6 @@
 # Intro
 
-This section is designed to help you get everything set up, especially for the next section where I will create a class with examples. I will include examples along the way best I can. I am hoping to be extra through for the sake of clarity, but a rough TLDR can be found at the bottom. I highly discourage you from using it. Mimicry leads to confusion, understanding leads to success.
+This section is designed to help you get everything set up, especially for the next section where I will create a class with examples. I will include examples along the way best I can. I am hoping to be extra through for the sake of clarity, but a rough TLDR can be found at the bottom. I highly discourage you from using it. Mimicry leads to confusion, understanding leads to success. If you really want to skip even this though while knowing nothing, head over to [class creation](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation) to get started.
 
 Prerequisites:
 * Have BG3 installed (duh?)
