@@ -694,7 +694,7 @@ so now I just need to add the data fields I mentioned earlier. Here is what I di
 
 * **Boosts** : What your passive actually does. Do better understand your options see file insights. I want to make this passive increase my move speed so I found an existing boost that does that and tweaked it to my liking. I used "ActionResourceMultiplier(Movement,175,0)".
 
-I repeated this for my second entry but tailored to that passive.
+I repeated this for my second entry but tailored to that passive. This meant adding a boost I found that already exists under a entry for "Athlete_StandUp" in the Passive.txt file of the game since it increases jump: data "Boosts" "JumpMaxDistanceMultiplier(1.5)". I adjusted my related localizations for DisplayName and Description as well.
 
 Here is how my file looks after doing all the above:
 
@@ -714,7 +714,7 @@ data "DisplayName" "h0d1694d6gad2eg4361gb723g70a78e80e615;1"
 data "Description" "h5dc1bb71g31b4g4c67g9eb0ga6dfcd323191;1"
 data "Icon" "PassiveFeature_FightingStyle_Defense"
 data "Properties" "Highlighted"
-data "Boosts" "ApplyStatus(SELF,MOBILE_NO_AOO_SOURCE,100,1)"
+data "Boosts" "JumpMaxDistanceMultiplier(1.5)"
 ```
  
 That should do it! Go load up your game and select your class. You should see a new selection menu appear for it where you can select your passive from the two. Once you get control of your character, test out the passive to make sure it works. In my case, I simply turned on turn based mode and could see my character could now move way past the default 10 m thanks to the Gotta Run! passive I added.
@@ -722,4 +722,4 @@ That should do it! Go load up your game and select your class. You should see a 
 [Return to top](#Introduction)
 
 
-COMING SOON (Last update oct 7)
+COMING SOON (Last update jan 5)
