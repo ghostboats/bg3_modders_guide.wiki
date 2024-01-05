@@ -4,7 +4,7 @@ Here you can information about different nodes, attributes, etc of files and the
 # Jump To
 1) [General Knowledge](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#general-knowledge%EF%B8%8F)
 2) [Meta.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#metalsx%EF%B8%8F)
-3) [ClassDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#classdescriptionslsx%EF%B8%8F) [Download](https://raw.githubusercontent.com/ghostboats/bg3_modders_guide/prod/bg3_lsx_files/ClassDescriptions.lsx)
+3) [ClassDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#classdescriptionslsx%EF%B8%8F)  [Right-click and select "Save link as..." to download](https://raw.githubusercontent.com/ghostboats/bg3_modders_guide/prod/bg3_lsx_files/ClassDescriptions.lsx)
 4) [Progressions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#progressionslsx%EF%B8%8F)
 
 # General Knowledge[⬆️](#jump-to)
