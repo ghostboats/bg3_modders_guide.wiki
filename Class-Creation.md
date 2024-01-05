@@ -632,7 +632,7 @@ Public\Quickster\Lists\PassiveLists.lsx
 ```
 
 ## ProgressionDescriptions.lsx
-Earlier I mentioned how in our SelectPassives parameter, our last one relates to a file called ProgressionDescriptions.lsx. This file will handle linking the description of our progression (in this case a passive) to a localization entry, so handles like we had for ClassDescriptions.lsx.
+Earlier, I mentioned how [SelectPassives](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#updateselectorattribute) last parameter relates to a file called ProgressionDescriptions.lsx. This file will handle linking the description of our progression (in this case a passive) to a localization entry, so handles like we had for ClassDescriptions.lsx.
 
 
 ### attribute id's
