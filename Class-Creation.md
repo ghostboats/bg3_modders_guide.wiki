@@ -718,7 +718,30 @@ That should do it! Go load up your game and select your class. You should see a 
 Our class is really starting to come together. Lets add more to our class to fully flesh it out. This involved adding two more attributes to our Progressions.lsx, Boosts and PassivesAdded/Removed.
 
 ## Boosts
+Not to be confused with boosts from our data.txt file, boosts is an attribute added in our progressions to mark, well, boosts. This covers things like our proficiency bonuses, proficiency, action resource, etc for our class. If we load up our class right now, we see that we dont have any sort of proficiency in anything (excluding the start proficiencies we get from race)! We suck! No matter, lets get good. Remember our Progressions.lsx file? Lets add in our new attribute. We can add multiple entries at once, just seperated by a ;.
 
+Public\Quickster\Progressions\Progressions.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="3" revision="0" build="333"/>
+  <region id="Progressions">
+    <node id="root">
+      <children>
+        <node id="Progression">
+          <attribute id="Boosts" type="LSString" value="ProficiencyBonus(SavingThrow,Dexterity);ProficiencyBonus(SavingThrow,Charisma);Proficiency(LightArmor)"/>
+          <attribute id="Level" type="uint8" value="1"/>
+          <attribute id="Name" type="LSString" value="Quickster"/>
+          <attribute id="ProgressionType" type="uint8" value="0"/>
+          <attribute id="Selectors" type="LSString" value="SelectPassives(cbbe590a-d630-4fa0-b135-c16bdf929ad0,1,Quickster_Passives_Level1);SelectSkills(30dea46e-feae-4637-85ce-d4cc7a5ae256,2);SelectAbilityBonus(98ef1592-87ad-4b85-9583-70c3b12037a9,AbilityBonus,2,1)"/>
+          <attribute id="TableUUID" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
+          <attribute id="UUID" type="guid" value="cfc536d4-10fa-4342-a447-dd952f4a6df7"/>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
 
 
 ## PassivesAdded/Removed
