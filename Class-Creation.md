@@ -22,14 +22,10 @@ This guide is intended to help you create a class mod from start to finish along
 
 <details>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations%EF%B8%8F">Localizations</a></summary>
-<ul>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a></li>
-</ul>
 </details>
 
 <details>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#pack-and-load-your-mod%EF%B8%8F">Pack and load your mod</a></summary>
-
 </details>
 
 <details>
@@ -56,7 +52,8 @@ This guide is intended to help you create a class mod from start to finish along
 <details>
 <summary>Boosts and PassivesAdded/Removed (Progressions.lsx)</summary>
 <ul>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#boosts">Boosts</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#passivesadded/removed">PassivesAdded/Removed</a></li>
 </ul>
 </details>
 
