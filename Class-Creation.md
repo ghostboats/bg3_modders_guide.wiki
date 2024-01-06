@@ -775,7 +775,7 @@ Public\Quickster\Progressions\Progressions.lsx
 Here we can see that I added a new attribute, PassivesAdded and I gave it the value Zoomies, which I will need to use when making our entry in our Passive.txt file, like we did before for LongJump and GottaRun. Previously since we were creating a passive list that we wanted players to choose from, we had to create some extra files like PassiveLists.lsx. In this case since its just a single passive that will automatically get added to our class, we dont need to add as much abstraction. Without as much fluff around it, lets make this passive a bit more complex, here is my entry in Passive.txt for zoomies.
 
 Public\Quickster\Stats\Generated\Data\Passive.txt
-'''
+```
 new entry "Quickster_Zoomies"
 type "PassiveData"
 data "DisplayName" "h98458680g0b0bg4587gba79gf61b63e67e73"
@@ -785,7 +785,7 @@ data "Properties" "Highlighted"
 data "StatFunctorsContext" "OnAttack"
 data "Conditions" "IsAttack()"
 data "StatFunctors" "JumpMaxDistanceMultiplier(199)
-'''
+```
 
 [Return to top](#Introduction)
 
