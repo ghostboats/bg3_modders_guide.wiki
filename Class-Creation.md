@@ -29,9 +29,7 @@ This guide is intended to help you create a class mod from start to finish along
 
 <details>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#pack-and-load-your-mod%EF%B8%8F">Pack and load your mod</a></summary>
-<ul>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a></li>
-</ul>
+
 </details>
 
 <details>
