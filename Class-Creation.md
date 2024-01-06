@@ -568,10 +568,10 @@ Great, we can load this up and see our class and all its glorious default settin
 *<sub>Up to this point you could have probably copy and pasted alot of this since most classes would require the basic setup I did above. At this point things will be more specific to what my class needs. Understand why im doing it and think about how it could be useful for your class.</sub>
 
 # Selectors[⬆️](#goals)
-We have already implemented a selector when we added our skills and ability bonuses so you may have a guess as to what they do. I hope you do because im not totally sure myself 👍 If I had to take a stab at it, it appears to be used for when you need to make some sort of selection menu, as the name applies. For example, if we wanted our character to choose between two different passives, we need to make a selector for it so it will make a menu for us to pick one of the passives on character creation/level up. Inside the selector ()'s, you will need to add the parameters for it. Typically this is the uuid as the first parameter and the next ones deciding how many options you can choose, the default, etc deliminated by commas. It would be different for each selector which I cover in file info. You saw how adding the selectors for skills and ability bonus added those extra menus onto the screen (if you tried to load you mod up before it, you would have saw it didnt have the menus for them), so lets make a menu for a passive selection by adding another selector. You can find more selector options in [file info](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#progressionslsx), it would be very useful to see what you can do. Lets get started on adding that passive selection menu by creating a new entry in our selection attribute.
+We have already implemented a selector when we added our skills and ability bonuses so you may have a guess as to what they do. I hope you do because im not totally sure myself 👍. If I had to take a stab at it, it appears to be used for when you need to make some sort of selection menu, as the name applies. For example, if we wanted our character to choose between two different passives, we need to make a selector for it so it will make a menu for us to pick one of the passives on character creation/level up. Inside the selector ()'s, you will need to add the parameters for it. Typically this is the uuid as the first parameter and the next ones deciding how many options you can choose, the default, etc deliminated by commas. It would be different for each selector which I cover in file info. You saw how adding the selectors for skills and ability bonus added those extra menus onto the screen (if you tried to load you mod up before it, you would have saw it didnt have the menus for them), so lets make a menu for a passive selection by adding another selector. You can find more selector options in [file info](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#progressionslsx), it would be very useful to see what you can do. Lets get started on adding that passive selection menu by creating a new entry in our selection attribute.
 
 ## Update selector attribute
-As I mentioned, there are different selector functions, but we are focusing on SelectPassives(). Like all selectors we will need to generate a UUID for this as well as fill in the other parameters. This happens in our Progressions.lsx in case you forgot. SelectPassives()'s selectors takes 3 parameters (TODO as far as i know). In this order they are UUID, level (TODO, i think), and the name you use to link to a file we go over later [ProgressionDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#progressiondescriptionslsx). Look at my file below for an example after I added them in.
+As I mentioned, there are different selector functions, but we are focusing on SelectPassives(). Like all selectors, we will need to generate a UUID for this as well as fill in the other parameters. This happens in our Progressions.lsx in case you forgot. SelectPassives()'s selectors takes 3 parameters (TODO as far as i know). In this order they are UUID, level (TODO, i think), and the name you use to link to a file we go over later [ProgressionDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#progressiondescriptionslsx). Look at my file below for an example after I added them in.
 
 Public\Quickster\Progressions\Progressions.lsx
 ```
@@ -687,7 +687,7 @@ so now I just need to add the data fields I mentioned earlier. Here is what I di
 
 * **Properties** : I think these are like effects and things like that. We put "Highlighted" but i need to test (TODO)
 
-* **Boosts** : What your passive actually does. Do better understand your options see file insights. I want to make this passive increase my move speed so I found an existing boost that does that and tweaked it to my liking. I used "ActionResourceMultiplier(Movement,175,0)".
+* **Boosts** : What your passive actually does. To better understand your options, see file insights. I want to make this passive increase my move speed so I found an existing boost that does that and tweaked it to my liking. I used "ActionResourceMultiplier(Movement,175,0)".
 
 I repeated this for my second entry but tailored to that passive. This meant adding a boost I found that already exists under a entry for "Athlete_StandUp" in the Passive.txt file of the game since it increases jump: data "Boosts" "JumpMaxDistanceMultiplier(1.5)". I adjusted my related localizations for DisplayName and Description as well.
 
@@ -718,7 +718,7 @@ That should do it! Go load up your game and select your class. You should see a 
 Our class is really starting to come together. Lets add more to our class to fully flesh it out. This involved adding two more attributes to our Progressions.lsx, Boosts and PassivesAdded/Removed.
 
 ## Boosts
-Not to be confused with boosts from our data.txt file, boosts is an attribute added in our progressions to mark, well, boosts. This covers things like our proficiency bonuses, proficiency, action resource, etc for our class. If we load up our class right now, we see that we dont have any sort of proficiency in anything (excluding the start proficiencies we get from race)! We suck! No matter, lets get good. Remember our Progressions.lsx file? Lets add in our new attribute. We can add multiple entries at once, just seperated by a ;.
+Not to be confused with boosts from our data.txt file, boosts is an attribute added in our progressions to mark things that are kind of like passives for our class. This covers things like our proficiency bonuses, proficiency, action resource, etc for our class. If we load up our class right now, we see that we dont have any sort of proficiency in anything (excluding the start proficiencies we get from race)! We suck! No matter, lets get good. Remember our Progressions.lsx file? Lets add in our new attribute. We can add multiple entries at once, just separated by a ;.
 
 Public\Quickster\Progressions\Progressions.lsx
 ```
@@ -729,7 +729,7 @@ Public\Quickster\Progressions\Progressions.lsx
     <node id="root">
       <children>
         <node id="Progression">
-          <attribute id="Boosts" type="LSString" value="ProficiencyBonus(SavingThrow,Dexterity);ProficiencyBonus(SavingThrow,Charisma);Proficiency(LightArmor)"/>
+          <attribute id="Boosts" type="LSString" value="ProficiencyBonus(SavingThrow,Dexterity);ProficiencyBonus(SavingThrow,Charisma);Proficiency(LightArmor);Proficiency(SimpleWeapons)"/>
           <attribute id="Level" type="uint8" value="1"/>
           <attribute id="Name" type="LSString" value="Quickster"/>
           <attribute id="ProgressionType" type="uint8" value="0"/>
