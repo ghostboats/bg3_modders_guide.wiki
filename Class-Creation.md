@@ -746,7 +746,46 @@ Public\Quickster\Progressions\Progressions.lsx
 
 
 ## PassivesAdded/Removed
+Lets cover to different attributes here that are fairly similar, PassivesAdded and PassivesRemoved. As the name implies these are passives effects our character will be receiving upon levelup (or removing in the case of PassivesRemoved). Okay, I will admit a bit of confusion on my part here. Boosts to me seems very similar to passives to me so its a bit odd that we dont see these passives being added straight to boosts. It seems like boosts handles things more specific to your charcter from the start, for example editing basic features for my class like what weapons it can use, its proficiencies, etc falls into boosts while actual effects seems to be passives if that makes more sense. Like the selectors I added for passives affect my movement rather then being my classes base movement which might fall more into boosts, idk? Anyways, lets start by adding in our passive we want our class to get at level 1.
 
+Public\Quickster\Progressions\Progressions.lsx
+'''
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="3" revision="0" build="333"/>
+  <region id="Progressions">
+    <node id="root">
+      <children>
+        <node id="Progression">
+          <attribute id="Boosts" type="LSString" value="ProficiencyBonus(SavingThrow,Dexterity);ProficiencyBonus(SavingThrow,Charisma);Proficiency(LightArmor);Proficiency(SimpleWeapons)"/>
+          <attribute id="Level" type="uint8" value="1"/>
+          <attribute id="Name" type="LSString" value="Quickster"/>
+          <attribute id="PassivesAdded" type="LSString" value="Zoomies"/>
+          <attribute id="ProgressionType" type="uint8" value="0"/>
+          <attribute id="Selectors" type="LSString" value="SelectPassives(cbbe590a-d630-4fa0-b135-c16bdf929ad0,1,Quickster_Passives_Level1);SelectSkills(30dea46e-feae-4637-85ce-d4cc7a5ae256,2);SelectAbilityBonus(98ef1592-87ad-4b85-9583-70c3b12037a9,AbilityBonus,2,1)"/>
+          <attribute id="TableUUID" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
+          <attribute id="UUID" type="guid" value="cfc536d4-10fa-4342-a447-dd952f4a6df7"/>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+'''
+
+Here we can see that I added a new attribute, PassivesAdded and I gave it the value Zoomies, which I will need to use when making our entry in our Passive.txt file, like we did before for LongJump and GottaRun. Previously since we were creating a passive list that we wanted players to choose from, we had to create some extra files like PassiveLists.lsx. In this case since its just a single passive that will automatically get added to our class, we dont need to add as much abstraction. Without as much fluff around it, lets make this passive a bit more complex, here is my entry in Passive.txt for zoomies.
+
+Public\Quickster\Stats\Generated\Data\Passive.txt
+'''
+new entry "Quickster_Zoomies"
+type "PassiveData"
+data "DisplayName" "h98458680g0b0bg4587gba79gf61b63e67e73"
+data "Description" "haa00cdd9g7e75g403eg88a4g9a49947d4e18"
+data "Icon" "PassiveFeature_JackOfAllTrades"
+data "Properties" "Highlighted"
+data "StatFunctorsContext" "OnAttack"
+data "Conditions" "IsAttack()"
+data "StatFunctors" "JumpMaxDistanceMultiplier(199)
+'''
 
 [Return to top](#Introduction)
 
