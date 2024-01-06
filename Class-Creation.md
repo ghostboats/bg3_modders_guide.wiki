@@ -50,10 +50,10 @@ This guide is intended to help you create a class mod from start to finish along
 </details>
 
 <details>
-<summary>Boosts and PassivesAdded/Removed (Progressions.lsx)</summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#boosts-and-passivesaddedremoved-progressionslsx%EF%B8%8F">Boosts and PassivesAdded/Removed (Progressions.lsx)</summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#boosts">Boosts</a></li>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#passivesadded/removed">PassivesAdded/Removed</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#passivesaddedremoved">PassivesAdded/Removed</a></li>
 </ul>
 </details>
 
