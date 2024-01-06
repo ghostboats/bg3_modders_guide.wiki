@@ -56,7 +56,7 @@ This guide is intended to help you create a class mod from start to finish along
 </details>
 
 <details>
-<summary>Cover Boosts and PassivesAdded/Removed</summary>
+<summary>Boosts and PassivesAdded/Removed (Progressions.lsx)</summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a></li>
 </ul>
@@ -300,7 +300,7 @@ Navigate to the Progressions folder and open up Progressions.lsx. Lets look at t
 </save>
 ```
 
-The Progressions.lsx is a bit more intimidating imo but nothing you cant handle superstar 👍 Progression tables are used to basically give your class whatever things (passives, subclass selection, spell slots, etc) it needs when it levels up, or progresses. While you dont need to add any of these things, you class does require a level 1 progression to make it past the character creation page since its basically a level 1 level up menu. It will make more sense when we get more complex with it. Lets trim the fat again. Here is what we want to start with:
+The Progressions.lsx is a bit more intimidating imo but nothing you cant handle superstar 👍 Progression tables are used to basically give your class whatever things (passives, subclass selection, spell slots, etc) it needs when it levels up, or progresses. While you dont need to add all of these things, your class does require a level 1 progression to make it past the character creation page since its basically a level 1 level up menu. It will make more sense when we get more complex with it. Lets trim the fat again. Here is what we want to start with:
 
 Public\Quickster\Progressions\Progressions.lsx
 ```
@@ -684,9 +684,9 @@ type "PassiveData"
 so now I just need to add the data fields I mentioned earlier. Here is what I did for my first entry.
 
 ### data name
-* **DisplayName** : A handle for what the passive name is. You also see a number after it, I think for version. Just leave as 1.
+* **DisplayName** : A handle for what the passive name is.
  
-* **Description** : A handle for what the passive description is. You also see a number after it, I think for version. Just leave as 1.
+* **Description** : A handle for what the passive description is.
 
 * **Icon** : String linking to an icon asset. I will use a default one for this, PassiveFeature_FightingStyle_Archery. You can find icon creation [here.]()(TODO)
 
@@ -702,22 +702,32 @@ Public\Quickster\Stats\Generated\Data\Passive.txt
 ```
 new entry "Quickster_GottaRun"
 type "PassiveData"
-data "DisplayName" "hc2cce261g6b48g4d12g8b06g8edacb8f5dea;1"
-data "Description" "h6f23489eg767ag43e7g9a6agbc0980fa925f;1"
+data "DisplayName" "hc2cce261g6b48g4d12g8b06g8edacb8f5dea"
+data "Description" "h6f23489eg767ag43e7g9a6agbc0980fa925f"
 data "Icon" "PassiveFeature_FightingStyle_Archery"
 data "Properties" "Highlighted"
 data "Boosts" "ActionResourceMultiplier(Movement,175,0)"
 
 new entry "Quickster_LongJump"
 type "PassiveData"
-data "DisplayName" "h0d1694d6gad2eg4361gb723g70a78e80e615;1"
-data "Description" "h5dc1bb71g31b4g4c67g9eb0ga6dfcd323191;1"
+data "DisplayName" "h0d1694d6gad2eg4361gb723g70a78e80e615"
+data "Description" "h5dc1bb71g31b4g4c67g9eb0ga6dfcd323191"
 data "Icon" "PassiveFeature_FightingStyle_Defense"
 data "Properties" "Highlighted"
 data "Boosts" "JumpMaxDistanceMultiplier(1.5)"
 ```
  
 That should do it! Go load up your game and select your class. You should see a new selection menu appear for it where you can select your passive from the two. Once you get control of your character, test out the passive to make sure it works. In my case, I simply turned on turn based mode and could see my character could now move way past the default 10 m thanks to the Gotta Run! passive I added.
+
+# Boosts and PassivesAdded/Removed (Progressions.lsx)[⬆️](#goals)
+Our class is really starting to come together. Lets add more to our class to fully flesh it out. This involved adding two more attributes to our Progressions.lsx, Boosts and PassivesAdded/Removed.
+
+## Boosts
+
+
+
+## PassivesAdded/Removed
+
 
 [Return to top](#Introduction)
 
