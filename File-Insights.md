@@ -1,6 +1,7 @@
 # **File Insights**
 **This page is under constant revision due to such an extensive file and attribute list, expect delays. Make requests**
-Here you can information about different nodes, attributes, etc of files and the different options for them.
+
+Here you can find information about different nodes, attributes, etc of files and the different options for them.
 # Jump To
 **Right click the 💾 and press "Save Link as..." to download a template/skeleton file to help faster mod creation. Make sure to fill out with appropriate information. Make sure to save the file as a .lsx file.
 1) [General Knowledge](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#general-knowledge%EF%B8%8F)
