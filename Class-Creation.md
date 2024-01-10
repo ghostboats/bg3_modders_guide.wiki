@@ -784,8 +784,20 @@ data "Icon" "PassiveFeature_JackOfAllTrades"
 data "Properties" "Highlighted"
 data "StatFunctorsContext" "OnAttack"
 data "Conditions" "IsAttack()"
-data "StatFunctors" "JumpMaxDistanceMultiplier(199)
+data "StatFunctors" "JumpMaxDistanceMultiplier(199)"
 ```
+
+At this point, covering new attribute/data options is some what pointless since my use case wont be the same as yours, assuming you are making a different mod then me. While im not expecting you to know each time some new attribute/data is added, I wont cover each attribute/data in full detail to keep things more clear here. I will give brief explanations on these elements but details explaining what the file, its attributes/data, as well as options for the attibutes/data can and should be viewed in [file insights page](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights). I will however quickly cover StatFunctorsContext, Conditions, Statfunctors. 
+
+### data name
+* **StatFunctorsContext** : This data bit is used for what will trigger the passive entry we made (Quickster_Zoomies). I put OnAttack(), which basically is saying Quickster_Zoomies will trigger when the person with the passive attacks.
+ 
+* **Conditions** : Specifies if the the passive should run. If StatFunctorsContext is what the passive is waiting for the activate, the condition is like making sure that once our passive triggers, we check if our condition is met which means the passive will work in this case.
+
+* **StatFunctors** : What actually happens if our conditions are met. Im making it simple, I just want to increase jump distance so I did JumpMaxDistanceMultiplier(199).
+
+Lets look at what we added. StatFunctorsContext is waiting to check if an attack is made by our character, via OnAttack(). Once an attack is made, it looks at our condition which is stating it needs to be an attack, IsAttack(). So as long as we attack, our StatFunctors will see the JumpMaxDistanceMultiplier(199), giving us a boost in jump. Load up the game and confirm your passive is working.
+
 
 [Return to top](#Introduction)
 
