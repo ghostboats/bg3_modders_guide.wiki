@@ -749,7 +749,7 @@ Public\Quickster\Progressions\Progressions.lsx
 Lets cover to different attributes here that are fairly similar, PassivesAdded and PassivesRemoved. As the name implies these are passives effects our character will be receiving upon levelup (or removing in the case of PassivesRemoved). Okay, I will admit a bit of confusion on my part here. Boosts to me seems very similar to passives to me so its a bit odd that we dont see these passives being added straight to boosts. It seems like boosts handles things more specific to your charcter from the start, for example editing basic features for my class like what weapons it can use, its proficiencies, etc falls into boosts while actual effects seems to be passives if that makes more sense. Like the selectors I added for passives affect my movement rather then being my classes base movement which might fall more into boosts, idk? Anyways, lets start by adding in our passive we want our class to get at level 1.
 
 Public\Quickster\Progressions\Progressions.lsx
-'''
+```
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <save>
   <version major="4" minor="3" revision="0" build="333"/>
@@ -770,7 +770,7 @@ Public\Quickster\Progressions\Progressions.lsx
     </node>
   </region>
 </save>
-'''
+```
 
 Here we can see that I added a new attribute, PassivesAdded and I gave it the value Zoomies, which I will need to use when making our entry in our Passive.txt file, like we did before for LongJump and GottaRun. Previously since we were creating a passive list that we wanted players to choose from, we had to create some extra files like PassiveLists.lsx. In this case since its just a single passive that will automatically get added to our class, we dont need to add as much abstraction. Without as much fluff around it, lets make this passive a bit more complex, here is my entry in Passive.txt for zoomies.
 
