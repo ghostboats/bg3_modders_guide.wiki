@@ -29,6 +29,13 @@ This guide is intended to help you create a class mod from start to finish along
 </details>
 
 <details>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#USEFUL TESTING STEP%EF%B8%8F">USEFUL TESTING STEP</a></summary>
+<ul>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#holder">Holder, maybe delete later if not need</a></li>
+</ul>
+</details>
+
+<details>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#add-class-skillsproficiencies-and-bonus-ability-points%EF%B8%8F">Add class skills/proficiencies and bonus ability points</a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#abilitieslsx">Abilities.lsx</a></li>
@@ -404,6 +411,8 @@ Lets open up our BGModManager application. If you don't see your mod name at all
 You should see your class in character creation. You may get some message about how "We were unable to create a working story..." when you hit "New Game". This happens when you have existing saves (i think?), just hit esc to cancel the cut scene and hit accept on the message. If you are seeing the following picture below instead of character creation, you may have forgotten to install the mod fixer or there is some issue with the mod fixer.
 ![backrooms](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/6f341706-d5de-4d6e-a581-e3ee6a4044fb)
 
+# USEFUL TESTING STEP[⬆️](#goals)
+While making this class guide, I reached a point where I realized testing my class was kind of difficult. Since we spawn our character on the nautiloid, we need to do a bit of running around to even reach our first enemy. This combined with the fact it takes a long time to load the game as well (for me at least), could lead to alot of time wasted on "debugging" when you arent even doing any debugging, just getting to a location in game where you can debug/test your class. Maybe in the future we can create a special debug area our character spawns in for initial testing but now my work around is to give our class the ability to spawn a training dummy to test out moves on. Im not going to cover what I do here right now since im just adding this portion in here as a quick setup step so you aren't confused when my class randomly summons a mob to fight. TODO add a link to how to create the summon.
 
 # Add class skills/proficiencies and bonus ability points[⬆️](#goals)
 While we have a working character at this point, it is definitely lacking a lot of common options on character creation. You will see that there is no way to spec bonus ability points and that you don't have any skills or proficiencies for the class, among other things. Let's address the more generic things like that and worry about things that would be specific to your class like a passive selection menu on character creation for example, for later. Like before, we will need to create some more folders and files inside out existing mod folder. Make your way to the {mod_name}\Public\{mod_name}\ directory so in my case, Quickster\Public\Quickster\, and begin making the required folders/files.
