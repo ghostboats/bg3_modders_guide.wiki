@@ -721,7 +721,6 @@ That should do it! Go load up your game and select your class. You should see a 
 Our class is really starting to come together. Lets add more to our class to fully flesh it out. This involved adding two more attributes to our Progressions.lsx, Boosts and PassivesAdded/Removed.
 
 ## Boosts
-*BOOSTS ARE NOT WORKING, IDK WHATS WRONG.
 Not to be confused with boosts from our data.txt file, boosts is an attribute added in our progressions to mark things that are kind of like passives for our class. This covers things like our proficiency bonuses, proficiency, action resource, etc for our class. If we load up our class right now, we see that we dont have any sort of proficiency in anything (excluding the start proficiencies we get from race)! We suck! No matter, lets get good. Remember our Progressions.lsx file? Lets add in our new attribute. We can add multiple entries at once, just separated by a ;.
 
 Public\Quickster\Progressions\Progressions.lsx
