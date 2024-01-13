@@ -29,10 +29,7 @@ This guide is intended to help you create a class mod from start to finish along
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#USEFUL TESTING STEP%EF%B8%8F">USEFUL TESTING STEP</a></summary>
-<ul>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#holder">Holder, maybe delete later if not need</a></li>
-</ul>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#useful-testing-step%EF%B8%8F">USEFUL TESTING STEP</a></summary>
 </details>
 
 <details>
