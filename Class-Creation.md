@@ -29,10 +29,6 @@ This guide is intended to help you create a class mod from start to finish along
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#useful-testing-step%EF%B8%8F">USEFUL TESTING STEP</a></summary>
-</details>
-
-<details>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#add-class-skillsproficiencies-and-bonus-ability-points%EF%B8%8F">Add class skills/proficiencies and bonus ability points</a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#abilitieslsx">Abilities.lsx</a></li>
@@ -59,6 +55,10 @@ This guide is intended to help you create a class mod from start to finish along
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#boosts">Boosts</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#passivesaddedremoved">PassivesAdded/Removed</a></li>
 </ul>
+</details>
+
+<details>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#useful-testing-step%EF%B8%8F">USEFUL TESTING STEP</a></summary>
 </details>
 
 <details>
@@ -408,9 +408,6 @@ Lets open up our BGModManager application. If you don't see your mod name at all
 You should see your class in character creation. You may get some message about how "We were unable to create a working story..." when you hit "New Game". This happens when you have existing saves (i think?), just hit esc to cancel the cut scene and hit accept on the message. If you are seeing the following picture below instead of character creation, you may have forgotten to install the mod fixer or there is some issue with the mod fixer.
 ![backrooms](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/6f341706-d5de-4d6e-a581-e3ee6a4044fb)
 
-# USEFUL TESTING STEP[⬆️](#goals)
-While making this class guide, I reached a point where I realized testing my class was kind of difficult. Since we spawn our character on the nautiloid, we need to do a bit of running around to even reach our first enemy. This combined with the fact it takes a long time to load the game as well (for me at least), could lead to alot of time wasted on "debugging" when you arent even doing any debugging, just getting to a location in game where you can debug/test your class. Maybe in the future we can create a special debug area our character spawns in for initial testing but now my work around is to give our class the ability to spawn a training dummy to test out moves on. Im not going to cover what I do here right now since im just adding this portion in here as a quick setup step so you aren't confused when my class randomly summons a mob to fight. TODO add a link to how to create the summon.
-
 # Add class skills/proficiencies and bonus ability points[⬆️](#goals)
 While we have a working character at this point, it is definitely lacking a lot of common options on character creation. You will see that there is no way to spec bonus ability points and that you don't have any skills or proficiencies for the class, among other things. Let's address the more generic things like that and worry about things that would be specific to your class like a passive selection menu on character creation for example, for later. Like before, we will need to create some more folders and files inside out existing mod folder. Make your way to the {mod_name}\Public\{mod_name}\ directory so in my case, Quickster\Public\Quickster\, and begin making the required folders/files.
 
@@ -740,7 +737,7 @@ Public\Quickster\Progressions\Progressions.lsx
           <attribute id="Level" type="uint8" value="1"/>
           <attribute id="Name" type="LSString" value="Quickster"/>
           <attribute id="ProgressionType" type="uint8" value="0"/>
-          <attribute id="Selectors" type="LSString" value="SelectPassives(cbbe590a-d630-4fa0-b135-c16bdf929ad0,1,Quickster_Passives_Level1);SelectSkills(30dea46e-feae-4637-85ce-d4cc7a5ae256,2);SelectAbilityBonus(98ef1592-87ad-4b85-9583-70c3b12037a9,AbilityBonus,2,1)"/>
+          <attribute id="Selectors" type="LSString" value="SelectPassives(cbbe590a-d630-4fa0-b135-c16bdf929ad0,1,Quickster_Passives_Level1);SelectSkills(30dea46e-feae-4637-85ce-d4cc7a5ae256,2);SelectAbilityBonus(98ef1592-87ad-4b85-9583-70c3b12037a9,AbilityBonus,2,1);SelectSpells(6a219531-09df-4216-9656-58f4661cc632,2,0,,,,AlwaysPrepared)"/>
           <attribute id="TableUUID" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
           <attribute id="UUID" type="guid" value="cfc536d4-10fa-4342-a447-dd952f4a6df7"/>
         </node>
@@ -766,9 +763,9 @@ Public\Quickster\Progressions\Progressions.lsx
           <attribute id="Boosts" type="LSString" value="ProficiencyBonus(SavingThrow,Dexterity);ProficiencyBonus(SavingThrow,Charisma);Proficiency(LightArmor);Proficiency(SimpleWeapons)"/>
           <attribute id="Level" type="uint8" value="1"/>
           <attribute id="Name" type="LSString" value="Quickster"/>
-          <attribute id="PassivesAdded" type="LSString" value="Zoomies"/>
+          <attribute id="PassivesAdded" type="LSString" value="Quickster_Zoomies"/>
           <attribute id="ProgressionType" type="uint8" value="0"/>
-          <attribute id="Selectors" type="LSString" value="SelectPassives(cbbe590a-d630-4fa0-b135-c16bdf929ad0,1,Quickster_Passives_Level1);SelectSkills(30dea46e-feae-4637-85ce-d4cc7a5ae256,2);SelectAbilityBonus(98ef1592-87ad-4b85-9583-70c3b12037a9,AbilityBonus,2,1)"/>
+          <attribute id="Selectors" type="LSString" value="SelectPassives(cbbe590a-d630-4fa0-b135-c16bdf929ad0,1,Quickster_Passives_Level1);SelectSkills(30dea46e-feae-4637-85ce-d4cc7a5ae256,2);SelectAbilityBonus(98ef1592-87ad-4b85-9583-70c3b12037a9,AbilityBonus,2,1);SelectSpells(6a219531-09df-4216-9656-58f4661cc632,2,0,,,,AlwaysPrepared)"/>
           <attribute id="TableUUID" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
           <attribute id="UUID" type="guid" value="cfc536d4-10fa-4342-a447-dd952f4a6df7"/>
         </node>
@@ -784,25 +781,30 @@ Public\Quickster\Stats\Generated\Data\Passive.txt
 ```
 new entry "Quickster_Zoomies"
 type "PassiveData"
-data "DisplayName" "h98458680g0b0bg4587gba79gf61b63e67e73"
-data "Description" "haa00cdd9g7e75g403eg88a4g9a49947d4e18"
-data "Icon" "PassiveFeature_JackOfAllTrades"
+data "DisplayName" "hcf90a672g10deg4b3egad4fg9094c6ac6224;1"
+data "Description" "he37249cfg5d71g499cg82d9gc369133f2066;2"
+data "Icon" "PassiveFeature_ExtraAttack"
 data "Properties" "Highlighted"
-data "StatFunctorsContext" "OnAttack"
-data "Conditions" "IsAttack()"
-data "StatFunctors" "JumpMaxDistanceMultiplier(199)"
+data "StatsFunctorContext" "OnCast;OnStatusRemoved;OnStatusApplied"
+data "Conditions" "(context.HasContextFlag(StatsFunctorContext.OnCast) and ExtraAttackSpellCheck() and HasUseCosts('ActionPoint', true) and not Tagged('EXTRA_ATTACK_BLOCKED',context.Source) and not HasStatus('SLAYER_PLAYER',context.Source) and not HasStatus('SLAYER_PLAYER_10',context.Source) and TurnBased(context.Source)) or (context.HasContextFlag(StatsFunctorContext.OnStatusRemoved) and StatusId('INITIAL_ATTACK_TECHNICAL') and TurnBased()) or (context.HasContextFlag(StatsFunctorContext.OnStatusApplied) and StatusId('EXTRA_ATTACK_Q'))"
+data "StatsFunctors" "IF(context.HasContextFlag(StatsFunctorContext.OnCast)):ApplyStatus(SELF,EXTRA_ATTACK_Q,100,1);IF(context.HasContextFlag(StatsFunctorContext.OnStatusRemoved)):ApplyStatus(EXTRA_ATTACK_Q,100,1);IF(context.HasContextFlag(StatsFunctorContext.OnStatusApplied) and not HasHigherPriorityExtraAttackQueued('EXTRA_ATTACK_Q') and not HasAnyExtraAttack()):ApplyStatus(EXTRA_ATTACK, 100, 1)"
 ```
 
-At this point, covering new attribute/data options is some what pointless since my use case wont be the same as yours, assuming you are making a different mod then me. While im not expecting you to know each time some new attribute/data is added, I wont cover each attribute/data in full detail to keep things more clear here. I will give brief explanations on these elements but details explaining what the file, its attributes/data, as well as options for the attibutes/data can and should be viewed in [file insights page](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights). I will however quickly cover StatFunctorsContext, Conditions, Statfunctors. 
+At this point, covering new attribute/data options is some what pointless since my use case wont be the same as yours, assuming you are making a different mod then me. While im not expecting you to know each time some new attribute/data is added, I wont cover each attribute/data in full detail to keep things more clear here. I will give brief explanations on these elements but details explaining what the file, its attributes/data, as well as options for the attributes/data can and should be viewed in [file insights page](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights). I will however quickly cover StatFunctorsContext, Conditions, Statfunctors. As you can see, I choose some kinda wacky StatFunctorsContext, Conditions, and Statfunctors. This is just to show you how these items are linked together and how multiple parameters can be sent and then using the conditions and statfunctors we can aim to create specific situation for our passive to go off, especially if we have multiple StatFunctorsContext.
 
 ### data name
-* **StatFunctorsContext** : This data bit is used for what will trigger the passive entry we made (Quickster_Zoomies). I put OnAttack(), which basically is saying Quickster_Zoomies will trigger when the person with the passive attacks.
+* **StatFunctorsContext** : This data bit is used for what will trigger the passive entry we made (Quickster_Zoomies). I put "OnCast;OnStatusRemoved;OnStatusApplied". Essentially this is saying we have 3 things that can trigger this, OnCast, OnStatusRemoved, OnStatusApplied. The ; is being used to separate each statfunctor.
  
-* **Conditions** : Specifies if the the passive should run. If StatFunctorsContext is what the passive is waiting for the activate, the condition is like making sure that once our passive triggers, we check if our condition is met which means the passive will work in this case.
+* **Conditions** : Specifies if the the passive should run. If StatFunctorsContext is what the passive is waiting for the activate, the condition is like making sure that once our passive triggers, we check if our condition is met which means the passive will work in this case. We have alot of checks, lets look at a bit of the beginning: "(context.HasContextFlag(StatsFunctorContext.OnCast) and ExtraAttackSpellCheck() and HasUseCosts('ActionPoint', true) and not ...". We can see first we are looking at our first StatFunctorContext, OnCast. It is checking if our context for this passive being triggered is OnCast as well as checking via the function ExtraAttackSpellCheck() which most likely checks if we have used a extra attack already (perhaps from multiclassing) and we check if we have an action point, and then we check if something is not but I cut off at that point as I think you get it. You can see grouped calls within parathenses but basically everything is just a chain of and statements.
 
-* **StatFunctors** : What actually happens if our conditions are met. Im making it simple, I just want to increase jump distance so I did JumpMaxDistanceMultiplier(199).
+* **StatFunctors** : What actually happens if our conditions are met. Lets take a look at this somewhat complex entry. "IF(context.HasContextFlag(StatsFunctorContext.OnCast)):ApplyStatus(SELF,EXTRA_ATTACK_Q,100,1);IF(context.HasContextFlag(StatsFunctorContext.OnStatusRemoved)):ApplyStatus...". First we check what StatFunctorContext parameter was called, so in this case if we were triggered from OnCast, we look for the :, what is after that is what will happen so in this case we apply a status to ourselves that gives an extra attack. After that we see a ; which indicated the start of a new statement, ie we are looking at what happens when OnStatusRemoved is called.
 
-Lets look at what we added. StatFunctorsContext is waiting to check if an attack is made by our character, via OnAttack(). Once an attack is made, it looks at our condition which is stating it needs to be an attack, IsAttack(). So as long as we attack, our StatFunctors will see the JumpMaxDistanceMultiplier(199), giving us a boost in jump. Load up the game and confirm your passive is working.
+Like I mentioned, I have added a fairly complex entry for a passive to help show how we can format our entries correctly. Not all of our entries will look this bizarre but this is a good way to demonstrate how we can be triggering off multiple things and then how we process those triggers since we can have something different happen based of the trigger.
+
+# USEFUL TESTING STEP[⬆️](#goals)
+While making this class guide, I reached a point where I realized testing my class was kind of difficult. Since we spawn our character on the nautiloid, we need to do a bit of running around to even reach our first enemy. This combined with the fact it takes a long time to load the game as well (for me at least), could lead to alot of time wasted on "debugging" when you arent even doing any debugging, just getting to a location in game where you can debug/test your class. Maybe in the future we can create a special debug area our character spawns in for initial testing but now my work around is to give our class the ability to spawn a training dummy to test out moves on. Im not going to cover what I do here right now since im just adding this portion in here as a quick setup step so you aren't confused when my class randomly summons a mob to fight. TODO add a link to how to create the summon.
+
+Maybe you noticed in the previous section when I was going over PassivesAdded and Boosts, my progressions file had a new entry in the selectors, SelectSpells. I plan on covering spells later (TODO link spells section) so dont worry about it for now. All you need to know is that I added in the required stuff to summon the rangers familiars. Like I said above, I did this so I have something to test my spells/attacks/passives/etc on right away when the game starts.
 
 
 [Return to top](#Introduction)
