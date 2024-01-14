@@ -570,6 +570,51 @@ Great, we can load this up and see our class and all its glorious default settin
 
 *<sub>Up to this point you could have probably copy and pasted alot of this since most classes would require the basic setup I did above. At this point things will be more specific to what my class needs. Understand why im doing it and think about how it could be useful for your class.</sub>
 
+# Tags[⬆️](#goals)
+If you scrolled through the ClassDescriptions.lsx (or some other files that have tags), you may have noticed that in the node for ClassDescription, after the attributes, we see another entry, children, which has its own sub nodes. We can see a node id called Tags in there. Tags are pretty important for connecting things in game to whatever you need, in this case a class. Basically using tags fills out your characters character sheet. This is important because the game will open up more options for you if your character is 'tagged' to get it, like say special dialogue for your new class should the tag appear as dialogue option.
+
+## Make tag file
+We are going to want to start by making a folder called Tags and a .lsx file to go in it. The tags folder will be placed in your \Public\{mod_name}\ directory and the .lsx file should be a new unique uuid, I generated 35add446-b710-4ad1-8dbc-36f99aecc6d5. Lets drop some starter info into our tag file and go over it.
+
+Public\Quickster\Tags\35add446-b710-4ad1-8dbc-36f99aecc6d5.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="0" build="58" />
+  <region id="Tags">
+	<node id="Tags">
+      <attribute id="Description" type="LSString" value="|Quickster|" />
+      <attribute id="DisplayDescription" type="TranslatedString" handle="hd2b088dcgec45g4e65g9be5g4c6f689e46c6" version="1" />
+      <attribute id="DisplayName" type="TranslatedString" handle="h8cb04d43g3a62g4f3egb4e2g567dea9c7799" version="2" />
+      <attribute id="Icon" type="FixedString" value="" />
+      <attribute id="Name" type="FixedString" value="CL_ShadarKai" />
+      <attribute id="UUID" type="guid" value="18e053a8-3887-4ffa-1593-128e7285a4e4" />
+      <children>
+        <node id="Categories">
+          <children>
+            <node id="Category">
+              <attribute id="Name" type="LSString" value="Code" />
+            </node>
+            <node id="Category">
+              <attribute id="Name" type="LSString" value="Dialog" />
+            </node>
+            <node id="Category">
+              <attribute id="Name" type="LSString" value="Race" />
+            </node>
+            <node id="Category">
+              <attribute id="Name" type="LSString" value="PlayerRace" />
+            </node>
+            <node id="Category">
+              <attribute id="Name" type="LSString" value="CharacterSheet" />
+            </node>
+          </children>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
+
 # Selectors[⬆️](#goals)
 We have already implemented a selector when we added our skills and ability bonuses so you may have a guess as to what they do. I hope you do because im not totally sure myself 👍. If I had to take a stab at it, it appears to be used for when you need to make some sort of selection menu, as the name applies. For example, if we wanted our character to choose between two different passives, we need to make a selector for it so it will make a menu for us to pick one of the passives on character creation/level up. Inside the selector ()'s, you will need to add the parameters for it. Typically this is the uuid as the first parameter and the next ones deciding how many options you can choose, the default, etc deliminated by commas. It would be different for each selector which I cover in file info. You saw how adding the selectors for skills and ability bonus added those extra menus onto the screen (if you tried to load you mod up before it, you would have saw it didnt have the menus for them), so lets make a menu for a passive selection by adding another selector. You can find more selector options in [file info](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#progressionslsx), it would be very useful to see what you can do. Lets get started on adding that passive selection menu by creating a new entry in our selection attribute.
 
