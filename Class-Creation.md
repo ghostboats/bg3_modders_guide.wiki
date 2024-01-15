@@ -41,6 +41,9 @@ This guide is intended to help you create a class mod from start to finish along
 
 <details>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#tags%EF%B8%8F">Tags</a></summary>
+<ul>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#make-tag-file">Make a tag file</a></li>
+</ul>
 </details>
 
 <details>
