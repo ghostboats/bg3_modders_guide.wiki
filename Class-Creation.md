@@ -178,7 +178,7 @@ Lets get started with ClassDescription.lsx since its the best jumping off point 
 As I said before, we are only going to concern ourselves with the most basic stuff to make a class here. As you may have guessed from looking, classes are organized between opening and closing child tags. Each child block houses a class or subclass. In our example we have our base class, Berserker, and right below it is its subclass entry. We can see its a subclass by seeing that the attribute id ParentGuid has a value that matches the UUID of its parent above it. Let's start by copying the general format we see above, essentially only taking the tags of the xml. Lets not worry about subclasses for now:
 
                                
-Public\Quickster\ClassDescription\ClassDescription.lsx
+Quickster\Public\Quickster\ClassDescription\ClassDescription.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
@@ -222,7 +222,7 @@ The version major number and revision need to be up to date, maybe build to? Kee
 
 Here is how my file looks after doing all the above:
 
-Public\Quickster\ClassDescription\ClassDescription.lsx
+Quickster\Public\Quickster\ClassDescription\ClassDescription.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
@@ -308,7 +308,7 @@ Navigate to the Progressions folder and open up Progressions.lsx. Lets look at t
 
 The Progressions.lsx is a bit more intimidating imo but nothing you cant handle superstar 👍 Progression tables are used to basically give your class whatever things (passives, subclass selection, spell slots, etc) it needs when it levels up, or progresses. While you dont need to add all of these things, your class does require a level 1 progression to make it past the character creation page since its basically a level 1 level up menu. It will make more sense when we get more complex with it. Lets trim the fat again. Here is what we want to start with:
 
-Public\Quickster\Progressions\Progressions.lsx
+Quickster\Public\Quickster\Progressions\Progressions.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
@@ -337,7 +337,7 @@ Public\Quickster\Progressions\Progressions.lsx
 
 Here is how my file looks after doing all the above:
 
-Public\Quickster\Progressions\Progressions.lsx
+Quickster\Public\Quickster\Progressions\Progressions.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
@@ -361,7 +361,7 @@ Public\Quickster\Progressions\Progressions.lsx
 ## AbilityDistributionPresets.lsx
 The last file we need to touch. The AbilityDistributionPresets file is meant to set up your classes starting ability points. Let's grab an entry in the game data that we can copy and paste to our AbilityDistributionPresets.lsx. The entry is pretty self explanatory, just set the ability points how you want for your class. I set mine below. Remember the classUUID we generated before in ClassDescriptions.lsx? Make sure to put that for your ClassUUID here as well as generate another UUID for this AbilityDistributionPreset (less detail on repetitive stuff as we go along since I'm assuming you are following this guide from the beginning). 
 
-Public\Quickster\CharacterCreationPresets\AbilityDistributionPresets.lsx
+Quickster\Public\Quickster\CharacterCreationPresets\AbilityDistributionPresets.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
@@ -439,7 +439,7 @@ Lets grab an entry from an existing Abilities.lsx entry and modify it for our us
 
 Here is how my file looks after doing all the above:
 
-Public\Quickster\DefaultValues\Abilities.lsx
+Quickster\Public\Quickster\DefaultValues\Abilities.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
@@ -469,7 +469,7 @@ Did you load up your game all excited to see your new preselected options for ab
 
 Here is how my file looks after doing all the above:
 
-Public\Quickster\Lists\AbilityLists.lsx
+Quickster\Public\Quickster\Lists\AbilityLists.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
@@ -500,7 +500,7 @@ Lets grab an entry from an existing Skills.lsx entry and modify it for our use. 
 * **UUID** : A unique UUID for ability default. I generated 72369441-dd7d-4908-9481-06417ca665bb.
 
 Here is how my file looks after doing all the above:
-Public\Quickster\DefaultValues\Skills.lsx
+Quickster\Public\Quickster\DefaultValues\Skills.lsx
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
@@ -530,7 +530,7 @@ Like Abilities.lsx and AbilityLists.lsx, we need to create a SkillLists.lsx for 
 
 Here is how my file looks after doing all the above:
 
-Public\Quickster\Lists\SkillLists.lsx
+Quickster\Public\Quickster\Lists\SkillLists.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
@@ -551,7 +551,7 @@ Public\Quickster\Lists\SkillLists.lsx
 ## Linking
 We have created our files but we dont have anything that refers to them. Our progressions.lsx determines what sort of stuff we see upon character creation/levelups. Since we need to see this menu for bonus ability points when our character is created, we need this tied to our level one progression. Open up our progressions file we made before. I will cover this more later (TODO link), but we need to add a selector in our progressions table. Below you can see how I did it, but make sure to include your uuid's that you made for AbilityLists.lsx and SkillLists.lsx, not mine.
 
-Public\Quickster\Progressions\Progressions.lsx
+Quickster\Public\Quickster\Progressions\Progressions.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
@@ -583,7 +583,7 @@ If you scrolled through the ClassDescriptions.lsx (or some other files that have
 ## Make tag file
 We are going to want to start by making a folder called Tags and a .lsx file to go in it. The tags folder will be placed in your \Public\{mod_name}\ directory and the .lsx file should be a new unique uuid, I generated 35add446-b710-4ad1-8dbc-36f99aecc6d5. Lets drop some starter info into our tag file and go over it.
 
-Public\Quickster\Tags\35add446-b710-4ad1-8dbc-36f99aecc6d5.lsx
+Quickster\Public\Quickster\Tags\35add446-b710-4ad1-8dbc-36f99aecc6d5.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
@@ -622,7 +622,8 @@ Public\Quickster\Tags\35add446-b710-4ad1-8dbc-36f99aecc6d5.lsx
 I have been trying to keep this section of the tutorial pretty isolated, in that I was mostly sticking to things in the shared.pak. I dont want to dive to much into it here but this next part regarding tags will be using the gustav.pak. If you arent too concerned about integrating your class with the game (getting custom dialog options, etc) you can definetly skip this section and head to [selectors](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#Selectors%EF%B8%8F). Otherwise, I will only be covering the basics of tag usage here. You can get more indepth here (TODO add tag link).
 
 ## Use Tag
-Like I mentioned above, I want to add something unique for my class via its tag. Lets add a custom dialog option for the Quickster class for the cutscene at the beginning of the game, when the player clicks the brinepool with tadpoles in it.
+Like I mentioned above, I want to add something unique for my class via its tag. Lets add a custom dialog option for the Quickster class for the cutscene at the beginning of the game, when the player clicks the brinepool with tadpoles in it. First we will need to located the file that handles the dialog of that scene. You can find this in the Gustav\Story\Dialogs\Tutorial\TUT_Start_Brinepool.lsj. Its a pretty big file so I dont want to post the whole thing here but lets start by recreating the file path in our project and copying that lsj file over to it. Starting from my main project folder I made the folders so I now have this path Quickster\Mods\Quickster\Story\Dialogs\Tutorial\TUT_Start_Brinepool.lsj. Lets start by moving to the bottom of the file. Typically we can see the initial message down here, as well as the dialog options we get from it.
+Quickster\Mods\Quickster\Story\Dialogs\Tutorial\TUT_Start_Brinepool.lsj
 
 # Selectors[⬆️](#goals)
 We have already implemented a selector when we added our skills and ability bonuses so you may have a guess as to what they do. I hope you do because im not totally sure myself 👍. If I had to take a stab at it, it appears to be used for when you need to make some sort of selection menu, as the name applies. For example, if we wanted our character to choose between two different passives, we need to make a selector for it so it will make a menu for us to pick one of the passives on character creation/level up. Inside the selector ()'s, you will need to add the parameters for it. Typically this is the uuid as the first parameter and the next ones deciding how many options you can choose, the default, etc deliminated by commas. It would be different for each selector which I cover in file info. You saw how adding the selectors for skills and ability bonus added those extra menus onto the screen (if you tried to load you mod up before it, you would have saw it didnt have the menus for them), so lets make a menu for a passive selection by adding another selector. You can find more selector options in [file info](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#progressionslsx), it would be very useful to see what you can do. Lets get started on adding that passive selection menu by creating a new entry in our selection attribute.
@@ -630,7 +631,7 @@ We have already implemented a selector when we added our skills and ability bonu
 ## Update selector attribute
 As I mentioned, there are different selector functions, but we are focusing on SelectPassives(). Like all selectors, we will need to generate a UUID for this as well as fill in the other parameters. This happens in our Progressions.lsx in case you forgot. SelectPassives()'s selectors takes 3 parameters (TODO as far as i know). In this order they are UUID, level (TODO, i think), and the name you use to link to a file we go over later [ProgressionDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#progressiondescriptionslsx). Look at my file below for an example after I added them in.
 
-Public\Quickster\Progressions\Progressions.lsx
+Quickster\Public\Quickster\Progressions\Progressions.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
@@ -665,7 +666,7 @@ If you have been following along, you might have noticed the pattern, at least f
 
 Here is how my file looks after doing all the above:
 
-Public\Quickster\Lists\PassiveLists.lsx
+Quickster\Public\Quickster\Lists\PassiveLists.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
@@ -700,7 +701,7 @@ Earlier, I mentioned how [SelectPassives](https://github.com/ghostboats/bg3_modd
 
 Here is how my file looks after doing all the above:
 
-Public\Quickster\Progressions\Progressions.lsx
+Quickster\Public\Quickster\Progressions\Progressions.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
@@ -750,7 +751,7 @@ I repeated this for my second entry but tailored to that passive. This meant add
 
 Here is how my file looks after doing all the above:
 
-Public\Quickster\Stats\Generated\Data\Passive.txt
+Quickster\Public\Quickster\Stats\Generated\Data\Passive.txt
 ```
 new entry "Quickster_GottaRun"
 type "PassiveData"
@@ -777,7 +778,7 @@ Our class is really starting to come together. Lets add more to our class to ful
 ## Boosts
 Not to be confused with boosts from our data.txt file, boosts is an attribute added in our progressions to mark things that are kind of like passives for our class. This covers things like our proficiency bonuses, proficiency, action resource, etc for our class. If we load up our class right now, we see that we dont have any sort of proficiency in anything (excluding the start proficiencies we get from race)! We suck! No matter, lets get good. Remember our Progressions.lsx file? Lets add in our new attribute. We can add multiple entries at once, just separated by a ;.
 
-Public\Quickster\Progressions\Progressions.lsx
+Quickster\Public\Quickster\Progressions\Progressions.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <save>
@@ -802,9 +803,9 @@ Public\Quickster\Progressions\Progressions.lsx
 
 
 ## PassivesAdded/Removed
-Lets cover to different attributes here that are fairly similar, PassivesAdded and PassivesRemoved. As the name implies these are passives effects our character will be receiving upon levelup (or removing in the case of PassivesRemoved). Okay, I will admit a bit of confusion on my part here. Boosts to me seems very similar to passives to me so its a bit odd that we dont see these passives being added straight to boosts. It seems like boosts handles things more specific to your charcter from the start, for example editing basic features for my class like what weapons it can use, its proficiencies, etc falls into boosts while actual effects seems to be passives if that makes more sense. Like the selectors I added for passives affect my movement rather then being my classes base movement which might fall more into boosts, idk? Anyways, lets start by adding in our passive we want our class to get at level 1.
+Lets cover to different attributes here that are fairly similar, PassivesAdded and PassivesRemoved. As the name implies these are passives effects our character will be receiving upon levelup (or removing in the case of PassivesRemoved). Okay, I will admit a bit of confusion on my part here. Boosts to me seems very similar to passives to me so its a bit odd that we dont see these passives being added straight to boosts. It seems like boosts handles things more specific to your character from the start, for example editing basic features for my class like what weapons it can use, its proficiencies, etc falls into boosts while actual effects seems to be passives if that makes more sense. Like the selectors I added for passives affect my movement rather then being my classes base movement which might fall more into boosts, idk? Anyways, lets start by adding in our passive we want our class to get at level 1.
 
-Public\Quickster\Progressions\Progressions.lsx
+Quickster\Public\Quickster\Progressions\Progressions.lsx
 ```
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <save>
@@ -830,7 +831,7 @@ Public\Quickster\Progressions\Progressions.lsx
 
 Here we can see that I added a new attribute, PassivesAdded and I gave it the value Zoomies, which I will need to use when making our entry in our Passive.txt file, like we did before for LongJump and GottaRun. Previously since we were creating a passive list that we wanted players to choose from, we had to create some extra files like PassiveLists.lsx. In this case since its just a single passive that will automatically get added to our class, we dont need to add as much abstraction. Without as much fluff around it, lets make this passive a bit more complex, here is my entry in Passive.txt for zoomies.
 
-Public\Quickster\Stats\Generated\Data\Passive.txt
+Quickster\Public\Quickster\Stats\Generated\Data\Passive.txt
 ```
 new entry "Quickster_Zoomies"
 type "PassiveData"
@@ -863,4 +864,4 @@ Maybe you noticed in the previous section when I was going over PassivesAdded an
 [Return to top](#Introduction)
 
 
-COMING SOON (Last update jan 5)
+COMING SOON (Last update jan 19)
