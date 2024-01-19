@@ -1107,10 +1107,101 @@ While making this class guide, I reached a point where I realized testing my cla
 Maybe you noticed in the previous section when I was going over PassivesAdded and Boosts, my progressions file had a new entry in the selectors, SelectSpells. I plan on covering spells later (TODO link spells section) so dont worry about it for now. All you need to know is that I added in the required stuff to summon the rangers familiars. Like I said above, I did this so I have something to test my spells/attacks/passives/etc on right away when the game starts.
 
 # Subclasses[⬆️](#goals)
-Here we are, the final section of this basic class creation guide. The reason I put subclasses last is because they kind of follow the same rules as your actual class. So basically if you understand how to make a class, you probably know how to make a subclass as well but just dont know it yet. Lets make our way back to the ClassDescriptions.lsx, where we first entered our Quickster class. Here it is again for reference since its a been a minute.
+Here we are, the final section of this basic class creation guide. The reason I put subclasses last is because they kind of follow the same rules as your actual class. For example, we will need to make a new class description entry, a new progression entry, etc. These will have their own tags and own spells, just like a class would. The only realy difference is that it will be considered a child to the base class (or the base class is the parent, whatever lingo works better for you). So basically, if you understand how to make a class, you probably know how to make a subclass as well but just dont know it yet. Im going to make two subclasses that can be selected on character creation.
+
+## Make a Subclass
+Lets make our way back to the ClassDescriptions.lsx, where we first entered our Quickster class. Here it is again for reference since its been a minute.
+
+Quickster\Public\Quickster\ClassDescription\ClassDescription.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="3" revision="0" build="333"/>
+  <region id="ClassDescriptions">
+    <node id="root">
+      <children>
+        <node id="ClassDescription">
+          <attribute id="BaseHp" type="int32" value="6"/>
+          <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
+          <attribute id="Description" type="TranslatedString" handle="hc25377a0g8e44g4645g90c5gee05d6c5e31b" version="1"/>
+          <attribute id="DisplayName" type="TranslatedString" handle="heb6d4970g5238g4bb8ga932g9dd4357d61ed" version="1"/>
+          <attribute id="HpPerLevel" type="int32" value="4"/>
+          <attribute id="LearningStrategy" type="uint8" value="1"/>
+          <attribute id="Name" type="FixedString" value="Quickster"/>
+          <attribute id="PrimaryAbility" type="uint8" value="6"/>
+          <attribute id="ProgressionTableUUID" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
+          <attribute id="SoundClassType" type="FixedString" value="Paladin"/>
+          <attribute id="SpellCastingAbility" type="uint8" value="2"/>
+          <attribute id="UUID" type="guid" value="e7b0f304-da32-410e-9e58-6efea9272673"/>
+          <children>
+              <node id="Tags">
+                  <attribute id="Object" type="guid" value="35add446-b710-4ad1-8dbc-36f99aecc6d5"/>
+              </node>
+          </children>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
+
+Subclasses follow the similar rules as a normal class when we define them in ClassDescriptions. They get their own node for ClassDescription. Lets take a look, it will look quite similar to above. You can place this subclass directly after the existing node we have already for Quickster.
+Quickster\Public\Quickster\ClassDescription\ClassDescription.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="3" revision="0" build="333"/>
+  <region id="ClassDescriptions">
+    <node id="root">
+      <children>
+        <node id="ClassDescription">
+          <attribute id="BaseHp" type="int32" value="6"/>
+          <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
+          <attribute id="Description" type="TranslatedString" handle="hc25377a0g8e44g4645g90c5gee05d6c5e31b" version="1"/>
+          <attribute id="DisplayName" type="TranslatedString" handle="heb6d4970g5238g4bb8ga932g9dd4357d61ed" version="1"/>
+          <attribute id="HpPerLevel" type="int32" value="4"/>
+          <attribute id="LearningStrategy" type="uint8" value="1"/>
+          <attribute id="Name" type="FixedString" value="Quickster"/>
+          <attribute id="PrimaryAbility" type="uint8" value="6"/>
+          <attribute id="ProgressionTableUUID" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
+          <attribute id="SoundClassType" type="FixedString" value="Paladin"/>
+          <attribute id="SpellCastingAbility" type="uint8" value="2"/>
+          <attribute id="UUID" type="guid" value="e7b0f304-da32-410e-9e58-6efea9272673"/>
+          <children>
+              <node id="Tags">
+                  <attribute id="Object" type="guid" value="35add446-b710-4ad1-8dbc-36f99aecc6d5"/>
+              </node>
+          </children>
+        </node>
+        <node id="ClassDescription">
+          <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8" />
+          <attribute id="Description" type="TranslatedString" handle="hffe64678g80cbg4c7fgba84g4fc31f2d99e4" version="1" />
+          <attribute id="DisplayName" type="TranslatedString" handle="h9a8d0d48ga969g481agb402g8ed1b0736135" version="1" />
+          <attribute id="LearningStrategy" type="uint8" value="1" />
+          <attribute id="MustPrepareSpells" type="bool" value="true" />
+          <attribute id="Name" type="FixedString" value="Magical Quickster" />
+          <attribute id="ParentGuid" type="guid" value="e7b0f304-da32-410e-9e58-6efea9272673" />
+          <attribute id="PrimaryAbility" type="uint8" value="6" />
+          <attribute id="ProgressionTableUUID" type="guid" value="1d2622bc-ad62-4e48-b9de-4c9a90673e45" />
+          <attribute id="ShortName" type="TranslatedString" handle="hf587f6c9geac5g4198g9b00gd6af22b057f0" version="1" />
+          <attribute id="SoundClassType" type="FixedString" value="Paladin" />
+          <attribute id="SpellCastingAbility" type="uint8" value="6" />
+          <attribute id="UUID" type="guid" value="6c824863-0bb3-48ac-8a63-0b3915451069" />
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+
+As you can see, most of the information looks the same. The only key values you need to worry about here are as followed:
+* **ParentGuid** : This should be the uuid of the parent class, so in this case I grabbed the UUID from my Quickster ClassDescription.
+
+* **ProgressionTableUUID** : We need to generate a new uuid for this. We will be making a new progression for our subclass, it should not be the same uuid as your main classes progression table
+
+Make sure you generate UUID's and handles where needed and fix your Name as well to your subclass. Now lets make a progressions entry for our subclass, similar to how we made out progressions entry for our class.
 
 
 [Return to top](#Introduction)
 
 
-COMING SOON (Last update jan 20)
+COMING SOON (Last update jan 19 11:52 am)
