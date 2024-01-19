@@ -173,7 +173,7 @@ Lets get started with ClassDescription.lsx since its the best jumping off point 
     </region>
 </save>
 ```
-<sub>Note the "..." to indicate more lines after. I have chosen to show just this first class and subclass entry for an example.</sub>
+*<sub>Note the "..." to indicate more lines after. I have chosen to show just this first class and subclass entry for an example.</sub>
 
 As I said before, we are only going to concern ourselves with the most basic stuff to make a class here. As you may have guessed from looking, classes are organized between opening and closing child tags. Each child block houses a class or subclass. In our example we have our base class, Berserker, and right below it is its subclass entry. We can see its a subclass by seeing that the attribute id ParentGuid has a value that matches the UUID of its parent above it. Let's start by copying the general format we see above, essentially only taking the tags of the xml. Lets not worry about subclasses for now:
 
@@ -386,7 +386,7 @@ Quickster\Public\Quickster\CharacterCreationPresets\AbilityDistributionPresets.l
 ```
 
 # Localizations[⬆️](#goals)
-<sub>*You will be updating your localization file a lot so I'm going to broadly cover it here once but please understand that anytime you need some sort of display text and you generate a handle, you will need to update your localization file. I won't cover it again beyond this, so if you see something about adding a handle, know you need to create the appropriate entry in your localization file because I won't specify that I am doing that anymore.</sub>
+*<sub>You will be updating your localization file a lot so I'm going to broadly cover it here once but please understand that anytime you need some sort of display text and you generate a handle, you will need to update your localization file. I won't cover it again beyond this, so if you see something about adding a handle, know you need to create the appropriate entry in your localization file because I won't specify that I am doing that anymore.</sub>
 
 If we were to load up our class right now, we would see a generic skull icon where our class is and some weird text, I think a bunch of ?'s since we haven't added any text to be displayed for our class and its description (and the icon but I will cover that later TODO). Do you remember earlier in our ClassDescriptions.lsx, we generated two handles? We need to put those to use. Inside that Localization/English folder, create your localization file for your mod, so for me Quickster.loca.xml. When you pack your mod, it should convert to a loca file. Let's take a look at my xml file.
 
@@ -408,7 +408,7 @@ Almost ready to start running around as your new class. Here is a few images to 
 
 Anyways, lets pack up our files. I suggest you pin your mod folder(in my case, Quickster) to your quick access. Open up the multitool app. If you haven configured the multitool yet, visit the [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started) but basically make sure your packed mods get placed in the mods folder in the required %appdata% subdirectory. Lets drag our folder over to the multitool to start packing. It should ask you to submit an author and description for the mod. It is doing this to create the [meta.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#metalsx) file. Once done packing, navigate to the mods folder to make sure your mod is there. In my case, Quickster.pak:
 ![img 5](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/b9cc5fb0-c098-4fe1-81f6-43ee242f131f)
-<sub>Your mod fixer should also be there, like in the image<sub>
+*<sub>Your mod fixer should also be there, like in the image<sub>
 
 Lets open up our BGModManager application. If you don't see your mod name at all (it should be on the right hand side if this is the first time you opened the manager since creating your mod pak), hit refresh and it should appear. Drag your mod to the left side and hit ctrl + s to save the mod load order. Alright, its time! Hit ctrl + shift + g to launch the game!
 
@@ -575,7 +575,7 @@ Quickster\Public\Quickster\Progressions\Progressions.lsx
 
 Great, we can load this up and see our class and all its glorious default settings. Right now we have alot of basic stuff that most classes have. All we did was override alot of default settings. So let's actually make something unique about this class. We already used the selector attribute, let's see what else we can do with selectors.
 
-*<sub>Up to this point you could have probably copy and pasted alot of this since most classes would require the basic setup I did above. At this point things will be more specific to what my class needs. Understand why im doing it and think about how it could be useful for your class.</sub>
+*<sub>Up to this point you could have probably copy and pasted alot of this since most classes would require the basic setup I did above. Now things will be more specific to what my class needs. Understand why im doing it and think about how it could be useful for your class.</sub>
 
 # Tags[⬆️](#goals)
 *<sub>This tags section isnt that important for most people. Unless you are getting indepth I wouldnt worry about this right now nor did I flesh this section out for that purpose. This is to just show what can be done, if you want to get more indepth you will need to vist the tags page (TODO ADD TAGS PAGE)</sub>
@@ -965,7 +965,7 @@ Quickster\Public\Quickster\Progressions\Progressions.lsx
   </region>
 </save>
 ```
-<sub>*Did you remember to update your localization file when you made your handles, like I said [here?](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations)</sub>
+*<sub>Did you remember to update your localization file when you made your handles, like I said [here?](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#localizations)</sub>
 
 ## Passive.txt
 As our mod grows, we have to make sure we structure our project/mod folder and its subdirectories correctly. Before we start the next step take a moment to make a few folders. Inside our {mod_name}\Public\{mod_name} folder, we need to make a folder called Stats which has a folder called Generated in it. Inside Generated we want to make a folder called Data. And finally, inside that Data folder, we want to make a file called Passive.txt. Your data folder will be used for actions and effects you want characters to use/have. Things like interrupts, passives, spells, etc. You also probably noticed its not a xml/lsx file. This is the first text file we are looking at and its format is different from the lsx as expected. It simply contains entries, a type (in this case PassiveData), and data fields. In our PassiveLists.lsx, we gave our list two passives, Quickster_GottaRun and Quickster_LongJump so I will make an entry for each of them, like this:
@@ -1021,7 +1021,7 @@ That should do it! Go load up your game and select your class. You should see a 
 Our class is really starting to come together. Lets add more to our class to fully flesh it out. This involved adding two more attributes to our Progressions.lsx, Boosts and PassivesAdded/Removed.
 
 ## Boosts
-Not to be confused with boosts from our data.txt file, boosts is an attribute added in our progressions to mark things that are kind of like passives for our class. This covers things like our proficiency bonuses, proficiency, action resource, etc for our class. If we load up our class right now, we see that we dont have any sort of proficiency in anything (excluding the start proficiencies we get from race)! We suck! No matter, lets get good. Remember our Progressions.lsx file? Lets add in our new attribute. We can add multiple entries at once, just separated by a ;.
+Not to be confused with boosts from our data.txt file, boosts is an attribute added in our progressions to mark things our class should get off the bat at the progression, like maybe certain weapon proficiencies, different actions resources (sorcery points, etc), etc. If we load up our class right now, we see that we dont have any sort of proficiency in anything (excluding the start proficiencies we get from whatever race you picked)! We suck! No matter, lets get good. Remember our Progressions.lsx file? Lets add in our new attribute. We can add multiple entries at once, just separated by a ;.
 
 Quickster\Public\Quickster\Progressions\Progressions.lsx
 ```
@@ -1048,7 +1048,7 @@ Quickster\Public\Quickster\Progressions\Progressions.lsx
 
 
 ## PassivesAdded/Removed
-Lets cover to different attributes here that are fairly similar, PassivesAdded and PassivesRemoved. As the name implies these are passives effects our character will be receiving upon levelup (or removing in the case of PassivesRemoved). Okay, I will admit a bit of confusion on my part here. Boosts to me seems very similar to passives to me so its a bit odd that we dont see these passives being added straight to boosts. It seems like boosts handles things more specific to your character from the start, for example editing basic features for my class like what weapons it can use, its proficiencies, etc falls into boosts while actual effects seems to be passives if that makes more sense. Like the selectors I added for passives affect my movement rather then being my classes base movement which might fall more into boosts, idk? Anyways, lets start by adding in our passive we want our class to get at level 1.
+Lets cover to different attributes here that are fairly similar, PassivesAdded and PassivesRemoved. As the name implies these are passives effects our character will be receiving upon levelup (or removing in the case of PassivesRemoved). Okay, I will admit a bit of confusion on my part here. Boosts to me seems very similar to passives to me so its a bit odd that we dont see these passives being added straight to boosts. It seems like boosts handles things more specific to your class, for example editing basic features for my class like what weapons it can use, what sort of resources will this class use, etc falls into boosts while passives will refer to passives found in Passive.txt, which we cover right after this. Anyways, lets start by adding in our passive we want our class to get at level 1.
 
 Quickster\Public\Quickster\Progressions\Progressions.lsx
 ```
@@ -1074,8 +1074,8 @@ Quickster\Public\Quickster\Progressions\Progressions.lsx
 </save>
 ```
 
-Here we can see that I added a new attribute, PassivesAdded and I gave it the value Zoomies, which I will need to use when making our entry in our Passive.txt file, like we did before for LongJump and GottaRun. Previously since we were creating a passive list that we wanted players to choose from, we had to create some extra files like PassiveLists.lsx. In this case since its just a single passive that will automatically get added to our class, we dont need to add as much abstraction. Without as much fluff around it, lets make this passive a bit more complex, here is my entry in Passive.txt for zoomies.
-
+Here we can see that I added a new attribute, PassivesAdded and I gave it the value Quickster_Zoomies, which I will need to use when making our entry in our Passive.txt file, like we did before for LongJump and GottaRun. Previously since we were creating a passive list that we wanted players to choose from, we had to create some extra files like PassiveLists.lsx. In this case since its just a single passive that will automatically get added to our class, we dont need to add as much abstraction. PassivesRemoved isnt something I have used but I assume it works the same way in reverse. In our example for the quickster mod, I added Quickster_Zoomies, at level 1. But lets say at level 2 we need to replace this passive with a new one, idk maybe like an upgrading passive. This would mean we want to remove Quickster_Zoomies, in which case we would simply use the PassivesRemoved and refer to Quickster_Zoomies. Anyways, lets make this passive a bit more complex. Here is my entry in Passive.txt for Quickster_Zoomies. 
+ 
 Quickster\Public\Quickster\Stats\Generated\Data\Passive.txt
 ```
 new entry "Quickster_Zoomies"
@@ -1088,6 +1088,7 @@ data "StatsFunctorContext" "OnCast;OnStatusRemoved;OnStatusApplied"
 data "Conditions" "(context.HasContextFlag(StatsFunctorContext.OnCast) and ExtraAttackSpellCheck() and HasUseCosts('ActionPoint', true) and not Tagged('EXTRA_ATTACK_BLOCKED',context.Source) and not HasStatus('SLAYER_PLAYER',context.Source) and not HasStatus('SLAYER_PLAYER_10',context.Source) and TurnBased(context.Source)) or (context.HasContextFlag(StatsFunctorContext.OnStatusRemoved) and StatusId('INITIAL_ATTACK_TECHNICAL') and TurnBased()) or (context.HasContextFlag(StatsFunctorContext.OnStatusApplied) and StatusId('EXTRA_ATTACK_Q'))"
 data "StatsFunctors" "IF(context.HasContextFlag(StatsFunctorContext.OnCast)):ApplyStatus(SELF,EXTRA_ATTACK_Q,100,1);IF(context.HasContextFlag(StatsFunctorContext.OnStatusRemoved)):ApplyStatus(EXTRA_ATTACK_Q,100,1);IF(context.HasContextFlag(StatsFunctorContext.OnStatusApplied) and not HasHigherPriorityExtraAttackQueued('EXTRA_ATTACK_Q') and not HasAnyExtraAttack()):ApplyStatus(EXTRA_ATTACK, 100, 1)"
 ```
+*<sub>Originally Quickster_Zoomies was suppose to add more movement hence the name but I eventually changed it to make a second attack instead. Not really important, just if you were confused why a passive that has the name zoomies is meant to give double attacks.<sub>
 
 At this point, covering new attribute/data options is some what pointless since my use case wont be the same as yours, assuming you are making a different mod then me. While im not expecting you to know each time some new attribute/data is added, I wont cover each attribute/data in full detail to keep things more clear here. I will give brief explanations on these elements but details explaining what the file, its attributes/data, as well as options for the attributes/data can and should be viewed in [file insights page](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights). I will however quickly cover StatFunctorsContext, Conditions, Statfunctors. As you can see, I choose some kinda wacky StatFunctorsContext, Conditions, and Statfunctors. This is just to show you how these items are linked together and how multiple parameters can be sent and then using the conditions and statfunctors we can aim to create specific situation for our passive to go off, especially if we have multiple StatFunctorsContext.
 
