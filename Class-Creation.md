@@ -622,14 +622,224 @@ Quickster\Public\Quickster\Tags\35add446-b710-4ad1-8dbc-36f99aecc6d5.lsx
 I have been trying to keep this section of the tutorial pretty isolated, in that I was mostly sticking to things in the shared.pak. I dont want to dive to much into it here but this next part regarding tags will be using the gustav.pak. If you arent too concerned about integrating your class with the game (getting custom dialog options, etc) you can definetly skip this section and head to [selectors](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#Selectors%EF%B8%8F). Otherwise, I will only be covering the basics of tag usage here. You can get more indepth here (TODO add tag link).
 
 ## Use Tag
-Like I mentioned above, I want to add something unique for my class via its tag. Lets add a custom dialog option for the Quickster class for the cutscene at the beginning of the game, when the player clicks the brinepool with tadpoles in it. First we will need to located the file that handles the dialog of that scene. You can find this in the Gustav\Story\Dialogs\Tutorial\TUT_Start_Brinepool.lsj. Its a pretty big file so I dont want to post the whole thing here but lets start by recreating the file path in our project and copying that lsj file over to it. Starting from my main project folder I made the folders so I now have this path Quickster\Mods\Quickster\Story\Dialogs\Tutorial\TUT_Start_Brinepool.lsj. Lets start by moving to the bottom of the file. Typically we can see the initial message down here, as well as the dialog options we get from it.
+Like I mentioned above, I want to add something unique for my class via its tag. Lets add a custom dialog option for the Quickster class for the cutscene at the beginning of the game, when the player clicks the brinepool with tadpoles in it. First we will need to located the file that handles the dialog of that scene. You can find this in the Gustav\Story\Dialogs\Tutorial\TUT_Start_Brinepool.lsj. Its a pretty big file so I dont want to post the whole thing here but lets start by recreating the file path in our project and copying that lsj file over to it. Starting from my main project folder I made the folders so I now have this path Quickster\Mods\Quickster\Story\Dialogs\Tutorial\TUT_Start_Brinepool.lsj. Lets start by moving to the bottom of the file. Typically we can see the initial message down here, as well as the dialog options we get from it. We should see 3 child nodes that are uuids. We want to add our own custom one in here, for our class. I generated the uuid of 3c243807-5db3-4172-93a0-0dad00d710f5 so i made a chile node for it.
 
 Quickster\Mods\Quickster\Story\Dialogs\Tutorial\TUT_Start_Brinepool.lsj
 ```
 ...
-
+"Tags" : [ {} ],
+"UUID" : {"type" : "FixedString", "value" : "720e1070-fc2a-4262-85a3-7b288992af64"},
+"addressedspeaker" : {"type" : "int32", "value" : -1},
+"checkflags" : [ {} ],
+"children" : [
+   {
+	  "child" : [
+		 {
+			"UUID" : {"type" : "FixedString", "value" : "6cdda042-9c82-4e29-b22e-4ef740acc767"}
+		 },
+		 {
+			"UUID" : {"type" : "FixedString", "value" : "3f3404b2-43db-42c2-8dea-f75620f3d7dd"}
+		 },
+		 {
+			"UUID" : {"type" : "FixedString", "value" : "3c243807-5db3-4172-93a0-0dad00d710f5"}
+		 },
+		 {
+			"UUID" : {"type" : "FixedString", "value" : "4bdcaf48-faad-4cd9-befa-19a771205b1d"}
+		 }
+	  ]
+   }
+],
 ...
 ```
+
+Now that we have a possible new dialoug option set in place there, we need to add the actual details of that dialog option. It looks like each dialog piece needs a section in the TUT_Start_Brinepool.lsj, so lets add in a section for the uuid we just added.
+
+Quickster\Mods\Quickster\Story\Dialogs\Tutorial\TUT_Start_Brinepool.lsj
+```
+...
+{
+	"AllowNodeGrouping" : {"type" : "bool", "value" : true},
+	"GameData" : [
+	   {
+		  "AiPersonalities" : [ {} ],
+		  "CameraTarget" : {"type" : "int32", "value" : -1},
+		  "CustomMovie" : {"type" : "LSString", "value" : ""},
+		  "ExtraWaitTime" : {"type" : "int32", "value" : 0},
+		  "MusicInstrumentSounds" : [ {} ],
+		  "OriginSound" : [ {} ],
+		  "SoundEvent" : {"type" : "LSString", "value" : ""}
+	   }
+	],
+	"Greeting" : {"type" : "bool", "value" : false},
+	"GroupID" : {"type" : "FixedString", "value" : ""},
+	"GroupIndex" : {"type" : "int32", "value" : -1},
+	"Root" : {"type" : "bool", "value" : false},
+	"ShowOnce" : {"type" : "bool", "value" : true},
+	"TaggedTexts" : [
+	   {
+		  "TaggedText" : [
+			 {
+				"HasTagRule" : {"type" : "bool", "value" : true},
+				"RuleGroup" : [
+				   {
+					  "Rules" : [ {} ],
+					  "TagCombineOp" : {"type" : "uint8", "value" : 0}
+				   }
+				],
+				"TagTexts" : [
+				   {
+					  "TagText" : [
+						 {
+							"LineId" : {"type" : "guid", "value" : "0ce0944b-6d98-40d5-9737-17596b0519e6"},
+							"TagText" : {
+							   "handle" : "h0bdd2c29g6190g4cbdg8cfbg6f4c8478ddce",
+							   "type" : "TranslatedString",
+							   "version" : 2
+							},
+							"stub" : {"type" : "bool", "value" : true}
+						 }
+					  ]
+				   }
+				]
+			 }
+		  ]
+	   }
+	],
+	"Tags" : [ {} ],
+	"UUID" : {"type" : "FixedString", "value" : "3c243807-5db3-4172-93a0-0dad00d710f5"},
+	"ValidatedFlags" : [
+	   {
+		  "ValidatedHasValue" : {"type" : "bool", "value" : false}
+	   }
+	],
+	"addressedspeaker" : {"type" : "int32", "value" : -1},
+	"checkflags" : [ {} ],
+	"children" : [ {} ],
+	"constructor" : {"type" : "FixedString", "value" : "TagQuestion"},
+	"editorData" : [
+	   {
+		  "data" : [
+			 {
+				"key" : {"type" : "FixedString", "value" : "AnimationTags"},
+				"val" : {"type" : "LSString", "value" : ""}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "Attitude"},
+				"val" : {"type" : "LSString", "value" : "Default"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "CinematicNodeContext"},
+				"val" : {"type" : "LSString", "value" : ""}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "CinematicObjects"},
+				"val" : {"type" : "LSString", "value" : ""}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "CustomCineArtKeysPresent"},
+				"val" : {"type" : "LSString", "value" : "False"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "CustomLightingPresent"},
+				"val" : {"type" : "LSString", "value" : "False"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "CustomSoundPresent"},
+				"val" : {"type" : "LSString", "value" : "False"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "CustomVFXPresent"},
+				"val" : {"type" : "LSString", "value" : "False"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "Emotion"},
+				"val" : {"type" : "LSString", "value" : "Default"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "ForceDisableIsCustomNode"},
+				"val" : {"type" : "LSString", "value" : "False"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "ID"},
+				"val" : {"type" : "LSString", "value" : "N3"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "InternalNodeContext"},
+				"val" : {"type" : "LSString", "value" : ""}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "IsCustomNode"},
+				"val" : {"type" : "LSString", "value" : "False"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "MusicTags"},
+				"val" : {"type" : "LSString", "value" : ""}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "NodeContext"},
+				"val" : {"type" : "LSString", "value" : ""}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "Quality"},
+				"val" : {"type" : "LSString", "value" : "Bronze"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "SFXTags"},
+				"val" : {"type" : "LSString", "value" : ""}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "StateChangeTags"},
+				"val" : {"type" : "LSString", "value" : ""}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "TemplateNodeUUID"},
+				"val" : {"type" : "LSString", "value" : "00000000-0000-0000-0000-000000000000"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "TemplateVersion"},
+				"val" : {"type" : "LSString", "value" : "0"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "VFXTags"},
+				"val" : {"type" : "LSString", "value" : ""}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "collapsed"},
+				"val" : {"type" : "LSString", "value" : "False"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "logicalname"},
+				"val" : {"type" : "LSString", "value" : "Question"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "position"},
+				"val" : {"type" : "LSString", "value" : "15;15"}
+			 },
+			 {
+				"key" : {"type" : "FixedString", "value" : "sourcetemplate"},
+				"val" : {"type" : "LSString", "value" : ""}
+			 }
+		  ]
+	   }
+	],
+	"endnode" : {"type" : "bool", "value" : true},
+	"exclusive" : {"type" : "bool", "value" : false},
+	"gameplaynode" : {"type" : "bool", "value" : false},
+	"optional" : {"type" : "bool", "value" : false},
+	"setflags" : [ {} ],
+	"speaker" : {"type" : "int32", "value" : 1},
+	"stub" : {"type" : "bool", "value" : true},
+	"suppresssubtitle" : {"type" : "bool", "value" : false},
+	"transitionmode" : {"type" : "uint8", "value" : 0},
+	"waittime" : {"type" : "float", "value" : -1.0}
+ },
+...
+```
+
+Yeah, this thing is bulky. Lets keep it simple. You can see that the uuid I generated has been added to this section (for the uuid, not the part that says line_id, I left that the same). The other thing to note is I generated a handle and added it in. This will be the dialog for our unique class dialog option. I generated h0bdd2c29g6190g4cbdg8cfbg6f4c8478ddce and added in the required localization string. That was a very quick and rushed way to create unique dialog. Lets go do what we actually planned on doing now, making this new dialog we added unique to our class.
+
+
+
 # Selectors[⬆️](#goals)
 We have already implemented a selector when we added our skills and ability bonuses so you may have a guess as to what they do. I hope you do because im not totally sure myself 👍. If I had to take a stab at it, it appears to be used for when you need to make some sort of selection menu, as the name applies. For example, if we wanted our character to choose between two different passives, we need to make a selector for it so it will make a menu for us to pick one of the passives on character creation/level up. Inside the selector ()'s, you will need to add the parameters for it. Typically this is the uuid as the first parameter and the next ones deciding how many options you can choose, the default, etc deliminated by commas. It would be different for each selector which I cover in file info. You saw how adding the selectors for skills and ability bonus added those extra menus onto the screen (if you tried to load you mod up before it, you would have saw it didnt have the menus for them), so lets make a menu for a passive selection by adding another selector. You can find more selector options in [file info](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#progressionslsx), it would be very useful to see what you can do. Lets get started on adding that passive selection menu by creating a new entry in our selection attribute.
 
