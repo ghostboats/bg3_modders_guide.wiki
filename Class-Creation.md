@@ -69,9 +69,9 @@ This guide is intended to help you create a class mod from start to finish along
 </details>
 
 <details>
-<summary>Create two SubClasses</summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#Subclasses%EF%B8%8F">Subclasses</a></summary>
 <ul>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#">Placeholder text</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#make-a-subclass">Make a Subclass</a></li>
 </ul>
 </details>
 
@@ -1106,8 +1106,11 @@ While making this class guide, I reached a point where I realized testing my cla
 
 Maybe you noticed in the previous section when I was going over PassivesAdded and Boosts, my progressions file had a new entry in the selectors, SelectSpells. I plan on covering spells later (TODO link spells section) so dont worry about it for now. All you need to know is that I added in the required stuff to summon the rangers familiars. Like I said above, I did this so I have something to test my spells/attacks/passives/etc on right away when the game starts.
 
+# Subclasses[⬆️](#goals)
+Here we are, the final section of this basic class creation guide. The reason I put subclasses last is because they kind of follow the same rules as your actual class. So basically if you understand how to make a class, you probably know how to make a subclass as well but just dont know it yet. Lets make our way back to the ClassDescriptions.lsx, where we first entered our Quickster class. Here it is again for reference since its a been a minute.
+
 
 [Return to top](#Introduction)
 
 
-COMING SOON (Last update jan 19)
+COMING SOON (Last update jan 20)
