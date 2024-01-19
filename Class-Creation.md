@@ -69,7 +69,7 @@ This guide is intended to help you create a class mod from start to finish along
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#Subclasses%EF%B8%8F">Subclasses</a></summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#subclasses%EF%B8%8F">Subclasses</a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#make-a-subclass">Make a Subclass</a></li>
 </ul>
