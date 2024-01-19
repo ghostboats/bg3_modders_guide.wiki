@@ -578,6 +578,7 @@ Great, we can load this up and see our class and all its glorious default settin
 *<sub>Up to this point you could have probably copy and pasted alot of this since most classes would require the basic setup I did above. At this point things will be more specific to what my class needs. Understand why im doing it and think about how it could be useful for your class.</sub>
 
 # Tags[⬆️](#goals)
+*<sub>This tags section isnt that important for most people. Unless you are getting indepth I wouldnt worry about this right now nor did I flesh this section out for that purpose. This is to just show what can be done, if you want to get more indepth you will need to vist the tags page (TODO ADD TAGS PAGE)</sub>
 If you scrolled through the ClassDescriptions.lsx (or some other files that have tags), you may have noticed that in the node for ClassDescription, after the attributes, we see another entry, children, which has its own sub nodes. We can see a node id called Tags in there. Tags are pretty important for connecting things in game to whatever you need, in this case a class. Basically using tags fills out your characters character sheet. This is important because the game will open up more options for you if your character is 'tagged' to get it, like say special dialogue for your new class should the tag appear as dialogue option.
 
 ## Make tag file
@@ -838,7 +839,35 @@ Quickster\Mods\Quickster\Story\Dialogs\Tutorial\TUT_Start_Brinepool.lsj
 
 Yeah, this thing is bulky. Lets keep it simple. You can see that the uuid I generated has been added to this section (for the uuid, not the part that says line_id, I left that the same). The other thing to note is I generated a handle and added it in. This will be the dialog for our unique class dialog option. I generated h0bdd2c29g6190g4cbdg8cfbg6f4c8478ddce and added in the required localization string. That was a very quick and rushed way to create unique dialog. Lets go do what we actually planned on doing now, making this new dialog we added unique to our class.
 
+Going over all this code is something I will cover later like I said. For now, lets just get a working example of a dialog option being available only for our class. Lets take a closer look at the TaggedTexts entry in our lines we added above, which is where we want to add information about the tag we want associated with that dialog piece. We entered the text that appears in here but now we need to add the tag associated with that text, otherwise anyone can see it. Inside TaggedTexts, we can see `"Rules" : [ {} ],`. Our tag information needs to go into here. 
 
+Quickster\Mods\Quickster\Story\Dialogs\Tutorial\TUT_Start_Brinepool.lsj
+```
+...
+"Rules" : [
+   {
+	  "Rule" : [
+		 {
+			"HasChildRules" : {"type" : "bool", "value" : false},
+			"TagCombineOp" : {"type" : "uint8", "value" : 0},
+			"Tags" : [
+			   {
+				  "Tag" : [
+					 {
+						"Object" : {"type" : "guid", "value" : "35add446-b710-4ad1-8dbc-36f99aecc6d5"}
+					 }
+				  ]
+			   }
+			],
+			"speaker" : {"type" : "int32", "value" : 1}
+		 }
+	  ]
+   }
+],
+...
+```
+
+Pretty self explanatory, but make sure to include the tag id of your class that you made earlier with that tag file/included in your classdescriptions.lsx for your class. And with this simple change we should now see our unique dialog when we click the brine pool at the beginning. Like I said before, dealing with cutscenes, dialog, timelines, etc can get cumbersome. I only added this entry as it does technically have to do with classes but this was a very quick look at these files just to help you get started with adding in class specific dialog. If you want to trigger certain things from that dialog, well I'm sure you can imagine how complex it may get. Lets just keep moving on to more class specific things, like selectors.
 
 # Selectors[⬆️](#goals)
 We have already implemented a selector when we added our skills and ability bonuses so you may have a guess as to what they do. I hope you do because im not totally sure myself 👍. If I had to take a stab at it, it appears to be used for when you need to make some sort of selection menu, as the name applies. For example, if we wanted our character to choose between two different passives, we need to make a selector for it so it will make a menu for us to pick one of the passives on character creation/level up. Inside the selector ()'s, you will need to add the parameters for it. Typically this is the uuid as the first parameter and the next ones deciding how many options you can choose, the default, etc deliminated by commas. It would be different for each selector which I cover in file info. You saw how adding the selectors for skills and ability bonus added those extra menus onto the screen (if you tried to load you mod up before it, you would have saw it didnt have the menus for them), so lets make a menu for a passive selection by adding another selector. You can find more selector options in [file info](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#progressionslsx), it would be very useful to see what you can do. Lets get started on adding that passive selection menu by creating a new entry in our selection attribute.
