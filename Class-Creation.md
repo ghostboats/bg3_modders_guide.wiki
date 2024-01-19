@@ -43,6 +43,7 @@ This guide is intended to help you create a class mod from start to finish along
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#tags%EF%B8%8F">Tags</a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#make-tag-file">Make a tag file</a></li>
+<li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#use-tag">Use Tag</a></li>
 </ul>
 </details>
 
@@ -620,7 +621,7 @@ Public\Quickster\Tags\35add446-b710-4ad1-8dbc-36f99aecc6d5.lsx
 
 I have been trying to keep this section of the tutorial pretty isolated, in that I was mostly sticking to things in the shared.pak. I dont want to dive to much into it here but this next part regarding tags will be using the gustav.pak. If you arent too concerned about integrating your class with the game (getting custom dialog options, etc) you can definetly skip this section and head to [selectors](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#Selectors%EF%B8%8F). Otherwise, I will only be covering the basics of tag usage here. You can get more indepth here (TODO add tag link).
 
-##Tag Usage
+## Use Tag
 Like I mentioned above, I want to add something unique for my class via its tag. Lets add a custom dialog option for the Quickster class for the cutscene at the beginning of the game, when the player clicks the brinepool with tadpoles in it.
 
 # Selectors[⬆️](#goals)
