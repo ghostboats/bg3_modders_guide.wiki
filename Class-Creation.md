@@ -75,6 +75,13 @@ This guide is intended to help you create a class mod from start to finish along
 </ul>
 </details>
 
+<details>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#action-resources%EF%B8%8F">Action Resources</a></summary>
+<ul>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#create-an-action-resource">Create an action resource</a></li>
+</ul>
+</details>
+
 
 # Setup for modding[⬆️](#goals)
 *<sub>If you haven't taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
@@ -1277,7 +1284,7 @@ As you can see, our subclasses progressions look alot like our classes! Lets go 
 
 I didnt really give any of the subclasses anything since, like I said a million times, its pretty much the same as adding stuff for your main class progression. I did add `<attribute id="Boosts" type="LSString" value="ActionResource(SpellSlot,2,1)"/>` in my Magical Quickster Subclass progression just to show it. If I load up the game as our quickster class and select the Magic Quickster subclass, once I get in game I will now have 2 spell slots since I specified the subclass gets it. My other subclass which doesnt have that, will not receive the spellslots.
 
-# ActionResource[⬆️](#goals)
+# Action Resources[⬆️](#goals)
 Okay I intended to stop after subclasses but there is one more optional thing to consider. Something I should have covered before (sorry)! That would be Actions and more specifically, the ActionResourceDefinitions.lsx file. When you think of actions, im sure you think about the base action point you get every turn, or maybe the bonus action you get. Both of these are actions but we also know about some other actions, like spell slots, rage, sorcery points, etc. Basically, it is a resource that our class uses, typically with a certain number of charges, ways to restore them, special effects, etc.
 
 ## Create an Action Resource
