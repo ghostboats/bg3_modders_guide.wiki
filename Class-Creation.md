@@ -75,8 +75,6 @@ This guide is intended to help you create a class mod from start to finish along
 </ul>
 </details>
 
-More coming, lemme catch up with the above first
-
 
 # Setup for modding[⬆️](#goals)
 *<sub>If you haven't taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
@@ -1145,7 +1143,7 @@ Quickster\Public\Quickster\ClassDescription\ClassDescription.lsx
 </save>
 ```
 
-Subclasses follow the similar rules as a normal class when we define them in ClassDescriptions. They get their own node for ClassDescription. Lets take a look, it will look quite similar to above. You can place this subclass directly after the existing node we have already for Quickster.
+Subclasses follow the similar rules as a normal class when we define them in ClassDescriptions. They get their own node for ClassDescription. Lets take a look, it will look quite similar to above. Lets add two subclasses for our class that we can choose at character creation.
 Quickster\Public\Quickster\ClassDescription\ClassDescription.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -1178,30 +1176,107 @@ Quickster\Public\Quickster\ClassDescription\ClassDescription.lsx
           <attribute id="Description" type="TranslatedString" handle="hffe64678g80cbg4c7fgba84g4fc31f2d99e4" version="1" />
           <attribute id="DisplayName" type="TranslatedString" handle="h9a8d0d48ga969g481agb402g8ed1b0736135" version="1" />
           <attribute id="LearningStrategy" type="uint8" value="1" />
-          <attribute id="MustPrepareSpells" type="bool" value="true" />
           <attribute id="Name" type="FixedString" value="Magical Quickster" />
           <attribute id="ParentGuid" type="guid" value="e7b0f304-da32-410e-9e58-6efea9272673" />
           <attribute id="PrimaryAbility" type="uint8" value="6" />
-          <attribute id="ProgressionTableUUID" type="guid" value="1d2622bc-ad62-4e48-b9de-4c9a90673e45" />
+          <attribute id="ProgressionTableUUID" type="guid" value="5c55e2a8-5615-4312-bca3-de0ae5e0190e" />
           <attribute id="ShortName" type="TranslatedString" handle="hf587f6c9geac5g4198g9b00gd6af22b057f0" version="1" />
           <attribute id="SoundClassType" type="FixedString" value="Paladin" />
           <attribute id="SpellCastingAbility" type="uint8" value="6" />
           <attribute id="UUID" type="guid" value="6c824863-0bb3-48ac-8a63-0b3915451069" />
         </node>
+        <node id="ClassDescription">
+          <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8" />
+          <attribute id="Description" type="TranslatedString" handle="h65d4315bg1722g440cg9fc0gf7f636f7de8f" version="1" />
+          <attribute id="DisplayName" type="TranslatedString" handle="h4acf2600ge9f6g4d2egafa4g83de78cec3b5" version="1" />
+          <attribute id="LearningStrategy" type="uint8" value="1" />
+          <attribute id="Name" type="FixedString" value="Physical Quickster" />
+          <attribute id="ParentGuid" type="guid" value="e7b0f304-da32-410e-9e58-6efea9272673" />
+          <attribute id="PrimaryAbility" type="uint8" value="2" />
+          <attribute id="ProgressionTableUUID" type="guid" value="944e2b7b-0145-404d-b3df-3df8d5ae4d01" />
+          <attribute id="ShortName" type="TranslatedString" handle="h9aa8f380ge730g4b6cga22agbc07dfb7fcd6" version="1" />
+          <attribute id="SoundClassType" type="FixedString" value="Paladin" />
+          <attribute id="SpellCastingAbility" type="uint8" value="2" />
+          <attribute id="UUID" type="guid" value="ff3bf3e7-12ee-4183-8ac6-a9aefb0898f4" />
+        </node>
       </children>
     </node>
   </region>
 </save>
-
+```
 As you can see, most of the information looks the same. The only key values you need to worry about here are as followed:
-* **ParentGuid** : This should be the uuid of the parent class, so in this case I grabbed the UUID from my Quickster ClassDescription.
+* **ParentGuid** : This should be the uuid of the parent class, so in this case I grabbed the UUID from my Quickster ClassDescription UUID and applied it to both classes.
 
-* **ProgressionTableUUID** : We need to generate a new uuid for this. We will be making a new progression for our subclass, it should not be the same uuid as your main classes progression table
+* **ProgressionTableUUID** : We need to generate a new uuid for this. We will be making a new progression for our subclass, it should not be the same uuid as your main classes progression table and it should also have a different UUID then the other subclass.
 
-Make sure you generate UUID's and handles where needed and fix your Name as well to your subclass. Now lets make a progressions entry for our subclass, similar to how we made out progressions entry for our class.
+Make sure you generate UUID's and handles where needed and fix your Name as well to your subclass. Any changes we make on our subclass will be put ontop of our base class. Now lets make a progressions entry for our subclass, similar to how we made out progressions entry for our class.
 
+Since im not to concerned about fleshing out my subclasses (since this is a tutorial and alot of what I would cover in making a subclass is essentially the same as making a class), I only intend to make a simple progression to show how a subclass progression entry is formatted. Much of what is entered is the same as a normal class progression as you will see. Here is my new progressions.lsx file after adding in subclass progressions for my main class.
+
+Quickster\Public\Quickster\Progressions\Progressions.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="3" revision="0" build="333"/>
+  <region id="Progressions">
+    <node id="root">
+      <children>
+        <node id="Progression">
+          <attribute id="Boosts" type="LSString" value="ProficiencyBonus(SavingThrow,Dexterity);ProficiencyBonus(SavingThrow,Charisma);Proficiency(LightArmor);Proficiency(SimpleWeapons)"/>
+          <attribute id="Level" type="uint8" value="1"/>
+          <attribute id="Name" type="LSString" value="Quickster"/>
+          <attribute id="PassivesAdded" type="LSString" value="Quickster_Zoomies"/>
+          <attribute id="ProgressionType" type="uint8" value="0"/>
+          <attribute id="Selectors" type="LSString" value="SelectPassives(cbbe590a-d630-4fa0-b135-c16bdf929ad0,1,Quickster_Passives_Level1);SelectSkills(30dea46e-feae-4637-85ce-d4cc7a5ae256,2);SelectAbilityBonus(98ef1592-87ad-4b85-9583-70c3b12037a9,AbilityBonus,2,1);SelectSpells(6a219531-09df-4216-9656-58f4661cc632,2,0,,,,AlwaysPrepared)"/>
+          <attribute id="TableUUID" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
+          <attribute id="UUID" type="guid" value="cfc536d4-10fa-4342-a447-dd952f4a6df7"/>
+          <children>
+            <node id="SubClasses">
+              <children>
+                <node id="SubClass">
+                  <attribute id="Object" type="guid" value="6c824863-0bb3-48ac-8a63-0b3915451069" />
+                </node>
+                <node id="SubClass">
+                  <attribute id="Object" type="guid" value="ff3bf3e7-12ee-4183-8ac6-a9aefb0898f4" />
+                </node>
+              </children>
+            </node>
+          </children>
+        </node>
+        <node id="Progression">
+          <attribute id="Boosts" type="LSString" value="ActionResource(SpellSlot,2,1)"/>
+          <attribute id="Level" type="uint8" value="1"/>
+          <attribute id="Name" type="LSString" value="Magical Quickster"/>
+          <attribute id="PassivesAdded" type="LSString" value=""/>
+          <attribute id="ProgressionType" type="uint8" value="1"/>
+          <attribute id="Selectors" type="LSString" value=""/>
+          <attribute id="TableUUID" type="guid" value="5c55e2a8-5615-4312-bca3-de0ae5e0190e"/>
+          <attribute id="UUID" type="guid" value="4b9c5267-5512-41f3-84cd-5b3358df9eaa"/>
+        </node>
+        <node id="Progression">
+          <attribute id="Boosts" type="LSString" value=""/>
+          <attribute id="Level" type="uint8" value="1"/>
+          <attribute id="Name" type="LSString" value="Physical Quickster"/>
+          <attribute id="PassivesAdded" type="LSString" value=""/>
+          <attribute id="ProgressionType" type="uint8" value="1"/>
+          <attribute id="Selectors" type="LSString" value=""/>
+          <attribute id="TableUUID" type="guid" value="944e2b7b-0145-404d-b3df-3df8d5ae4d01"/>
+          <attribute id="UUID" type="guid" value="3764c46a-94e3-47b4-b6b0-bc22304ba686"/>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
+As you can see, our subclasses progressions look alot like our classes! Lets go over what was added and why:
+* **Our new children node with the sub node id=SubClasses** : This is the only thing we have to change in regard to our original progression entry for our main class. We make these sub nodes to declare what subclasses are given at that progression, noted by the UUID of the subclass, which is the UUID we made for it in our ClassDescriptions.lsx file for our subclasses.
+
+* **ProgressionType** : Both of our subclasses need to have this a 1. I mentioned it before but 0 is for classes, 1 is for subclasses, 2 is for races.
+
+* **TableUUID** : Use the ProgressionTableUUID we made in ClassDescriptions.lsx. Remember, we made one for each subclass, make sure your dont mix them up when applying them here.
+
+I didnt really give any of the subclasses anything since, like I said a million times, its pretty much the same as adding stuff for your main class progression. I did add `<attribute id="Boosts" type="LSString" value="ActionResource(SpellSlot,2,1)"/>` in my Magical Quickster Subclass progression just to show it. If I load up the game as our quickster class and select the Magic Quickster subclass, once I get in game I will now have 2 spell slots since I specified the subclass gets it. My other subclass which doesnt have that, will not receive the spellslots.
+
+I think thats it for classes for now. Will begin work on Spells section next most likely. If something class related is missing here, please let me know (message on discord is the best way)
 
 [Return to top](#Introduction)
-
-
-COMING SOON (Last update jan 19 11:52 am)
