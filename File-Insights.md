@@ -6,8 +6,8 @@ Here you can find information about different nodes, attributes, etc of files an
 **Right click the 💾 and press "Save Link as..." to download a template/skeleton file to help faster mod creation. Make sure to fill out with appropriate information. Make sure to save the file as a .lsx file.
 1) [General Knowledge](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#general-knowledge%EF%B8%8F)
 2) [Meta.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#metalsx%EF%B8%8F)
-3) [ClassDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#classdescriptionslsx%EF%B8%8F)  [💾](https://raw.githubusercontent.com/ghostboats/bg3_modders_guide/prod/bg3_lsx_files/ClassDescriptions.lsx)
-4) [Progressions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#progressionslsx%EF%B8%8F)  [💾](https://raw.githubusercontent.com/ghostboats/bg3_modders_guide/prod/bg3_lsx_files/Progressions.lsx)
+3) [ClassDescriptions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#classdescriptionslsx%EF%B8%8F)  <a href="https://raw.githubusercontent.com/ghostboats/bg3_modders_guide/prod/bg3_lsx_files/ClassDescriptions.lsx" target="_blank">💾</a>
+4) [Progressions.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#progressionslsx%EF%B8%8F)  <a href="https://raw.githubusercontent.com/ghostboats/bg3_modders_guide/prod/bg3_lsx_files/Progressions.lsx" target="_blank">💾</a>
 
 # General Knowledge[⬆️](#jump-to)
 
