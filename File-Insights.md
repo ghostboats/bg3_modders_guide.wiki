@@ -4,6 +4,7 @@
 Here you can find information about different nodes, attributes, etc of files and the different options for them.
 # Jump To
 **Tip:** Right click the 💾 and press "Save Link as..." to download a template/skeleton file to help faster mod creation. Make sure to fill out with appropriate information. Make sure to save the file as a .lsx file.
+
 **Tip:** To open a file in a new tab, use the middle mouse button or hold Ctrl (Cmd on Mac) and click the 💾 icon.
 1) [General Knowledge](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#general-knowledge%EF%B8%8F)
 2) [Meta.lsx](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights#metalsx%EF%B8%8F)
