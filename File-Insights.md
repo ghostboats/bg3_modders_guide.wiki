@@ -85,3 +85,23 @@ Use : Determines what sort of things (passives, spells, etc) your class gets at 
   > UUID
 * **UUID** : 
   > UUID
+
+### BaseHp
+- **Description**: The base health of the class. In-game, this appears to be the base value plus one.
+- **Type**: Integer
+- **Example**: `10` (In-game displays as 11)
+
+### CharacterCreationPose
+- **Description**: A UUID pointing to an asset of your character's pose at creation. Use a default unless creating a new pose.
+- **Type**: UUID
+- **Example**: `123e4567-e89b-12d3-a456-426614174000`
+
+### ClassEquipment
+- **Description**: Determines the default equipment for the class upon creation.
+- **Type**: String
+- **Example**: `WarriorSet01`
+
+### ClassHotbarColumns
+- **Description**: Specifies the number of hotbar columns for class abilities, typically 5 (but gives 6 in-game).
+- **Type**: Integer
+- **Example**: `5`
