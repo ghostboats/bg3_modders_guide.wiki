@@ -1,4 +1,4 @@
-On this page, im goign to try to detail my thought process and edits I make as I try to make a full scale mod with several features. I will start with classes, then go to spells, then items, and so on. This isnt intended to for begineers. If you are just starting out please see my class creation guide first. I wont be covering alot of the basic things and will just skip obvious common steps. The best way to follow along would probably be to see my commits in my MerchantMod folder and what gets added and removed. Since I am doing this live understand I may do something that I revert later in the future since I found a better way or something else like that. I will try to keep commit message clear and concise.
+On this page, im going to try to detail my thought process and edits I make as I try to make a full scale mod with several features. I will start with classes, then go to spells, then items, and so on. This isnt intended to for begineers. If you are just starting out please see my class creation guide first. I wont be covering alot of the basic things and will just skip obvious common steps. The best way to follow along would probably be to see my commits in my MerchantMod folder and what gets added and removed. Since I am doing this live understand I may do something that I revert later in the future since I found a better way or something else like that. I will try to keep commit message clear and concise.
 
 1) Initial Commit 12:36 pm 1/23
 
@@ -7,4 +7,8 @@ On this page, im goign to try to detail my thought process and edits I make as I
 --Just making one unpacked mod in here for now, Merchant.
 
 ---Inside this Merchant mod folder I have created the requires folder/files to get a simple class up and running (similar to my class mod guide but no tag usage or action resource being used at the moment)
+
+-Only want to work on Character Creation (CC) screen at the moment, lets see what it looks like right now to start off right when we click the Merchant class
+--
+![image](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/d86a810d-b056-4bec-a8e0-a7cda4cdb28b)
 
