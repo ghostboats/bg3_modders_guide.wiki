@@ -2,5 +2,8 @@ On this page, im goign to try to detail my thought process and edits I make as I
 
 1) Initial Commit 12:36 pm 1/23
 -Made root folder which will house all my unpacked mods for this mod
+
 --Just making one unpacked mod in here for now, Merchant.
+
 ---Inside this Merchant mod folder I have created the requires folder/files to get a simple class up and running (similar to my class mod guide but no tag usage or action resource being used at the moment)
+
