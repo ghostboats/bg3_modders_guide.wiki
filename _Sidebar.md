@@ -4,3 +4,6 @@
    1. [Meta (coming after Class Creation completion](https://github.com/ghostboats/bg3_modders_guide/wiki/Localizations)
    2. [Localizations (coming after Class Creation completion](https://github.com/ghostboats/bg3_modders_guide/wiki/Localizations)
 4. [Class Creation](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation)
+
+
+. [FOLLOW ALONG FOR FULL SCALE MOD (IN PROGRESS, NOT FOR BEGGINERS)](https://github.com/ghostboats/bg3_modders_guide/wiki/ALL-ENCOMPASSING-FOLLOW-ALONG-GUIDE)
