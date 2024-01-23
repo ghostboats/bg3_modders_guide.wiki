@@ -105,12 +105,12 @@ Let's take a look at the parent/root folder we made for our mod in [getting star
 
 
 # Create the most basic class possible[⬆️](#goals)
-Creating a class or a mod in general typically involves creating some sort of .lsx file which corresponds to a .lsx (technically it corresponds to another file type I think but lets just say .lsx for simplicity) in one of the .pak files that already exists in the base game. For example, if we were to unpack Shared.pak, we would find a whole bunch of files, one of them being ClassDescriptions.lsx. The ClassDescriptions.lsx we made above will need to match the ClassDescription.lsx, in terms of format (not content). Basically, if something exists in the base game that we want to mimic, we need to create the corresponding file and entry for it. Enough background, let's do it.
+Creating a class or a mod in general typically involves creating multiple .lsx files (technically it corresponds to another file type I think but lets just say .lsx for simplicity) that are intened to override/modify the games exists version of that file. For example, if we were to unpack Shared.pak (one of the paks in the base game), we would find a whole bunch of files, one of them being ClassDescriptions.lsx. The ClassDescriptions.lsx we made above will need to match the ClassDescription.lsx, in terms of format (not content). Basically, if something exists in the base game that we want to mimic, we need to create the corresponding file and entry for it. Enough background, let's do it.
 
 
 *<sub>You can either open files individually with some editor or just open the whole folder we created (on the desktop (bg3_mods) in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started)), in visual studio code. If you wanted to match me so its easier to follow along, I did the latter and opened up the folder bg_mods. 
 ## ClassDescription.lsx
-Lets get started with ClassDescription.lsx since its the best jumping off point imo. We will start by opening up our mod folder in visual studio and navigating to the ClassDescription.lsx file we created. Lets take a look at a entry in the Shared.pak ClassDescription file for reference on how to start our ClassDescription.lsx:
+Lets get started with ClassDescription.lsx since its the best jumping off point imo. We will start by opening up our mod folder in visual studio and navigating to the ClassDescription.lsx file we created. Lets take a look at a entry in the Shared.pak ClassDescription.lsx file for reference on how to start our ClassDescription.lsx:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
@@ -180,7 +180,7 @@ Lets get started with ClassDescription.lsx since its the best jumping off point 
 ```
 *<sub>Note the "..." to indicate more lines after. I have chosen to show just this first class and subclass entry for an example.</sub>
 
-As I said before, we are only going to concern ourselves with the most basic stuff to make a class here. As you may have guessed from looking, classes are organized between opening and closing child tags. Each child block houses a class or subclass. In our example we have our base class, Berserker, and right below it is its subclass entry. We can see its a subclass by seeing that the attribute id ParentGuid has a value that matches the UUID of its parent above it. Let's start by copying the general format we see above, essentially only taking the tags of the xml. Lets not worry about subclasses for now:
+As I said before, we are only going to concern ourselves with the most basic stuff to make a class here, starting out at least. As you may have guessed from looking, classes are organized between opening and closing child tags. Each child block houses a class or subclass. In our example we have our base class, Berserker, and right below it is its subclass entry. We can see its a subclass by seeing that the attribute id ParentGuid has a value that matches the UUID of its parent above it. Let's start by copying the general format we see above, essentially only taking the tags of the xml. Lets not worry about subclasses for now:
 
                                
 Quickster\Public\Quickster\ClassDescription\ClassDescription.lsx
@@ -198,10 +198,10 @@ Quickster\Public\Quickster\ClassDescription\ClassDescription.lsx
     </region>
 </save>
 ```
-The version major number and revision need to be up to date, maybe build to? Keep up with patches. Anyways, all the attributes for our class will be within that ClassDescription node. Let's get started with our attributes:
+TODO EXPLAIN VERSION INFORMAION. FOR NOW I ADVISE YOU MAKE YOUR VERSION MAJOR SOMETHING HIGH AND BUILD IF YOU ARE RUNNING A STANDALONE MOD. I BELIEVE THIS WILL INTEREFER WITH OTHER MODS THOUGH SO DO WITH CAUTION. WILL UPDATE WHEN MORE KNOWLEDGABLE:
 
 ### attribute id's
-* **BaseHp** : While not required, I see very few cases where you will not want to set a base health for your class. Calling it base health feels like a lie. Im assuming all classes are created from a true base class which must have 1 hp because for some reason it adds your BaseHp value plus one to you character when you start the game (NEED TO CONFIRM). We should put some thought into our class so in my case, the class is going to be a high movement speed melee fighter. He should be zipping in and out of fights without worry but if he does get hit it could be lethal to balance such mobility and damage. I will give him 6 hp for now.
+* **BaseHp** : While not required, I see very few cases where you will not want to set a base health for your class. We should put some thought into our class so in my case, the class is going to be a high movement speed melee fighter. He should be zipping in and out of fights without worry but if he does get hit it could be lethal to balance such mobility and damage. I will give him 6 hp for now.
 
 * **CharacterCreationPose** : Since we are not creating any new assets in the class creation portion, don't worry about this for now. It basically is for what pose your character does as the name implies. Let's just yoink an existing one from the Shared ClassDescriptions.lsx, which is typically 0f07ec6e-4ef0-434e-9a51-1353260ccff8.
 
@@ -209,19 +209,19 @@ The version major number and revision need to be up to date, maybe build to? Kee
  
 * **Name** : Like description, the name of your class that we see on character creation screen. We will generate another handle, like for description. I generated heb6d4970g5238g4bb8ga932g9dd4357d61ed.
 
-* **HpPerLevel** : How much health your class will get when they level up. Keeping in mind my class, I give it 4.
+* **HpPerLevel** : How much health your class will get when they level up. Please be aware that it takes what value you put here and adds 1 to it. So the 4 I put here plus the basehp i put as 6 will give me 11, not 10.
 
 * **LearningStrategy** : I am unsure if this is required or what it does, sorry. Leave it as 1 for now.
 
 * **Name** : Name, so Quickster for me.
 
-* **PrimaryAbility** : What you scale off of. 1 = dex, 2 = str, 3 = con, 4 = int, 5 = wis, 6 = chr
+* **PrimaryAbility** : What you scale off of (excluding spell scaling). 1 = dex, 2 = str, 3 = con, 4 = int, 5 = wis, 6 = chr
 
 * **ProgressionTableUUID** : A UUID that references a progression table, which we will make later. For now untick the handle checkbox (last reminder) and generate a UUID. I got b283c957-2267-484a-a6c0-f98479c55e53.
 
 * **SoundClassType** : Might not need, just use another class's SoundClassType for now. I used Paladin.
 
-* **SpellCastingAbility** : Like PrimaryAbility but for spell scaling.
+* **SpellCastingAbility** : Like PrimaryAbility but for your class spell casting modifier.
 
 * **UUID** : A unique UUID for your class. I generated e7b0f304-da32-410e-9e58-6efea9272673.
 
@@ -336,7 +336,7 @@ Quickster\Public\Quickster\Progressions\Progressions.lsx
 
 * **ProgressionType** : There are 3 different progression types the game will look for. Class Progression = 0, 1 = Subclass Progression, and 2 = Race Progression. We are only making a class for now, so I put 0.
 
-* **TableUUID** : Remember the ProgressionTableUUID we generated in our ClassDescriptions.lsx? Here is where we put it. Since progressions happen each level, a progression table encompasses all progressions for all levels. Each unique progression from 1-5 combine together to make a progression table. The UUID i generated before was b283c957-2267-484a-a6c0-f98479c55e53 so I will use that.
+* **TableUUID** : Remember the ProgressionTableUUID we generated in our ClassDescriptions.lsx? Here is where we put it. Since progressions happen each level, a progression table encompasses all progressions for all levels. Each unique progression from 1 and onward combine together to make a progression table, ie my level one progression for this class will share the same tableuuid, as will the third, and the fourth, and so on (Subclasses have their own progression tables amongst themselves, not their parent class but I will cover it later). The UUID I generated before was b283c957-2267-484a-a6c0-f98479c55e53 so I will use that.
 
 * **UUID** : A unique UUID for your progression. I generated cfc536d4-10fa-4342-a447-dd952f4a6df7.
 
