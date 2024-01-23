@@ -1,6 +1,7 @@
 On this page, im goign to try to detail my thought process and edits I make as I try to make a full scale mod with several features. I will start with classes, then go to spells, then items, and so on. This isnt intended to for begineers. If you are just starting out please see my class creation guide first. I wont be covering alot of the basic things and will just skip obvious common steps. The best way to follow along would probably be to see my commits in my MerchantMod folder and what gets added and removed. Since I am doing this live understand I may do something that I revert later in the future since I found a better way or something else like that. I will try to keep commit message clear and concise.
 
 1) Initial Commit 12:36 pm 1/23
+
 -Made root folder which will house all my unpacked mods for this mod
 
 --Just making one unpacked mod in here for now, Merchant.
