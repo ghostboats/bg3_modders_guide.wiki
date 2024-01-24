@@ -9,6 +9,7 @@ On this page, im going to try to detail my thought process and edits I make as I
 ---Existing mod i had with very simply things going on it. Not explaining anything up to this point on its creation, if you are confused see my Class Creation guide where I go over how I made the quickster class which is a very basic class mod.
 
 -Only want to work on Character Creation (CC) screen at the moment, lets see what it looks like right now to start off right when we click the Merchant class
+
 --![image](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/d86a810d-b056-4bec-a8e0-a7cda4cdb28b)
 
 2) Getting Ready 1:25 am 1/24
