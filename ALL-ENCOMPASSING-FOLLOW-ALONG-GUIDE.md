@@ -1,6 +1,6 @@
 On this page, im going to try to detail my thought process and edits I make as I try to make a full scale mod with several features. I will start with classes, then go to spells, then items, and so on. This isnt intended to for begineers. If you are just starting out please see my class creation guide first. I wont be covering alot of the basic things and will just skip obvious common steps. The best way to follow along would probably be to see my commits in my MerchantMod folder and what gets added and removed. Note that I made this mod ages ago so my initial commit is me using my super basic starter mod. It has pretty generic and normal stuff so its an okay place to start. Since I am doing this live understand I may do something that I revert later in the future since I found a better way or something else like that. I will try to keep commit message clear and concise.
 
-1) Initial Commit 12:36 pm 1/23
+# 1) Initial Commit 12:36 pm 1/23
 
 -Made root folder which will house all my unpacked mods for this mod
 
@@ -12,7 +12,7 @@ On this page, im going to try to detail my thought process and edits I make as I
 
 --![image](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/d86a810d-b056-4bec-a8e0-a7cda4cdb28b)
 
-2) Getting Ready 1:25 am 1/24
+# 2) Getting Ready 1:25 am 1/24
 
 -Standardized formatting across files (tabs are two spaces, all xml tags formatted correctly.
 
