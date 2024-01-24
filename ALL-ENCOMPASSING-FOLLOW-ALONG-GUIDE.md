@@ -9,6 +9,5 @@ On this page, im going to try to detail my thought process and edits I make as I
 ---Inside this Merchant mod folder I have created the requires folder/files to get a simple class up and running (similar to my class mod guide but no tag usage or action resource being used at the moment)
 
 -Only want to work on Character Creation (CC) screen at the moment, lets see what it looks like right now to start off right when we click the Merchant class
---
-![image](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/d86a810d-b056-4bec-a8e0-a7cda4cdb28b)
+--![image](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/d86a810d-b056-4bec-a8e0-a7cda4cdb28b)
 
