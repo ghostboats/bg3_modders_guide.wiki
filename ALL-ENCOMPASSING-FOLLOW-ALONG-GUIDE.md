@@ -29,3 +29,8 @@ On this page, im going to try to detail my thought process and edits I make as I
 -add 64 to version info on meta
 
 -Removed extra space made by multitool on lines ending with />
+
+# 2) Fleshing out basic class (In progress)
+-Set barb equipment for now so equipment set exists for class
+
+-Existing spell in my spell list is cantrip. Moving to classdescription spelllist
