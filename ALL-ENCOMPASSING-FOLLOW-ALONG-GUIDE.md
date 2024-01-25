@@ -31,4 +31,11 @@ On this page, im going to try to detail my thought process and edits I make as I
 -Removed extra space made by multitool on lines ending with />
 
 # 2) Generic Small Changes 1:35 am 1/25
--Generic small changes
+-Generic small changes to fix up CC, very small
+
+--Wanted to add spell slots on CC in this update but no luck TODO
+
+# 3) Starting item creation 7:18 am 1/25
+-Add in tut chest summon mod to start item creation learning
+
+--Trim a bit of the fat of the mod, still more to trim TODO
