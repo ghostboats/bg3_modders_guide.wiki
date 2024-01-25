@@ -30,5 +30,5 @@ On this page, im going to try to detail my thought process and edits I make as I
 
 -Removed extra space made by multitool on lines ending with />
 
-# 2) Generic Small Changes (In progress)
+# 2) Generic Small Changes 1:35 am 1/25
 -Generic small changes
