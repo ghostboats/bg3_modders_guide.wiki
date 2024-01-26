@@ -51,4 +51,4 @@ Lets set up our initial folder for our mod. All of our mod files and folders wil
 
 
 ## Tutorial Chest Summoning
-https://www.nexusmods.com/baldursgate3/mods/457
+Before we start, I recommend you download the [Tutorial Chest Summoning](https://www.nexusmods.com/baldursgate3/mods/457) mod by [wesslen](https://www.nexusmods.com/baldursgate3/users/89809). It automatically gives a spell to all classes that allows them to summon a special chest in your inventory for 10 or so turns. This is useful because we can make it so any new items we are testing appear in the box when summoned, so you can test any items you make instantly by putting it in the box. In fact, this mod helped me get started with item creation so it could be a valuable resource even if you dont use it. But I will be using it and showing how to add items to it so you might as well.
