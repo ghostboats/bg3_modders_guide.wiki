@@ -9,6 +9,9 @@ This guide is intended to help you create a class mod from start to finish along
 # Goals
 <details>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#setup-for-modding%EF%B8%8F">Setup for modding</a></summary>
+<ul>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#mod-folder-setup">Mod folder setup</a></li>
+</li>
 </details>
 
 <details>
@@ -87,6 +90,8 @@ This guide is intended to help you create a class mod from start to finish along
 *<sub>If you haven't taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do. If you would rather not, at least note that the mod I am creating in this example is called Quickster, for your reference.</sub>
 
 Let's take a look at the parent/root folder we made for our mod in [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started). In my case, Quickster. All of our mod files and folders will go in here. We will cover it when we get to it, but this folder will essentially be packed by our multitool to be used as our .pak file which we place in the mods folder for your game. We will only need a few folders and files to get a simple class mod running. The bulk of the files we will deal with are .lsx files which are basically xml files. As your mod gets more intricate, you will need to add more folders/files but the following should be all we need to get started making a class. Note the indentation on entries to indicate the file tree structure, ie. Localization folder has the English folder in it and so forth.
+
+## Mod folder setup
 * Localization : Starting off, we can make a folder called Localization inside your mod folder, in my case my folder called Quickster. This folder/subfolder will deal with your ingame text. For example, we will later include our class name and description, so it appears as so on the character creation screen.
    * English : Should be the language of your ingame text. If you are reading this, I'm guessing yours should also be English.
       * Quickster.loca : The actual file that has the text you will see in the game for your mod. It is not properly readable so when we do start to add any text, we will adding it to the xml file below. We dont need to make this file but once we convert out Quickster.xml file below with the multitool, we will get out Quickster.loca file (Capitalize the first letter when you make it in the multitool)
