@@ -37,13 +37,17 @@ Lets set up our initial folder for our mod. All of our mod files and folders wil
 * Mods : This will let the multitool know the folder it is housed in is an unpacked mod. When you pack your mod, a new folder will appear here with your mod name and inside it, a meta.lsx. This is very important, and we may need to make some changes to it if your mod isn't working right away when we load up the game.
 * Public : The bulk of the work we do will be in this folder and its subfolders.
    * Death_sword : This folder name should be the name of your mod. (Capitalize the first letter)
-      * 
-         * 
-      *  
-         * 
+      * RootTemplates : This folder houses merged.lsx.
+         * merged.lsx : This file has all our item templates. It helps give things like icons, scale, name, etc. If you plan on editing an existing item, this is a good place to start.
+      *  Stats : Folder
+         * Generated : Folder
+            * Data : This folder houses alot, like spells, passives, boosts, etc. If we want to add an item, typically that means we will need to edit its corresponding .txt file (Want to edit a sword? Look in Weapon.txt. Gloves? Try Armor.txt. Etc Etc).
+               * Object.txt : While this mod is meant for a sword, I also show a valuable mod that can help you with items mods. I will cover it below but for now just make the Object.txt.
+               * Weapon.txt : Since we want to add a new sword to the game, we will need to add an entry for it in Weapon.txt
+            * TreasureTable.txt : While not technically need, this determines where we can get our item from (a merchant for example, or in a certain crate, etc).
 
 
-*<sub>If you are unsure about how to make the loca or lsx files, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name. When you convert via the multitool, make sure you specify the file name and extension</sub> 
+*<sub>If you are unsure about how to make the loca or lsx files, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name. When you convert via the converter app, make sure you specify the file name and extension</sub> 
 
 
 ## Tutorial Chest Summoning
