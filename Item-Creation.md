@@ -14,7 +14,7 @@ This guide is intended to help you create an item mod from start to finish along
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#modify-an-existing-item%EF%B8%8F">Modify An Existing Item To Make A New Item</a></summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#modify-an-existing-item-to-make-a-new-item%EF%B8%8F">Modify An Existing Item To Make A New Item</a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#mergedlsx">merged.lsx</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#treasuretabletxt">TreasureTable.txt</a></li>
@@ -52,3 +52,6 @@ Lets set up our initial folder for our mod. All of our mod files and folders wil
 
 ## Tutorial Chest Summoning
 Before we start, I recommend you download the [Tutorial Chest Summoning](https://www.nexusmods.com/baldursgate3/mods/457) mod by [wesslen](https://www.nexusmods.com/baldursgate3/users/89809). It automatically gives a spell to all classes that allows them to summon a special chest in your inventory for 10 or so turns. This is useful because we can make it so any new items we are testing appear in the box when summoned, so you can test any items you make instantly by putting it in the box. In fact, this mod helped me get started with item creation so it could be a valuable resource even if you dont use it. But I will be using it and showing how to add items to it so you might as well.
+
+
+# Modify An Existing Item To Make A New Item[⬆️](#goals)
