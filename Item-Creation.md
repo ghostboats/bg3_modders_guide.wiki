@@ -16,7 +16,7 @@ This guide is intended to help you create an item mod from start to finish along
 <details>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#modify-an-existing-item-to-make-a-new-item%EF%B8%8F">Modify An Existing Item To Make A New Item</a></summary>
 <ul>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#mergedlsx">merged.lsx</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#mergedlsxmergedlsx">merged.lsx/_merged.lsx</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#treasuretabletxt">TreasureTable.txt</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#objecttxt">Object.txt</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#armortxt">Armor.txt</a></li>
@@ -57,6 +57,9 @@ Before we start, I recommend you download the [Tutorial Chest Summoning](https:/
 # Modify An Existing Item To Make A New Item[⬆️](#goals)
 I hope you downloaded the Tutorial Chest Summoning mod like I suggested above because the first thing we are going to do is learn how to place an item in there for use to use when we summon it (i refactored [pavlovgarmata's](https://www.nexusmods.com/baldursgate3/users/72660323) mod, [Dark Urge Demonic Blood Swords](https://www.nexusmods.com/baldursgate3/mods/3366?tab=description) to implement and learn how to do this). When it comes to item creation, odds are whatever you are thinking of making, probably exists in some capacity in the game. Your goal is to find that similar item and make another item using the similar item as as base/parent. I want to make a bag that will house all the items I want to get from my death sword mod, so lets take a look at an existing bag item in _merged.lsx (not the one we made, the one in the base games shared pack, RootTemplates/_merged.lsx) 
 
+
+## merged.lsx/_merged.lsx
+The base game's _merged.lsx is pretty massive, understandably so. It contains alot of information about all the items in the game and its variants. We know we want some sort of container to hold our death sword items, so our best bet would be some sort of chest. This way we know we are already working with something that has the capabilities to have items stored in it.
 
 
 Last edit 1/26 10:04 pm
