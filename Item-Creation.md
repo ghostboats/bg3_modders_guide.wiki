@@ -492,5 +492,57 @@ Death_sword\Public\Death_sword\RootTemplates\merged.lsx
 </save>
 ```
 
+## TreasureTable.txt
+Like we did with our Death Bag, lets add our Death Sword into a treasure table. More specifically, lets move it into the Death Bag so we can get it whenever we summon the Tutorial Chest.
 
-Last edit 1/27 4:42 am
+Death_sword\Public\Death_sword\Stats\Generated\TreasureTable.txt
+```
+new treasuretable "TUT_Chest_Potions"
+CanMerge 1
+new subtable "1,1"
+object category "I_DeathSword_Bag",1,0,0,0,0,0,0,0
+
+new treasuretable "DeathSword_Bag_TT"
+new subtable "1,1"
+object category "I_DeathSwordGreatsword",1,0,0,0,0,0,0,0
+```
+
+## Weapon.txt
+Weapon.txt is basically the same thing as Object.txt from earlier but for weapons instead of objects. Lets make an entry for our new weapon. We are making a greatsword so lets take a look at a greatsword entry in the games base Weapon.txt file. I found this entry for a pretty basic greatsword.
+
+```
+new entry "WPN_Greatsword_1"
+type "Weapon"
+using "WPN_Greatsword"
+data "RootTemplate" "1a2a58b7-4bd5-44d5-b1fe-8cd7e5b53def"
+data "ValueUUID" "4cd41c74-9c86-4233-922e-4db5bc750df5"
+data "Rarity" "Uncommon"
+data "DefaultBoosts" "WeaponEnchantment(1);WeaponProperty(Magical)"
+data "Weapon Properties" "Twohanded;Heavy;Melee;Dippable;Magical"
+```
+
+Lets adjust this to our needs.
+Death_sword\Public\Death_sword\Stats\Generated\Data\Weapon.txt
+```
+new entry "DeathSwordGreatsword"
+type "Weapon"
+using "WPN_Greatsword"
+data "RootTemplate" "e877d728-e895-4aea-a8c3-0c4abea5e278"
+data "Damage Type" "Force"
+data "ValueScale" "0.5"
+data "ValueOverride" "2500"
+data "Weapon Group" "SimpleMeleeWeapon"
+data "ItemGroup" ""
+data "Rarity" "VeryRare"
+data "DefaultBoosts" "HiddenDuringCinematic();WeaponProperty(Magical);"
+data "BoostsOnEquipMainHand" "UnlockSpell(Target_PommelStrike);UnlockSpell(Target_Slash_New);UnlockSpell(Zone_Cleave);UnlockSpell(Shout_FullSwing)"
+data "Boosts" ""
+data "Weapon Properties" "Twohanded;Heavy;Melee;Dippable;Magical"
+data "PassivesOnEquip" ""
+data "PassivesMainHand" ""
+data "StatusOnEquip" ""
+data "Slot" "Melee Main Weapon"
+```
+The main thing we need to make sure we change is that RootTemplate, it needs to point to the MapKey of the entry we created for our sword in our merged.txt file.
+
+Last edit 1/27 2:26 pm
