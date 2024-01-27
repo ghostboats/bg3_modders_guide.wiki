@@ -92,6 +92,7 @@ The base game's _merged.lsx is pretty massive, understandably so. It contains al
 
 The BASE_CONT_Movable_Pickable, especially the BASE_CONT hints to us that this is some sort of base value for containers. What we need here is the MapKey attribute value. The item we make will use this entry above as its parent essentially, using the MapKey value as a link. This lets us use existing items to make new items by inheriting their properties. If you are worried this may not be what we are looking for, search the items in _merged with that MapKey value. You should see multiple entries will have the MapKey from our entry as the value for the ParentTemplateId (like this: `<attribute id="ParentTemplateId" type="22" value="ea8cc72a-e078-4ce7-bd63-14bcf1851f46" />`). Alot of these items have names like `LOOT_GEN_Backpack_E_Posed_A`, or `Item_CONT_Barrel_A`, which lets us know we are probably on the right track, they look like container items. Here is an entry we see that has the MapKey we are using as our base as the ParentTemplateId.
 
+```
 <node id="GameObjects">
 	<attribute id="CanClickThrough" type="19" value="False" />
 	<attribute id="CanClimbOn" type="19" value="False" />
@@ -168,6 +169,7 @@ The BASE_CONT_Movable_Pickable, especially the BASE_CONT hints to us that this i
 		</node>
 	</children>
 </node>
+```
 We actually dont need alot of this stuff to be honest. Our bag is going to be pretty simple and ontop of that we dont care if we let some attributes be inherited from its parent. Lets move this entry into our own merged.lsx and trim the fat and adjust values/handles.
 
 Death_sword\Public\Death_sword\RootTemplates\merged.lsx
