@@ -14,15 +14,6 @@ This guide is intended to help you create an item mod from start to finish along
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#modify-an-existing-item-to-make-a-new-item-death-sword%EF%B8%8F">Modify An Existing Item To Make A New Item (Death Sword) </a></summary>
-<ul>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#mergedlsx_mergedlsx">merged.lsx/_merged.lsx</a></li>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#treasuretabletxt">TreasureTable.txt</a></li>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#weapontxt">Weapon.txt</a></li>
-</ul>
-</details>
-
-<details>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#modify-an-existing-item-to-make-a-new-item-death-sword-bag%EF%B8%8F">Modify An Existing Item To Make A New Item (Death Sword Bag) </a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#mergedlsx_mergedlsx">merged.lsx/_merged.lsx</a></li>
@@ -31,6 +22,14 @@ This guide is intended to help you create an item mod from start to finish along
 </ul>
 </details>
 
+<details>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#modify-an-existing-item-to-make-a-new-item-death-sword%EF%B8%8F">Modify An Existing Item To Make A New Item (Death Sword) </a></summary>
+<ul>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#mergedlsx_mergedlsx">merged.lsx/_merged.lsx</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#treasuretabletxt">TreasureTable.txt</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#weapontxt">Weapon.txt</a></li>
+</ul>
+</details>
 
 # Setup For Modding[⬆️](#goals)
 *<sub>If you haven't taken a look at [getting started](https://github.com/ghostboats/bg3_modders_guide/wiki/Getting-Started), I highly suggest you do so you have the same environment setup as I do.</sub>
@@ -246,5 +245,97 @@ This alone should be enough to just add this new bag into the game when we summo
 
 
 # Modify An Existing Item To Make A New Item (Death Sword)[⬆️](#goals)
+With our Death Sword bag setup, we are ready to create our death sword weapon to place in the bag. Again we will need to turn to the _merged.lsx file in the base game.
+
+## merged.lsx/_merged.lsx
+Like before, we should look for an existing item that is in the game that we could base our sword off of. In the _merged.lsx I found this entry for what looks like a greatsword.
+
+```
+<node id="GameObjects">
+	<attribute id="CanShootThrough" type="19" value="True" />
+	<attribute id="Description" type="28" handle="hab6f5de3gc76fg4832g81bbgf1c21bdea4f9" version="1" />
+	<attribute id="DisplayName" type="28" handle="h48b32e1ege1feg4e8ag890fg5fc966fffbf6" version="1" />
+	<attribute id="EquipmentTypeID" type="31" value="8ac2eb82-8563-4657-8c4c-1507573978d7" />
+	<attribute id="Flag" type="4" value="0" />
+	<attribute id="Icon" type="22" value="Item_WPN_HUM_Greatsword_A_0" />
+	<attribute id="IsInspector" type="19" value="True" />
+	<attribute id="LevelName" type="22" value="" />
+	<attribute id="LevelOverride" type="4" value="-1" />
+	<attribute id="MapKey" type="22" value="ecfb9f69-5bc3-402e-acd8-c91d57e28403" />
+	<attribute id="Name" type="23" value="WPN_HUM_Greatsword_A_0" />
+	<attribute id="ParentTemplateId" type="22" value="2798c9f8-b06b-44d4-9d6c-e6d982c502fa" />
+	<attribute id="PhysicsTemplate" type="22" value="b8ae24d1-753f-865f-d6ce-fd99297bb9e2" />
+	<attribute id="Race" type="27" value="0" />
+	<attribute id="ReadinessFlags" type="5" value="128" />
+	<attribute id="Stats" type="22" value="WPN_Greatsword" />
+	<attribute id="Tooltip" type="1" value="2" />
+	<attribute id="Type" type="22" value="item" />
+	<attribute id="VisualTemplate" type="22" value="12f3193c-ce1a-5a69-1bf0-8537b9b606f9" />
+	<attribute id="WalkThrough" type="19" value="True" />
+	<attribute id="_OriginalFileVersion_" type="32" value="144115188075855930" />
+	<children>
+		<node id="Bounds">
+			<children>
+				<node id="Bound">
+					<attribute id="Height" type="6" value="0.0783766" />
+					<attribute id="Max" type="12" value="0.158775 0.03607 0.327316" />
+					<attribute id="Min" type="12" value="-0.158775 -0.015371 -1.60927" />
+					<attribute id="Radius" type="6" value="0.466153" />
+					<attribute id="Shape" type="1" value="1" />
+					<attribute id="Type" type="1" value="1" />
+				</node>
+				<node id="Bound">
+					<attribute id="Height" type="6" value="0.0783766" />
+					<attribute id="Max" type="12" value="0.158775 0.03607 0.327316" />
+					<attribute id="Min" type="12" value="-0.158775 -0.015371 -1.60927" />
+					<attribute id="Radius" type="6" value="0.466153" />
+					<attribute id="Shape" type="1" value="1" />
+					<attribute id="Type" type="1" value="2" />
+				</node>
+				<node id="Bound">
+					<attribute id="Height" type="6" value="0.0783766" />
+					<attribute id="Max" type="12" value="0.0793875 0.03607 0.163658" />
+					<attribute id="Min" type="12" value="-0.0793875 -0.015371 -0.804635" />
+					<attribute id="Radius" type="6" value="0.2330765" />
+					<attribute id="Shape" type="1" value="1" />
+					<attribute id="Type" type="1" value="0" />
+				</node>
+			</children>
+		</node>
+		<node id="GameMaster">
+			<attribute id="GameMasterSpawnSubSection" type="28" handle="he788bc00ga31fg49a2g9f9ag9b43911e5efa" version="1" />
+		</node>
+		<node id="InventoryList">
+			<children>
+				<node id="InventoryItem">
+					<attribute id="Object" type="22" value="Empty" />
+				</node>
+			</children>
+		</node>
+		<node id="OnDestroyActions">
+			<children>
+				<node id="Action">
+					<attribute id="ActionType" type="4" value="26" />
+					<children>
+						<node id="Attributes">
+							<attribute id="ActivateSoundEvent" type="22" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+							<attribute id="Animation" type="22" value="" />
+							<attribute id="PlayOnHUD" type="19" value="False" />
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+		<node id="Tags">
+			<children>
+				<node id="Tag">
+					<attribute id="Object" type="31" value="abadcad5-9229-4999-8c7a-cd557ff2c95c" />
+				</node>
+			</children>
+		</node>
+	</children>
+</node>
+```
+Just like before lets strip out what we dont need.
 
 Last edit 1/27 4:42 am
