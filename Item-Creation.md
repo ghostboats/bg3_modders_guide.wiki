@@ -254,6 +254,75 @@ Like before, we should look for an existing item that is in the game that we cou
 
 ```
 <node id="GameObjects">
+	<attribute id="CanClickThrough" type="19" value="False" />
+	<attribute id="CanClimbOn" type="19" value="False" />
+	<attribute id="CanShootThrough" type="19" value="True" />
+	<attribute id="CoverAmount" type="1" value="0" />
+	<attribute id="DisplayName" type="28" handle="h5592fbfagf71fg4bd4gab58gd17bc25b4869" version="2" />
+	<attribute id="EquipmentTypeID" type="31" value="8ac2eb82-8563-4657-8c4c-1507573978d7" />
+	<attribute id="Icon" type="22" value="Item_WPN_HUM_Greatsword_A_0" />
+	<attribute id="IsPointerBlocker" type="19" value="False" />
+	<attribute id="LevelName" type="22" value="" />
+	<attribute id="LoopSound" type="22" value="" />
+	<attribute id="MapKey" type="22" value="2798c9f8-b06b-44d4-9d6c-e6d982c502fa" />
+	<attribute id="Name" type="23" value="BASE_WEAPON_Greatswords" />
+	<attribute id="ParentTemplateId" type="22" value="f44c9c6f-bc71-42ad-9cad-2dae306e750e" />
+	<attribute id="PhysicsTemplate" type="22" value="928451e2-5f3a-6d4c-8e9b-182ce189114b" />
+	<attribute id="SoundAttenuation" type="2" value="-1" />
+	<attribute id="SoundInitEvent" type="22" value="" />
+	<attribute id="Stats" type="22" value="WPN_Greatsword" />
+	<attribute id="Type" type="22" value="item" />
+	<attribute id="VisualTemplate" type="22" value="037c06e4-86e9-6a94-93b2-0bdccd467356" />
+	<attribute id="Wadable" type="19" value="False" />
+	<attribute id="WalkOn" type="19" value="False" />
+	<attribute id="WalkThrough" type="19" value="True" />
+	<attribute id="_OriginalFileVersion_" type="32" value="144115200960758165" />
+	<children>
+		<node id="Bounds">
+			<children>
+				<node id="Bound">
+					<attribute id="Height" type="6" value="0.0783766" />
+					<attribute id="Max" type="12" value="0.0793875 0.03607 0.163658" />
+					<attribute id="Min" type="12" value="-0.0793875 -0.015371 -0.804635" />
+					<attribute id="Radius" type="6" value="0.2330765" />
+					<attribute id="Shape" type="1" value="1" />
+					<attribute id="Type" type="1" value="0" />
+				</node>
+				<node id="Bound">
+					<attribute id="Height" type="6" value="0.0783766" />
+					<attribute id="Max" type="12" value="0.158775 0.03607 0.327316" />
+					<attribute id="Min" type="12" value="-0.158775 -0.015371 -1.60927" />
+					<attribute id="Radius" type="6" value="0.466153" />
+					<attribute id="Shape" type="1" value="1" />
+					<attribute id="Type" type="1" value="1" />
+				</node>
+				<node id="Bound">
+					<attribute id="Height" type="6" value="0.0783766" />
+					<attribute id="Max" type="12" value="0.158775 0.03607 0.327316" />
+					<attribute id="Min" type="12" value="-0.158775 -0.015371 -1.60927" />
+					<attribute id="Radius" type="6" value="0.466153" />
+					<attribute id="Shape" type="1" value="1" />
+					<attribute id="Type" type="1" value="2" />
+				</node>
+			</children>
+		</node>
+		<node id="Tags">
+			<children>
+				<node id="Tag">
+					<attribute id="Object" type="31" value="ef13fc1c-dd55-4167-ab82-88059e5798f3" />
+				</node>
+				<node id="Tag">
+					<attribute id="Object" type="31" value="aec4ed1a-993b-491f-a2db-640bf11869c1" />
+				</node>
+			</children>
+		</node>
+	</children>
+</node>
+```
+The name being called `BASE_WEAPON_Greatswords` is the best giveaway that this is the base item we are looking for, in terms of greatswords. Even this entry has a parentid but since we want the default parameters of greatswords, we dont want to keep generalizing our item more and more if that makes sense by going higher up the family tree. Anyways, now that we have a MapKey, lets look for an item in _merged that has the MapKey as its ParentTemplateId so we can mimic that entry for our own item so it adopt everything we need from `BASE_WEAPON_Greatswords`. I found this entry for `WPN_HUM_Greatsword_A_0` that has the ParentTemplateId that matches the MapKey of the `BASE_WEAPON_Greatswords`. Lets take a look.
+
+```
+<node id="GameObjects">
 	<attribute id="CanShootThrough" type="19" value="True" />
 	<attribute id="Description" type="28" handle="hab6f5de3gc76fg4832g81bbgf1c21bdea4f9" version="1" />
 	<attribute id="DisplayName" type="28" handle="h48b32e1ege1feg4e8ag890fg5fc966fffbf6" version="1" />
@@ -338,6 +407,90 @@ Like before, we should look for an existing item that is in the game that we cou
 	</children>
 </node>
 ```
-Just like before lets strip out what we dont need.
+
+Just like before, lets strip out what we dont need and lets add it above our entry for Death Bag in the merged.lsx file we made. I changed the handles and generated a new unique MapKey for the entry.
+
+Death_sword\Public\Death_sword\RootTemplates\merged.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save> 
+	<version major="4" minor="0" revision="6" build="5" />
+	<region id="Templates">
+		<node id="Templates">
+			<children>	
+				<node id="GameObjects">
+					<attribute id="CanShootThrough" type="bool" value="True" />
+					<attribute id="Description" type="TranslatedString" handle="h8906cc3dgc916g44ccg8973g0b329b67203b" version="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h3f818017gb447g45d2ga1b5gb255b36c4556" version="1" />
+					<attribute id="EquipmentTypeID" type="guid" value="f85002a2-8e0e-4a49-0faa-2ef57d983a3a" />
+					<attribute id="Flag" type="int64" value="0" />
+					<attribute id="Icon" type="FixedString" value="Item_MAG_Giantslayer_Greatsword" />
+					<attribute id="IsInspector" type="bool" value="True" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="LevelOverride" type="int64" value="-1" />
+					<attribute id="MapKey" type="FixedString" value="e877d728-e895-4aea-a8c3-0c4abea5e278" />
+					<attribute id="Name" type="LSString" value="DeathSwordGreatsword" />
+					<attribute id="ParentTemplateId" type="FixedString" value="2798c9f8-b06b-44d4-9d6c-e6d982c502fa" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="1b42ed05-5c92-3c8f-fcdf-b203fdc45769" />
+					<attribute id="Race" type="int8" value="0" />
+					<attribute id="ReadinessFlags" type="uint32" value="144" />
+					<attribute id="Stats" type="FixedString" value="DeathSwordGreatsword" />
+					<attribute id="Tooltip" type="uint8" value="2" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="VisualTemplate" type="FixedString" value="441ea20b-53f4-005d-bdcb-6e195817d545" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+					<children>
+						<node id="GameMaster" />
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int64" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="ActivateSoundEvent" type="FixedString" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="Description" type="TranslatedString" handle="hfe150b1agf604g4953ga814g734f9e1d47ad" version="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h3e5dbf1bg7a31g4699gad7egf8461631695d" version="1" />
+					<attribute id="Icon" type="FixedString" value="Item_LOOT_GEN_Backpack_A_Posed_A" />
+					<attribute id="InventoryType" type="uint8" value="11" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="0619ee4f-25b4-45ef-9cec-8c963ed82d74" />
+					<attribute id="Name" type="LSString" value="DeathSword_Bag" />
+					<attribute id="ParentTemplateId" type="FixedString" value="ea8cc72a-e078-4ce7-bd63-14bcf1851f46" />
+					<attribute id="ReadinessFlags" type="uint32" value="128" />
+					<attribute id="Scale" type="float" value="0.5" />							
+					<attribute id="Stats" type="FixedString" value="DeathSword_Bag" /> 
+					<attribute id="Tooltip" type="uint8" value="2" />
+					<attribute id="TreasureOnDestroy" type="bool" value="True" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+					<children>
+						<node id="GameMaster" />
+						<node id="InventoryList">
+							<children>
+								<node id="InventoryItem">
+									<attribute id="Object" type="FixedString" value="DeathSword_Bag_TT" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>	
+			</children>
+		</node>
+	</region>
+</save>
+```
+
 
 Last edit 1/27 4:42 am
