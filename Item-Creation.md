@@ -83,9 +83,130 @@ The base game's _merged.lsx is pretty massive, understandably so. It contains al
 </node>
 ```
 
-The BASE_CONT_Movable_Pickable, especially the BASE_CONT hints to us that this is some sort of base value for containers. What we need here is the MapKey attribute value. The item we make will use this entry above as its parent essentially, using the MapKey value as a link. This lets us use existing items to make new items by inheriting their properties. If you are worried this may not be what we are looking for, search the items in _merged with that MapKey value. You should see multiple entries will have the MapKey from our entry as the value for the ParentTemplateId (like this: `<attribute id="ParentTemplateId" type="22" value="ea8cc72a-e078-4ce7-bd63-14bcf1851f46" />`). Alot of these items have names like `LOOT_GEN_Backpack_E_Posed_A`, or `Item_CONT_Barrel_A`, which lets us know we are probably on the right track, they look like container items. Lets make our Merged file to hold our new item which will reference the MapKey we just found.
+The BASE_CONT_Movable_Pickable, especially the BASE_CONT hints to us that this is some sort of base value for containers. What we need here is the MapKey attribute value. The item we make will use this entry above as its parent essentially, using the MapKey value as a link. This lets us use existing items to make new items by inheriting their properties. If you are worried this may not be what we are looking for, search the items in _merged with that MapKey value. You should see multiple entries will have the MapKey from our entry as the value for the ParentTemplateId (like this: `<attribute id="ParentTemplateId" type="22" value="ea8cc72a-e078-4ce7-bd63-14bcf1851f46" />`). Alot of these items have names like `LOOT_GEN_Backpack_E_Posed_A`, or `Item_CONT_Barrel_A`, which lets us know we are probably on the right track, they look like container items. Here is an entry we see that has the MapKey we are using as our base as the ParentTemplateId.
+
+<node id="GameObjects">
+	<attribute id="CanClickThrough" type="19" value="False" />
+	<attribute id="CanClimbOn" type="19" value="False" />
+	<attribute id="CanShootThrough" type="19" value="True" />
+	<attribute id="CoverAmount" type="1" value="0" />
+	<attribute id="Description" type="28" handle="h22bde06dgcd23g4050gbe16gb1347123b08a" version="2" />
+	<attribute id="DisplayName" type="28" handle="h77c334eegca81g44ebgbde1g45f35b294c41" version="1" />
+	<attribute id="Icon" type="22" value="Item_LOOT_GEN_Backpack_A_Posed_A" />
+	<attribute id="InventoryType" type="1" value="11" />
+	<attribute id="IsInspector" type="19" value="False" />
+	<attribute id="IsPointerBlocker" type="19" value="False" />
+	<attribute id="LevelName" type="22" value="" />
+	<attribute id="LoopSound" type="22" value="" />
+	<attribute id="MapKey" type="22" value="f81999db-1f55-4251-8084-526cf74530e6" />
+	<attribute id="Name" type="23" value="LOOT_GEN_Backpack_B_Posed_A_Colorvar_B" />
+	<attribute id="ParentTemplateId" type="22" value="ea8cc72a-e078-4ce7-bd63-14bcf1851f46" />
+	<attribute id="PhysicsTemplate" type="22" value="91ec345d-e243-92bf-6ee8-ba6bbbc087f9" />
+	<attribute id="ReadinessFlags" type="5" value="128" />
+	<attribute id="Scale" type="6" value="1.25" />
+	<attribute id="SoundAttenuation" type="2" value="-1" />
+	<attribute id="SoundInitEvent" type="22" value="" />
+	<attribute id="Stats" type="22" value="OBJ_Backpack" />
+	<attribute id="Tooltip" type="1" value="2" />
+	<attribute id="TreasureOnDestroy" type="19" value="True" />
+	<attribute id="Type" type="22" value="item" />
+	<attribute id="VisualTemplate" type="22" value="04164ede-781f-7b8f-cd80-0d0063787c7f" />
+	<attribute id="Wadable" type="19" value="False" />
+	<attribute id="WalkOn" type="19" value="False" />
+	<attribute id="WalkThrough" type="19" value="True" />
+	<attribute id="_OriginalFileVersion_" type="32" value="144115188075855909" />
+	<children>
+		<node id="Bounds">
+			<children>
+				<node id="Bound">
+					<attribute id="Height" type="6" value="0.591562" />
+					<attribute id="Max" type="12" value="0.116174 0.593682 0.0918415" />
+					<attribute id="Min" type="12" value="-0.111174 -0.00787998 -0.1364405" />
+					<attribute id="Radius" type="6" value="0.113354" />
+					<attribute id="Shape" type="1" value="1" />
+					<attribute id="Type" type="1" value="0" />
+				</node>
+				<node id="Bound">
+					<attribute id="Height" type="6" value="0.591562" />
+					<attribute id="Max" type="12" value="0.232348 0.593682 0.183683" />
+					<attribute id="Min" type="12" value="-0.222348 -0.00787998 -0.272881" />
+					<attribute id="Radius" type="6" value="0.226708" />
+					<attribute id="Shape" type="1" value="1" />
+					<attribute id="Type" type="1" value="1" />
+				</node>
+				<node id="Bound">
+					<attribute id="Height" type="6" value="0.591562" />
+					<attribute id="Max" type="12" value="0.232348 0.593682 0.183683" />
+					<attribute id="Min" type="12" value="-0.222348 -0.00787998 -0.272881" />
+					<attribute id="Radius" type="6" value="0.226708" />
+					<attribute id="Shape" type="1" value="1" />
+					<attribute id="Type" type="1" value="2" />
+				</node>
+			</children>
+		</node>
+		<node id="GameMaster" />
+		<node id="OnDestroyActions">
+			<children>
+				<node id="Action">
+					<attribute id="ActionType" type="4" value="26" />
+					<children>
+						<node id="Attributes">
+							<attribute id="ActivateSoundEvent" type="22" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+							<attribute id="Animation" type="22" value="" />
+							<attribute id="PlayOnHUD" type="19" value="False" />
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</children>
+</node>
+We actually dont need alot of this stuff to be honest. Our bag is going to be pretty simple and ontop of that we dont care if we let some attributes be inherited from its parent. Lets move this entry into our own merged.lsx and trim the fat and adjust values/handles.
+
+Death_sword\Public\Death_sword\RootTemplates\merged.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save> 
+	<version major="4" minor="0" revision="6" build="5" />
+	<region id="Templates">
+		<node id="Templates">
+			<children>	
+				<node id="GameObjects">
+					<attribute id="Description" type="TranslatedString" handle="hfe150b1agf604g4953ga814g734f9e1d47ad" version="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h3e5dbf1bg7a31g4699gad7egf8461631695d" version="1" />
+					<attribute id="Icon" type="FixedString" value="Item_LOOT_GEN_Backpack_A_Posed_A" />
+					<attribute id="InventoryType" type="uint8" value="11" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="0619ee4f-25b4-45ef-9cec-8c963ed82d74" />
+					<attribute id="Name" type="LSString" value="DeathSword_Bag" />
+					<attribute id="ParentTemplateId" type="FixedString" value="ea8cc72a-e078-4ce7-bd63-14bcf1851f46" />
+					<attribute id="ReadinessFlags" type="uint32" value="128" />
+					<attribute id="Scale" type="float" value="0.5" />							
+					<attribute id="Stats" type="FixedString" value="DeathSword_Bag" /> 
+					<attribute id="Tooltip" type="uint8" value="2" />
+					<attribute id="TreasureOnDestroy" type="bool" value="True" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855912" />
+					<children>
+						<node id="GameMaster" />
+						<node id="InventoryList">
+							<children>
+								<node id="InventoryItem">
+									<attribute id="Object" type="FixedString" value="DeathSword_Bag_TT" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>	
+			</children>
+		</node>
+	</region>
+</save>
+```
+Aside from the normal handle changes, lets take a look at what we changed here. Im sure the first thing you noticed was the remove of most of the child node stuff. We only kept the children nodes for GameMaster and InventoryList. We would have removed that as well too if we didnt want to integrate the tutorial chest. For that reason, I wont cover it but just understand this section is just to get our item to spawn in the tutorial chest. I will cover it more when we look at TreasureTables.txt. The most important thing we need to change though is our MapKey. Since this is a new item, I generated a new UUID. We should also change the name to whatever we want our internal item name to be. The rest of these attributes can be viewed in [file insights](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights)(TODO).
 
 
-
+## Treasure Table
 
 Last edit 1/27 3:05 am
