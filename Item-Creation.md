@@ -204,9 +204,36 @@ Death_sword\Public\Death_sword\RootTemplates\merged.lsx
 	</region>
 </save>
 ```
-Aside from the normal handle changes, lets take a look at what we changed here. Im sure the first thing you noticed was the removal of most of the child node stuff. We only kept the children nodes for GameMaster and InventoryList. We would have removed that as well too if we didnt want to integrate the tutorial chest. For that reason, I wont cover it but just understand this section is just to get our item to spawn in the tutorial chest. I will cover it more when we look at TreasureTables.txt. The most important thing we need to change though is our MapKey. Since this is a new item, I generated a new UUID. We should also change the name to whatever we want our internal item name to be. The rest of these attributes can be viewed in [file insights](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights)(TODO).
+Aside from the normal handle changes, lets take a look at what we changed here. Im sure the first thing you noticed was the removal of most of the child node stuff. We only kept the children nodes for GameMaster and InventoryList. We would have removed that as well too if we didnt want to integrate the tutorial chest. For that reason, I wont cover it but just understand this section is just to get our item to spawn in the tutorial chest. I will cover it more when we look at TreasureTables.txt. The most important thing we need to change though is our MapKey. Since this is a new item, I generated a new UUID. We should also change the name to whatever we want our internal item name to be, in my case DeathSword_Bag. The rest of these attributes can be viewed in [file insights](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights)(TODO).
 
 
 ## TreasureTable.txt
+TreasureTable is used determine where items can be found in game, like an npc vendor or inside a container, etc. Lets add this entry in:
 
-Last edit 1/27 3:55 am
+Death_sword\Public\Death_sword\Stats\Generated\TreasureTable.txt
+```
+new treasuretable "TUT_Chest_Potions"
+CanMerge 1
+new subtable "1,1"
+object category "I_DeathSword_Bag",1,0,0,0,0,0,0,0
+```
+
+The intent behind this is to add the DeathSword bag to the Tutorial Chest we summon. Essentially we create a table entry. We add the item to that table and whatever that table references, we can find our item there.
+
+## Object.txt
+Here is where we make our entry for our item, which we do by referring to the MapKey of the item we made in merged.lsx as well as whay object we are "using".
+
+Death_sword\Public\Death_sword\Stats\Generated\Data\Object.txt
+```
+new entry "DeathSword_Bag"
+type "Object"
+using "_Container"
+data "RootTemplate" "0619ee4f-25b4-45ef-9cec-8c963ed82d74"
+data "ValueOverride" "1000"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+```
+
+This alone should be enough to just add this new bag into the game when we summon the Tutorial chest.
+
+Last edit 1/27 4:42 am
