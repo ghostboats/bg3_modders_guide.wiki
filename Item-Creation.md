@@ -55,7 +55,7 @@ Before we start, I recommend you download the [Tutorial Chest Summoning](https:/
 
 
 # Modify An Existing Item To Make A New Item[⬆️](#goals)
-
+I hope you downloaded the Tutorial Chest Summoning mod like I suggested above because the first thing we are going to do is learn how to place an item in there for use to use when we summon it (i refactored [pavlovgarmata's](https://www.nexusmods.com/baldursgate3/users/72660323) mod, [Dark Urge Demonic Blood Swords](https://www.nexusmods.com/baldursgate3/mods/3366?tab=description) to implement and learn how to do this). When it comes to item creation, odds are whatever you are thinking of making, probably exists in some capacity in the game. Your goal is to find that similar item and make another item using the similar item as as base/parent. I want to make a bag that will house all the items I want to get from my death sword mod, so lets take a look at an existing bag item in _merged.lsx (not the one we made, the one in the base games shared pack, rootemplates/_merged.lsx) 
 
 
 
