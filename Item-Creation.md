@@ -14,12 +14,20 @@ This guide is intended to help you create an item mod from start to finish along
 </details>
 
 <details>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#modify-an-existing-item-to-make-a-new-item-death-sword%EF%B8%8F">Modify An Existing Item To Make A New Item (Death Sword) </a></summary>
+<ul>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#mergedlsx_mergedlsx">merged.lsx/_merged.lsx</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#treasuretabletxt">TreasureTable.txt</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#weapontxt">Weapon.txt</a></li>
+</ul>
+</details>
+
+<details>
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#modify-an-existing-item-to-make-a-new-item-death-sword-bag%EF%B8%8F">Modify An Existing Item To Make A New Item (Death Sword Bag) </a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#mergedlsx_mergedlsx">merged.lsx/_merged.lsx</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#treasuretabletxt">TreasureTable.txt</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#objecttxt">Object.txt</a></li>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#weapontxt">Weapon.txt</a></li>
 </ul>
 </details>
 
@@ -234,6 +242,9 @@ data "Weight" "0.01"
 data "Rarity" "Rare"
 ```
 
-This alone should be enough to just add this new bag into the game when we summon the Tutorial chest. If we loaded up our game and summoned our Tutorial Chest, we will find our bag inside the chest that has spawned in our inventory. Now lets 
+This alone should be enough to just add this new bag into the game when we summon the Tutorial chest. If we loaded up our game and summoned our Tutorial Chest, we will find our bag inside the chest that has spawned in our inventory. Now that we have a simple idea of how to implement the Tutorial Chest as well as how to edit an item to make a new one, lets do this again but for our actual mod, the Death Sword.
+
+
+# Modify An Existing Item To Make A New Item (Death Sword)[⬆️](#goals)
 
 Last edit 1/27 4:42 am
