@@ -61,6 +61,30 @@ I hope you downloaded the Tutorial Chest Summoning mod like I suggested above be
 ## merged.lsx/_merged.lsx
 The base game's _merged.lsx is pretty massive, understandably so. It contains alot of information about all the items in the game and its variants. We know we want some sort of container to hold our death sword items, so our best bet would be some sort of chest or bag. This way we know we are already working with something that has the capabilities to have items stored in it. It can involve some searching and trial end error but we should look for a some sort of bag object. After you do this a few times you will have a better idea of what you are looking for. I know I want a bag. Scrounging through the _merged, i see this entry:
 
+```
+<node id="GameObjects">
+	<attribute id="CanBePickedUp" type="19" value="True" />
+	<attribute id="LevelName" type="22" value="" />
+	<attribute id="MapKey" type="22" value="ea8cc72a-e078-4ce7-bd63-14bcf1851f46" />
+	<attribute id="Name" type="23" value="BASE_CONT_Movable_Pickable" />
+	<attribute id="ParentTemplateId" type="22" value="e64fc74f-b0c8-4372-88ad-9318ef066b7e" />
+	<attribute id="Stats" type="22" value="OBJ_Bag" />
+	<attribute id="Type" type="22" value="item" />
+	<attribute id="_OriginalFileVersion_" type="32" value="144115188075855892" />
+	<children>
+		<node id="FadeChildren" />
+		<node id="GameMaster" />
+		<node id="LayerList">
+			<children>
+				<node id="Layers" />
+			</children>
+		</node>
+	</children>
+</node>
+```
+
+The BASE_CONT_Movable_Pickable, especially the BASE_CONT hints to us that this is some sort of base value for containers. What we need here is the MapKey attribute value. The item we make will use this entry above as its parent essentially, using the MapKey value as a link. This lets us use existing items to make new items by inheriting their properties. If you are worried this may not be what we are looking for, search the items in _merged with that MapKey value. You should see multiple entries will have the MapKey from our entry as the value for the ParentTemplateId (like this: `<attribute id="ParentTemplateId" type="22" value="ea8cc72a-e078-4ce7-bd63-14bcf1851f46" />`). Alot of these items have names like `LOOT_GEN_Backpack_E_Posed_A`, or `Item_CONT_Barrel_A`, which lets us know we are probably on the right track, they look like container items. Lets make our Merged file to hold our new item which will reference the MapKey we just found.
+
 
 
 
