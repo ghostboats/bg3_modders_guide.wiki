@@ -14,12 +14,12 @@ This guide is intended to help you create an item mod from start to finish along
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#modify-an-existing-item-to-make-a-new-item%EF%B8%8F">Modify An Existing Item To Make A New Item</a></summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#modify-an-existing-item-to-make-a-new-item%EF%B8%8F">Modify An Existing Item To Make A New Item (DeathSword Bag to </a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#mergedlsx_mergedlsx">merged.lsx/_merged.lsx</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#treasuretabletxt">TreasureTable.txt</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#objecttxt">Object.txt</a></li>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#armortxt">Armor.txt</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#weapontxt">Weapon.txt</a></li>
 </ul>
 </details>
 
@@ -54,8 +54,8 @@ Lets set up our initial folder for our mod. All of our mod files and folders wil
 Before we start, I recommend you download the [Tutorial Chest Summoning](https://www.nexusmods.com/baldursgate3/mods/457) mod by [wesslen](https://www.nexusmods.com/baldursgate3/users/89809). It automatically gives a spell to all classes that allows them to summon a special chest in your inventory for 10 or so turns. This is useful because we can make it so any new items we are testing appear in the box when summoned, so you can test any items you make instantly by putting it in the box. In fact, this mod helped me get started with item creation so it could be a valuable resource even if you dont use it. But I will be using it and showing how to add items to it so you might as well.
 
 
-# Modify An Existing Item To Make A New Item[⬆️](#goals)
-I hope you downloaded the Tutorial Chest Summoning mod like I suggested above because the first thing we are going to do is learn how to place an item in there for use to use when we summon it (i refactored [pavlovgarmata's](https://www.nexusmods.com/baldursgate3/users/72660323) mod, [Dark Urge Demonic Blood Swords](https://www.nexusmods.com/baldursgate3/mods/3366?tab=description) to implement and learn how to do this). When it comes to item creation, odds are whatever you are thinking of making, probably exists in some capacity in the game. Your goal is to find that similar item and make another item using the similar item as as base/parent. I want to make a bag that will house all the items I want to get from my death sword mod, so lets take a look at an existing bag item in _merged.lsx (not the one we made, the one in the base games shared pack, RootTemplates/_merged.lsx) 
+# Modify An Existing Item To Make A New Item (Death Sword Bag)[⬆️](#goals)
+I hope you downloaded the Tutorial Chest Summoning mod like I suggested above because the first thing we are going to do is learn how to place an item in there for us to use when we summon it (I refactored [pavlovgarmata's](https://www.nexusmods.com/baldursgate3/users/72660323) mod, [Dark Urge Demonic Blood Swords](https://www.nexusmods.com/baldursgate3/mods/3366?tab=description) to implement and learn how to do this). When it comes to item creation, odds are whatever you are thinking of making, probably exists in some capacity in the game. Your goal is to find that similar item and make another item using the similar item as as base/parent. I want to make a bag that will house all the items I want to get from my death sword mod, so lets take a look at an existing bag item in _merged.lsx (not the one we made, the one in the base games shared pack, RootTemplates/_merged.lsx) 
 
 
 ## merged.lsx/_merged.lsx
@@ -234,6 +234,6 @@ data "Weight" "0.01"
 data "Rarity" "Rare"
 ```
 
-This alone should be enough to just add this new bag into the game when we summon the Tutorial chest.
+This alone should be enough to just add this new bag into the game when we summon the Tutorial chest. If we loaded up our game and summoned our Tutorial Chest, we will find our bag inside the chest that has spawned in our inventory. Now lets 
 
 Last edit 1/27 4:42 am
