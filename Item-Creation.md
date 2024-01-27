@@ -164,6 +164,7 @@ The BASE_CONT_Movable_Pickable, especially the BASE_CONT hints to us that this i
 We actually dont need alot of this stuff to be honest. Our bag is going to be pretty simple and ontop of that we dont care if we let some attributes be inherited from its parent. Lets move this entry into our own merged.lsx and trim the fat and adjust values/handles.
 
 
+
 Death_sword\Public\Death_sword\RootTemplates\merged.lsx
 ```
 <?xml version="1.0" encoding="utf-8"?>
