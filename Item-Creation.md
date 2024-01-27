@@ -59,7 +59,9 @@ I hope you downloaded the Tutorial Chest Summoning mod like I suggested above be
 
 
 ## merged.lsx/_merged.lsx
-The base game's _merged.lsx is pretty massive, understandably so. It contains alot of information about all the items in the game and its variants. We know we want some sort of container to hold our death sword items, so our best bet would be some sort of chest. This way we know we are already working with something that has the capabilities to have items stored in it.
+The base game's _merged.lsx is pretty massive, understandably so. It contains alot of information about all the items in the game and its variants. We know we want some sort of container to hold our death sword items, so our best bet would be some sort of chest or bag. This way we know we are already working with something that has the capabilities to have items stored in it. It can involve some searching and trial end error but we should look for a some sort of bag object. After you do this a few times you will have a better idea of what you are looking for. I know I want a bag. Scrounging through the _merged, i see this entry:
 
 
-Last edit 1/26 10:04 pm
+
+
+Last edit 1/27 3:05 am
