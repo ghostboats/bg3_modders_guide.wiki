@@ -207,6 +207,6 @@ Death_sword\Public\Death_sword\RootTemplates\merged.lsx
 Aside from the normal handle changes, lets take a look at what we changed here. Im sure the first thing you noticed was the remove of most of the child node stuff. We only kept the children nodes for GameMaster and InventoryList. We would have removed that as well too if we didnt want to integrate the tutorial chest. For that reason, I wont cover it but just understand this section is just to get our item to spawn in the tutorial chest. I will cover it more when we look at TreasureTables.txt. The most important thing we need to change though is our MapKey. Since this is a new item, I generated a new UUID. We should also change the name to whatever we want our internal item name to be. The rest of these attributes can be viewed in [file insights](https://github.com/ghostboats/bg3_modders_guide/wiki/File-Insights)(TODO).
 
 
-## Treasure Table
+## TreasureTable.txt
 
-Last edit 1/27 3:05 am
+Last edit 1/27 3:55 am
