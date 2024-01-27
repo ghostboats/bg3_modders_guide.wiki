@@ -14,7 +14,7 @@ This guide is intended to help you create an item mod from start to finish along
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#modify-an-existing-item-to-make-a-new-item%EF%B8%8F">Modify An Existing Item To Make A New Item (Death Sword Bag) </a></summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#modify-an-existing-item-to-make-a-new-item-death-sword-bag%EF%B8%8F">Modify An Existing Item To Make A New Item (Death Sword Bag) </a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#mergedlsx_mergedlsx">merged.lsx/_merged.lsx</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation#treasuretabletxt">TreasureTable.txt</a></li>
