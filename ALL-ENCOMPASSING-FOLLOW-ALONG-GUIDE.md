@@ -40,7 +40,7 @@ On this page, im going to try to detail my thought process and edits I make as I
 
 --Trim a bit of the fat of the mod, still more to trim TODO
 
-# 4) Updated progressionsdescriptions.lsx 3:08 pm 1/28
+# 4) Updated progressionsdescriptions.lsx 3:15 pm 1/28
 -can finally see spell slots on chracte creation
 
 -changes to death sword for item creation tutorial (unrelated to this guide just adding for clarity)
