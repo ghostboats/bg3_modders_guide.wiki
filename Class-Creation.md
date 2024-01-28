@@ -60,7 +60,7 @@ This guide is intended to help you create a class mod from start to finish along
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#update-selector-attribute">Update selector attribute</a></li>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#passivelistslsx">PassiveLists.lsx</a></li>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#progressiondescriptionslsx">ProgressionDescriptions.lsx</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation#progressiondescriptionslsx-1">ProgressionDescriptions.lsx</a></li>
 </ul>
 </details>
 
