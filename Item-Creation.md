@@ -528,21 +528,11 @@ new entry "DeathSwordGreatsword"
 type "Weapon"
 using "WPN_Greatsword"
 data "RootTemplate" "e877d728-e895-4aea-a8c3-0c4abea5e278"
-data "Damage Type" "Force"
-data "ValueScale" "0.5"
-data "ValueOverride" "2500"
-data "Weapon Group" "SimpleMeleeWeapon"
-data "ItemGroup" ""
+data "ValueUUID" "4cd41c74-9c86-4233-922e-4db5bc750df5"
 data "Rarity" "VeryRare"
-data "DefaultBoosts" "HiddenDuringCinematic();WeaponProperty(Magical);"
-data "BoostsOnEquipMainHand" "UnlockSpell(Target_PommelStrike);UnlockSpell(Target_Slash_New);UnlockSpell(Zone_Cleave);UnlockSpell(Shout_FullSwing)"
-data "Boosts" ""
+data "DefaultBoosts" "WeaponEnchantment(1);WeaponProperty(Magical)"
 data "Weapon Properties" "Twohanded;Heavy;Melee;Dippable;Magical"
-data "PassivesOnEquip" ""
-data "PassivesMainHand" ""
-data "StatusOnEquip" ""
-data "Slot" "Melee Main Weapon"
 ```
-The main thing we need to make sure we change is that RootTemplate, it needs to point to the MapKey of the entry we created for our sword in our merged.txt file.
+The main thing we need to make sure we change is that RootTemplate, it needs to point to the MapKey of the entry we created for our sword in our merged.txt file. And dont forget to change the name. If you were to load up the game right now you will be able to find the death sword in the death bag! The rarity has changed since I changed that to indicate its a new item from the one we copied. Feel free to go smack something with it! Some of the visuals may be off, id guess I would need to modify merged a bit more or perhaps inherit from another class. I plan on updating this guide for that soon, sorry.
 
 Last edit 1/27 2:26 pm
