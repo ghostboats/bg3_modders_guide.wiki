@@ -33,9 +33,14 @@ On this page, im going to try to detail my thought process and edits I make as I
 # 2) Generic Small Changes 1:35 am 1/25
 -Generic small changes to fix up CC, very small
 
---Wanted to add spell slots on CC in this update but no luck TODO
+--Wanted to add spell slots on CC in this update but no luck (TODO FIXED in 4)!
 
 # 3) Starting item creation 7:18 am 1/25
 -Add in tut chest summon mod to start item creation learning
 
 --Trim a bit of the fat of the mod, still more to trim TODO
+
+# 4) Updated progressionsdescriptions.lsx 3:08 pm 1/28
+-can finally see spell slots on chracte creation
+
+-changes to death sword for item creation tutorial (unrelated to this guide just adding for clarity)
