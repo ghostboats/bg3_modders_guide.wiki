@@ -44,3 +44,10 @@ On this page, im going to try to detail my thought process and edits I make as I
 -can finally see spell slots on chracte creation
 
 -changes to death sword for item creation tutorial (unrelated to this guide just adding for clarity)
+
+# 5) Icons start 11:19 pm 1/28
+-started adding stuff for icons
+
+--some of the base file were added in directly, some moved to temp
+
+--still need to change alot, really i just moved files in and changed names to get ready to make my icon for my passive
