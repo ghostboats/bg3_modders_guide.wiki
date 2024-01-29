@@ -380,7 +380,7 @@ Quickster\Public\Quickster\Progressions\ProgressionDescriptions.lsx
 ```
 coming in a bit
 ```
-FOR SOME REASON I CANT GET THIS TO WORK PROPERLLY(ADDING THE SPELLSLOTS UNLOCK IMAGE AND MESSAGE ON CC, OTHER THINGS I GET TO APPEAR IN CC LATER, THIS SI SPECIFIC TO SPELLSLOTS ONLY) IN MY QUICKSTER MOD. PLEASE SEE MY MERCHANT MOD FILES TO SEE HOW I DID THIS, SPECFICALLY COMMIT 4) Updated progressionsdescriptions.lsx
+FOR SOME REASON I CANT GET THIS TO WORK PROPERLLY(ADDING THE SPELLSLOTS UNLOCK IMAGE AND MESSAGE ON CC, OTHER THINGS I GET TO APPEAR IN CC LATER, THIS IS SPECIFIC TO SPELLSLOTS ONLY) IN MY QUICKSTER MOD. PLEASE SEE MY MERCHANT MOD FILES TO SEE HOW I DID THIS, SPECFICALLY COMMIT 4) Updated progressionsdescriptions.lsx
 
 ## AbilityDistributionPresets.lsx
 The last file we need to touch. The AbilityDistributionPresets file is meant to set up your classes starting ability points. Let's grab an entry in the game data that we can copy and paste to our AbilityDistributionPresets.lsx. The entry is pretty self explanatory, just set the ability points how you want for your class. I set mine below. Remember the classUUID we generated before in ClassDescriptions.lsx? Make sure to put that for your ClassUUID here as well as generate another UUID for this AbilityDistributionPreset (less detail on repetitive stuff as we go along since I'm assuming you are following this guide from the beginning). 
