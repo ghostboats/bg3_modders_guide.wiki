@@ -374,13 +374,71 @@ Quickster\Public\Quickster\Progressions\Progressions.lsx
 ```
 
 ### ProgressionDescriptions.lsx
-Here is an interesting little file. We dont technically need this file but I find it valuable since it helps display things our class gets during its progressions/level ups/character creation. I am going to add a quick ProgressionDescription entry to demonstrate what I mean. I will add an entry to show us getting spellslots in our class features on character creation. Lets make the file and add the following:
+Here is an interesting little file. You should skip this and come back to this later after you get further in the guide, maybe after you finish readhing subclasses). We dont technically need this file but I find it valuable since it helps display things our class gets during its progressions/level ups/character creation. I am going to add a quick ProgressionDescription entry to demonstrate what I mean. I will add an entry to show us getting spellslots in our class features on character creation. Lets make the file and add the following:
 
 Quickster\Public\Quickster\Progressions\ProgressionDescriptions.lsx
 ```
-coming in a bit
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="4" build="444"/>
+  <region id="ProgressionDescriptions">
+    <node id="root">
+      <children>
+        <node id="ProgressionDescription">
+            <attribute id="Description" type="TranslatedString" handle="hb2684027ga7c6g49f4gab1eg2473022fb1d4" version="1"/>
+            <attribute id="DisplayName" type="TranslatedString" handle="h40ad27e0g3f47g409bg9469g79c71aef7b6g" version="1"/>
+            <attribute id="ProgressionTableId" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
+            <attribute id="Type" type="FixedString" value="Quickster"/>
+            <attribute id="UUID" type="guid" value="3d63dd44-02d2-4eee-a138-85de94d9a53e"/>
+        </node>
+        <node id="ProgressionDescription">
+          <attribute id="Description" type="TranslatedString" handle="h4cfc6c2bgec3eg4703g93fbgff6640b77db7" version="1"/>
+          <attribute id="DisplayName" type="TranslatedString" handle="hcdce7bceg7784g42a0g8445g6a86bfc68fc2" version="1"/>
+          <attribute id="ParamMatch" type="FixedString" value="0:SpellSlot"/>
+          <attribute id="ProgressionTableId" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
+          <attribute id="Type" type="FixedString" value="ActionResource"/>
+          <attribute id="UUID" type="guid" value="06cd56f0-e623-4fc6-8ca4-1f19cd87c42b"/>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
 ```
-FOR SOME REASON I CANT GET THIS TO WORK PROPERLLY(ADDING THE SPELLSLOTS UNLOCK IMAGE AND MESSAGE ON CC, OTHER THINGS I GET TO APPEAR IN CC LATER, THIS IS SPECIFIC TO SPELLSLOTS ONLY) IN MY QUICKSTER MOD. PLEASE SEE MY MERCHANT MOD FILES TO SEE HOW I DID THIS, SPECFICALLY COMMIT 4) Updated progressionsdescriptions.lsx
+
+Someone more well versed in this could probably explain it better but essentially the first entry is so you can have class features showing for your class. Make sure to include your class name for type. Our second entry is for making our spellslots to put in the class features on the CC page. So we use the same handles and params for the base games progressiondescription but dont forget to make a new uuid for the entry.
+
+This is the standard description required to get spellslots showing on CC. Make a new UUID for each description, they dont get used anywhere except for here. Take your progression table uuid for your class and drop it in both entries for ProgressionTableId. I generated new handles for the first entry but I used the handles from the base game for the second entry. We added this progressiondescription but we dont have the actual progression to add the spellslots on level. Lets go back to our progressions and make the update we need. I came back to add this section again after so my progressions has been fleshed out alot more. For understanding how to get the spell slots to appear in CC, you need to look at the passives attribute and the boosts attibute.
+
+Quickster\Public\Quickster\Progressions\Progressions.lsx
+```
+...
+<node id="Progression">
+  <attribute id="Boosts" type="LSString" value="ActionResource(SpellSlot,2,1);ActionResource(SpeedForce,2,0);ProficiencyBonus(SavingThrow,Dexterity);ProficiencyBonus(SavingThrow,Charisma)"/>
+  <attribute id="Level" type="uint8" value="1"/>
+  <attribute id="Name" type="LSString" value="Quickster"/>
+  <attribute id="PassivesAdded" type="LSString" value="UnlockedSpellSlotLevel1;Quickster_Zoomies;Quickster_AGoodFit"/>
+  <attribute id="ProgressionType" type="uint8" value="0"/>
+  <attribute id="Selectors" type="LSString" value="SelectPassives(cbbe590a-d630-4fa0-b135-c16bdf929ad0,1,Quickster_Passives_Level1);SelectSkills(30dea46e-feae-4637-85ce-d4cc7a5ae256,2);SelectAbilityBonus(98ef1592-87ad-4b85-9583-70c3b12037a9,AbilityBonus,2,1);SelectSpells(6a219531-09df-4216-9656-58f4661cc632,2,0,,,,AlwaysPrepared)"/>
+  <attribute id="TableUUID" type="guid" value="b283c957-2267-484a-a6c0-f98479c55e53"/>
+  <attribute id="UUID" type="guid" value="cfc536d4-10fa-4342-a447-dd952f4a6df7"/>
+  <children>
+    <node id="SubClasses">
+      <children>
+        <node id="SubClass">
+          <attribute id="Object" type="guid" value="6c824863-0bb3-48ac-8a63-0b3915451069" />
+        </node>
+        <node id="SubClass">
+          <attribute id="Object" type="guid" value="ff3bf3e7-12ee-4183-8ac6-a9aefb0898f4" />
+        </node>
+      </children>
+    </node>
+  </children>
+</node>
+...
+```
+You can see that I added ActionResource(SpellSlot,2,1) in boosts to give my character the spell slots but equally important I added UnlockedSpellSlotLevel1 which is also important for getting the spellslots to appear in CC. That was really fast but should help you get it set up.
+
+Again, I cover progressiondescriptions.lsx very fast here. More below when I add passives and you can check file insights for attributes. Im only adding this section because like I said above alot of people seem to have trouble getting this to show (myself included) so I wanted to have a quick addition so people can get it going even without fully understanding.
 
 ## AbilityDistributionPresets.lsx
 The last file we need to touch. The AbilityDistributionPresets file is meant to set up your classes starting ability points. Let's grab an entry in the game data that we can copy and paste to our AbilityDistributionPresets.lsx. The entry is pretty self explanatory, just set the ability points how you want for your class. I set mine below. Remember the classUUID we generated before in ClassDescriptions.lsx? Make sure to put that for your ClassUUID here as well as generate another UUID for this AbilityDistributionPreset (less detail on repetitive stuff as we go along since I'm assuming you are following this guide from the beginning). 
