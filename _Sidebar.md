@@ -4,7 +4,8 @@
    1. [Meta (coming after Class Creation completion](https://github.com/ghostboats/bg3_modders_guide/wiki/Localizations)
    2. [Localizations (coming after Class Creation completion](https://github.com/ghostboats/bg3_modders_guide/wiki/Localizations)
 4. [Class Creation](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation)
-5. [Item Creation](https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation)
+5. [Class Modification](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Modification)
+6. [Item Creation](https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation)
 
 
 <details>
@@ -12,6 +13,7 @@
 <ul>
       <li><a href="https://github.com/BG3-Community-Library-Team/BG3-Community-Library">BG3 Community Library</a></li>
       <li><a href="https://bg3.norbyte.dev/stats-validator">BG3 Stats Validator</a></li>
+      <li><a href="https://www.nexusmods.com/baldursgate3/mods/6574">My vscode extension for bg3 modding</a></li>
 </ul>
 </details>
 
