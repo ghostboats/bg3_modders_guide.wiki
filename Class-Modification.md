@@ -1,0 +1,1 @@
+When we create a class, everything we do is new. A new parent classdescription entry, a new subclass entry for the new class, and new progressiontable,etc. In many cases we may just want to modify things that exist in the game already, like say give a class a new spell or maybe even a new subclass. Going to add this in very soon, like by the 27th at the latest!
