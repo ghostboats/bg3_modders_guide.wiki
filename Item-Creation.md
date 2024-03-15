@@ -239,7 +239,7 @@ The intent behind this is to add the DeathSword bag to the Tutorial Chest we sum
 * **object category** : This takes alot of parameters. First put your object, prefixied with I_, 
 
 ## Object.txt
-Here is where we make our entry for our item, which we do by referring to the MapKey of the item we made in merged.lsx as well as whay object we are "using".
+Here is where we make our entry for our item, which we do by referring to the MapKey of the item we made in merged.lsx.
 
 Death_sword\Public\Death_sword\Stats\Generated\Data\Object.txt
 ```
@@ -251,6 +251,19 @@ data "ValueOverride" "1000"
 data "Weight" "0.01"
 data "Rarity" "Rare"
 ```
+
+Lets cover what this all means really quick.
+
+### data explanation
+* **new entry** : Pretty clear, the name of the item, typically whatever you put as the name in merged.lsx. DeathSword_Bag for me.
+
+* **type** : Usually denoting what kind of data entry it is. We are making an object, hence object. 
+
+* **using** : Like most things in bg3, items will inherit properties from parent/root objects. In our case we want some of the properties to be the default that a container has so we use the _container object which exists in the base game objects file and say we are using its values for whatever we dont define here. For example, we dont define ValueScale here but it is inheriting it from _container. Or how contianer has a weight but since we add a new one below, we override it.(_container is using from _BaseItem, this base item has pretty much most properties set to give a default for all items that inherit)
+
+* **data "RootTemplate"** : This should reference the mapkey you used in merged.lsx like I said.
+
+* The rest are just properties for the bag, like its weight and rarity.
 
 This alone should be enough to just add this new bag into the game when we summon the Tutorial chest. If we loaded up our game and summoned our Tutorial Chest, we will find our bag inside the chest that has spawned in our inventory. Now that we have a simple idea of how to implement the Tutorial Chest as well as how to edit an item to make a new one, lets do this again but for our actual mod, the Death Sword.
 
