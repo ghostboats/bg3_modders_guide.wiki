@@ -529,6 +529,8 @@ new subtable "1,1"
 object category "I_DeathSwordGreatsword",1,0,0,0,0,0,0,0
 ```
 
+Here we can see that I added a new treasure table entry. Standard convention is to add the prefix _TT for a treasure table you add. Also like before you see we added the I_ before the object name in object category, I believe this is required and even if not, it's good standard convention.
+
 ## Weapon.txt
 Weapon.txt is basically the same thing as Object.txt from earlier but for weapons instead of objects. Lets make an entry for our new weapon. We are making a greatsword so lets take a look at a greatsword entry in the games base Weapon.txt file. I found this entry for a pretty basic greatsword.
 
@@ -558,3 +560,5 @@ data "Weapon Properties" "Twohanded;Heavy;Melee;Dippable;Magical"
 The main thing we need to make sure we change is that RootTemplate, it needs to point to the MapKey of the entry we created for our sword in our merged.txt file. And dont forget to change the name. If you were to load up the game right now you will be able to find the death sword in the death bag! The rarity has changed since I changed that to indicate its a new item from the one we copied. Feel free to go smack something with it! Some of the visuals may be off, id guess I would need to modify merged a bit more or perhaps inherit from another class. I plan on updating this guide for that soon, sorry.
 
 Last edit 1/27 2:26 pm
+
+Minor edit 3/15 going to start trying to update my guides more since I guess people actually read them lol
