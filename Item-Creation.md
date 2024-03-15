@@ -66,7 +66,7 @@ I hope you downloaded the Tutorial Chest Summoning mod like I suggested above be
 
 
 ## merged.lsx/_merged.lsx
-The base game's _merged.lsx is pretty massive, understandably so. It contains alot of information about all the items in the game and its variants. We know we want some sort of container to hold our death sword items, so our best bet would be some sort of chest or bag. This way we know we are already working with something that has the capabilities to have items stored in it. It can involve some searching and trial end error but we should look for a some sort of bag object. After you do this a few times you will have a better idea of what you are looking for. I know I want a bag. Scrounging through the _merged, i see this entry:
+Im not sure if it matters if it merged or _merged. Ive seen both but they may have been different files? I have seen multiple merge files in mods so make sure you are aware so you dont get them mixed up. The base game's _merged.lsx is pretty massive, understandably so. It contains alot of information about all the items in the game and its variants (other merged files, like i mentioned above, contain other things beyond items but we are just focused on items for now. We know we want some sort of container to hold our death sword items, so our best bet would be some sort of chest or bag. This way we know we are already working with something that has the capabilities to have items stored in it. It can involve some searching and trial end error but we should look for some sort of bag object. After you do this a few times you will have a better idea of what you are looking for. I know I want a bag. Scrounging through the _merged, I see this entry:
 
 ```
 <node id="GameObjects">
@@ -227,7 +227,16 @@ new subtable "1,1"
 object category "I_DeathSword_Bag",1,0,0,0,0,0,0,0
 ```
 
-The intent behind this is to add the DeathSword bag to the Tutorial Chest we summon. Essentially we create a table entry. We add the item to that table and whatever that table references, we can find our item there.
+The intent behind this is to add the DeathSword bag to the Tutorial Chest we summon. Essentially we create a table entry. We add the item to that table and whatever that table references, we can find our item there. Like most often, there are more options that could be added for a treasuretable but lets break it down quickly.
+
+### data explanation
+* **new treasuretable** : An obvious one, basically us denoting our new treasure table. Typically we would name it related to whatever we are doing but this treasure table is actually special, which we can tell from the line below this one, CanMerge, where I will better explain it.
+
+* **CanMerge** : If we see CanMerge it means we are going to merge this table with an existing one. That is why the name of the table I made is so specific. The table for the tutorial chest in the base game is TUT_Chest_Potions. Since we want to add our item into it, we need to basically be saying we are adding, or merging, this table into the existing TUT_Chest_Potions table. (1 stands for true, so yes true it can merge basically).
+
+* **new subtable** : I will be honest, I used 1,1 for this because the tutorial chest mod i learned from used it. Not sure what it does. I do know that if it is set as -1, the item will appear in whatever table its been added to no matter what, even if the item is unique and already spawned or somethin. Basically, if you want to guarantee it, use -1.
+
+* **object category** : This takes alot of parameters. First put your object, prefixied with I_, 
 
 ## Object.txt
 Here is where we make our entry for our item, which we do by referring to the MapKey of the item we made in merged.lsx as well as whay object we are "using".
