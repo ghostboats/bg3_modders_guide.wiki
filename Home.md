@@ -1,4 +1,5 @@
 Last update: 3/16 Item Creation Updated/Completed, Class Modification Created/Completed
+
 Upcoming: Icon Creation guide by 3/18
 
 Welcome to the bg3_modders_guide wiki! Please follow the links on the right sidebar for guides/information!
