@@ -6,6 +6,7 @@
 4. [Class Creation](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Creation)
 5. [Class Modification](https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Modification)
 6. [Item Creation](https://github.com/ghostboats/bg3_modders_guide/wiki/Item-Creation)
+7. [Icon Creation](https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation)
 
 
 <details>
