@@ -193,3 +193,4 @@ PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Progressions\Progressions
 </save>
 ```
 
+And that's really it. If you load up your game and select paladin, you will now see the Paladin Of The Cosmic Order appear as a subclass for the paladin!
