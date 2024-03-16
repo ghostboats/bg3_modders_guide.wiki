@@ -1,4 +1,4 @@
-Last update: Minor edit 3/15 going to start trying to update my guides more since I guess people actually read them lol
+Last update: 3/16 Item Creation Updated/Completed, Class Modification Created/Completed
 
 Welcome to the bg3_modders_guide wiki! Please follow the links on the right sidebar for guides/information!
 
