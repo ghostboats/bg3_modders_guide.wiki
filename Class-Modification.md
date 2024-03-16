@@ -54,6 +54,7 @@ You may have already added a subclass already if you followed my guide but the m
 
 PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\ClassDescriptions\ClassDescriptions.lsx
 ```
+...
 <?xml version="1.0" encoding="utf-8"?>
 <save>
   <version major="4" minor="4" revision="0" build="444"/>
@@ -79,6 +80,116 @@ PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\ClassDescriptions\ClassDe
     </node>
   </region>
 </save>
+...
 ```
 
+Nothing too wild here if you already have followed my class creation guide. You can note that I used the Paladin UUID for the ParentGuid and made sure to add the corresponding new uuids for the subclasses uuid and its progressiontable, as well as new handles. I mostly include this part in the guid so you can see that even though we are modifying the Paladin class, we don't need to port over the entire Paladin entry. We only bring over to our mod whatever is new (this subclass entry) and whatever we intend to alter (which you will see in Progressions below).
+
 ## Progressions.lsx
+As I'm sure you recall, progressions are essentially whatever our class (or subclass) gets on Character Creation and level ups. Remember how I said we didn't need to add the node for the Paladin in ClassDescriptions.lsx? I said the reason was because we aren't changing anything in that entry, i.e. nothing in the node refers to subclasses for the class. However, progression entries do refer to subclasses, specifically at the levels the class gets the subclass option. Lets look at the base Paladin progression, specifically the level 1 progression (CC) since thats when the class chooses subclasses.
+```
+...
+<node id="Progression">
+    <attribute id="Boosts" type="LSString" value="ProficiencyBonus(SavingThrow,Wisdom);ProficiencyBonus(SavingThrow,Charisma);Proficiency(LightArmor);Proficiency(MediumArmor);Proficiency(HeavyArmor);Proficiency(Shields);Proficiency(SimpleWeapons);Proficiency(MartialWeapons);ActionResource(LayOnHandsCharge,3,0);ActionResource(ChannelOath,1,0)"/>
+    <attribute id="Level" type="uint8" value="1"/>
+    <attribute id="Name" type="LSString" value="Paladin"/>
+    <attribute id="ProgressionType" type="uint8" value="0"/>
+    <attribute id="Selectors" type="LSString" value="SelectSkills(627af380-2bbb-4a9f-9571-5ec781a6daf4,2);AddSpells(fb407d81-3a05-46f1-9153-0fb27dce95b6,,,,AlwaysPrepared)"/>
+    <attribute id="TableUUID" type="guid" value="ba2afe85-acba-4ea1-a238-2b4543f47821"/>
+    <attribute id="UUID" type="guid" value="b60618d1-c262-42b5-9fdd-2c0f7aa5e5af"/>
+    <children>
+        <node id="SubClasses">
+            <children>
+                <node id="SubClass">
+                    <attribute id="Object" type="guid" value="b36d247e-d39f-4ae9-9476-3ec315c55789"/>
+                </node>
+                <node id="SubClass">
+                    <attribute id="Object" type="guid" value="1c761ad0-6f5f-409e-ac1d-ddf6f85c1fc4"/>
+                </node>
+            </children>
+        </node>
+    </children>
+</node>
+...
+```
+
+Since we want to add a subclass to the Paladin class, this is where we would do it. This means modifying this entry to include our subclass. We will have to copy the exact node as is first, this is very important. For example, if you were to forget to include `Proficiency(HeavyArmor)` in `Boosts`, you would have overwritten the base games Paladin file and it wouldn't have proficiency in heavy armor anymore! If we edit something that exists in the game, we should still be retaining all the other information in the node aside from what we are changing to avoid altering unnecessary things when we try to modify something. Lets carefully add a new subclass node in the progression node.
+
+PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Progressions\Progressions.lsx
+```
+...
+<node id="Progression">
+    <attribute id="Boosts" type="LSString" value="ProficiencyBonus(SavingThrow,Wisdom);ProficiencyBonus(SavingThrow,Charisma);Proficiency(LightArmor);Proficiency(MediumArmor);Proficiency(HeavyArmor);Proficiency(Shields);Proficiency(SimpleWeapons);Proficiency(MartialWeapons);ActionResource(LayOnHandsCharge,3,0);ActionResource(ChannelOath,1,0)"/>
+    <attribute id="Level" type="uint8" value="1"/>
+    <attribute id="Name" type="LSString" value="Paladin"/>
+    <attribute id="ProgressionType" type="uint8" value="0"/>
+    <attribute id="Selectors" type="LSString" value="SelectSkills(627af380-2bbb-4a9f-9571-5ec781a6daf4,2);AddSpells(fb407d81-3a05-46f1-9153-0fb27dce95b6,,,,AlwaysPrepared)"/>
+    <attribute id="TableUUID" type="guid" value="ba2afe85-acba-4ea1-a238-2b4543f47821"/>
+    <attribute id="UUID" type="guid" value="b60618d1-c262-42b5-9fdd-2c0f7aa5e5af"/>
+    <children>
+        <node id="SubClasses">
+            <children>
+                <node id="SubClass">
+                    <attribute id="Object" type="guid" value="b36d247e-d39f-4ae9-9476-3ec315c55789"/>
+                </node>
+                <node id="SubClass">
+                    <attribute id="Object" type="guid" value="1c761ad0-6f5f-409e-ac1d-ddf6f85c1fc4"/>
+                </node>
+                <node id="SubClass">
+                    <attribute id="Object" type="guid" value="ba092169-d736-49e5-b599-2385de6d6069"/>
+                </node>
+            </children>
+        </node>
+    </children>
+</node>
+...
+```
+
+Remember the uuid that goes here the one I generated for uuid in my classdescriptions node for the subclass. Note that I retained all the other information in the file, including the subclasses that exist already. Also, lets not forget to add our actual progression node for our subclass. Quick and easy, dont forget to use the progressiontableid you generated in classdescriptions. Here is the whole file.
+
+PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Progressions\Progressions.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="4" build="444"/>
+  <region id="Progressions">
+    <node id="root">
+      <children>
+        <node id="Progression">
+            <attribute id="Boosts" type="LSString" value="ProficiencyBonus(SavingThrow,Wisdom);ProficiencyBonus(SavingThrow,Charisma);Proficiency(LightArmor);Proficiency(MediumArmor);Proficiency(HeavyArmor);Proficiency(Shields);Proficiency(SimpleWeapons);Proficiency(MartialWeapons);ActionResource(LayOnHandsCharge,3,0);ActionResource(ChannelOath,1,0)"/>
+            <attribute id="Level" type="uint8" value="1"/>
+            <attribute id="Name" type="LSString" value="Paladin"/>
+            <attribute id="ProgressionType" type="uint8" value="0"/>
+            <attribute id="Selectors" type="LSString" value="SelectSkills(627af380-2bbb-4a9f-9571-5ec781a6daf4,2);AddSpells(fb407d81-3a05-46f1-9153-0fb27dce95b6,,,,AlwaysPrepared)"/>
+            <attribute id="TableUUID" type="guid" value="ba2afe85-acba-4ea1-a238-2b4543f47821"/>
+            <attribute id="UUID" type="guid" value="b60618d1-c262-42b5-9fdd-2c0f7aa5e5af"/>
+            <children>
+                <node id="SubClasses">
+                    <children>
+                        <node id="SubClass">
+                            <attribute id="Object" type="guid" value="b36d247e-d39f-4ae9-9476-3ec315c55789"/>
+                        </node>
+                        <node id="SubClass">
+                            <attribute id="Object" type="guid" value="1c761ad0-6f5f-409e-ac1d-ddf6f85c1fc4"/>
+                        </node>
+                        <node id="SubClass">
+                            <attribute id="Object" type="guid" value="ba092169-d736-49e5-b599-2385de6d6069"/>
+                        </node>
+                    </children>
+                </node>
+            </children>
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="1"/>
+          <attribute id="Name" type="LSString" value="PaladinOfTheCosmicOrder"/>
+          <attribute id="ProgressionType" type="uint8" value="1"/>
+          <attribute id="Selectors" type="LSString" value=""/>
+          <attribute id="TableUUID" type="guid" value="d7f05d6e-a3df-4a68-8438-db3edca3f7bf"/>
+          <attribute id="UUID" type="guid" value="69ed8e46-6896-45f9-a2e8-abda4dc0350c"/>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
+
