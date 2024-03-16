@@ -18,9 +18,6 @@ When we create a class, most of what we do is new. A new parent classdescription
     <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Modification#classdescriptionslsx">ClassDescriptions.lsx</a></li>
     <li>
         <a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Modification#progressionslsx">Progressions.lsx</a>
-        <ul>
-            <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Modification#progressiondescriptionslsx">ProgressionDescriptions.lsx</a></li>
-        </ul>
     </li>
 </ul>
 </details>
