@@ -65,16 +65,16 @@ Lets set up our initial folder for our mod. Im going to breeze through this sect
       * Content :
          * UI :
             * [PAK]_UI :
-               * _merged.lsx (i think merged.lsx works as well?) : <br>
-   *Game :
+               * _merged.lsx (i think merged.lsx works as well?) : 
+   * Game :
       * GUI :
          * Assets :
             * Tooltips :
                * Icons :
                * ItemIcons :
-            * ControllerUIIcons : <br>
-               *skills_png : <br>
-               *items_png :
+            * ControllerUIIcons : 
+               * skills_png : 
+               * items_png :
 
 *<sub>If you are unsure about how to make the xml or lsx files, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name. When you convert via the converter app, make sure you specify the file name and extension</sub>
 
