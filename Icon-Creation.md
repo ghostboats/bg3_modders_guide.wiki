@@ -25,7 +25,7 @@ This guide is intended to help you create and work with different types of icons
 <ul>
     <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#skill-icons">Skill Icons</a></li>
     <li>
-        <a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#item-iconss">Item Icons</a>
+        <a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#item-icons">Item Icons</a>
     </li>
 </ul>
 </details>
@@ -86,9 +86,9 @@ Lets set up our initial folder for our mod. Im going to breeze through this sect
 
 # Add a controller icon[⬆️](#goals)
 
-Skill Icons
+## Skill Icons
 
-## Item Iconss
+## Item Icons
 
 # Add a hotbar icon[⬆️](#goals)
 
