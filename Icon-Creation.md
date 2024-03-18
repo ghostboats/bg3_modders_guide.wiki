@@ -99,3 +99,6 @@ Lets set up our initial folder for our mod. Im going to breeze through this sect
 ## _merged.lsx
 
 *Completed by 3/18
+
+
+Seems like a shameless plug but ive simplified the atlas creation process in my vs code extension which really helps make the icon process at bit easier. If you download it [here](https://www.nexusmods.com/baldursgate3/mods/6574/) from nexus or searching it in views->extensions->bg3, you will be able to convert pngs to dds and vice versa, resize pngs/dds images to correct sizes required for the game, as well as autogenerate your atlas with your icons on them and its corresponding atlas map for it.
