@@ -11,7 +11,7 @@ This guide is intended to help you create and work with different types of icons
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#add-a-tooltip-icon%EF%B8%8F">Add a tooltip icon</a></summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#get-an-icon-to-use%EF%B8%8F">Get an icon to use</a></summary>
 <ul>
     <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#spell-icons">Spell Icons</a></li>
     <li>
@@ -175,9 +175,8 @@ data "TargetEffect" "1dcca477-79be-4e15-bb70-8680a6dc49e5"
 I did these 4 files really fast but if you followed my other guides it shouldn't be too confusing. I don't want to cover it anyways since this guide focuses on icons, not spells or passives to a class. If you want to see that, go view the class guide I have uploaded. Anyways, we now passives/spells that we can attach an icon to. At the moment since I copied everything from oath of ancients and just changed handles, uuids, and names, we still have the oath of ancients icons for those things. Let's finally get started with altering icons.
 
 
-# Add a tooltip icon[⬆️](#goals)
-Get an icon to use
-We have the groundwork for our icon but we havent actually made an icon to use yet. If you are so artistically inclined, you can always make your own. Plenty of good free editing software to use for it, ranging in simplicity from ms paint to gimp. I suck at art so im going to make an icon using dall-e. Lets quickly as it to generate an icon related to my subclass. Obviously, it will look a bit different from base game stuff if you do it this way but im trying to show you how to add icons to stuff, not show you how to make good high quality icons 😝. Let work with the passive icon first, Oath_Cosmics_Tenents. 
+# Get an icon to use[⬆️](#goals)
+We have the groundwork for our icon but we haven't actually made an icon to use yet. If you are so artistically inclined, you can always make your own. Plenty of good free editing software to use for it, ranging in simplicity from MS paint to gimp. I suck at art so I'm going to make an icon using Dall-e. Lets quickly as it to generate an icon related to my subclass. Obviously, it will look a bit different from base game stuff if you do it this way but I'm trying to show you how to add icons to stuff, not show you how to make good high-quality icons 😝. Let work with the passive icon first, Cosmics_The_Scale_Of_Everything. (Oath_Cosmics_Tenents I added because all the paladin subclasses have an oath tenets passive, I figured I should keep it consistent a bit. They all share the same icon so I won't be changing this one). I may expand on this later to show more options to make a icon which is why I have this header here in case I add sub headers to explain.
 
 ## Spell Icons
 
