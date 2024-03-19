@@ -1,5 +1,5 @@
-Last update: 3/16 Item Creation Updated/Completed, Class Modification Created/Completed
-<br>Upcoming: Icon Creation guide by 3/18
+Last update: 3/19 Icon creation setup is ready, switching to using palading of cosmic order since its cool
+<br>Upcoming: Icon Creation guide by 3/19
 
 Welcome to the bg3_modders_guide wiki! Please follow the links on the right sidebar for guides/information!
 
