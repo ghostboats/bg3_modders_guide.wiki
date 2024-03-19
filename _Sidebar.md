@@ -17,7 +17,3 @@
       <li><a href="https://www.nexusmods.com/baldursgate3/mods/6574">My vscode extension for bg3 modding</a></li>
 </ul>
 </details>
-
-
-
-. [FOLLOW ALONG FOR FULL SCALE MOD (IN PROGRESS, NOT FOR BEGGINERS)](https://github.com/ghostboats/bg3_modders_guide/wiki/ALL-ENCOMPASSING-FOLLOW-ALONG-GUIDE)
