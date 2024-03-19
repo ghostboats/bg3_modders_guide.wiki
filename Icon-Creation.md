@@ -143,8 +143,8 @@ data "SpellProperties" "RegainHitPoints(ClassLevel(Paladin)+Cause.CharismaModifi
 data "AreaRadius" "3"
 data "TargetConditions" "not Enemy() and not Dead() and not Tagged('UNDEAD') and not Tagged('CONSTRUCT') and Character() "
 data "Icon" "Action_Paladin_HealingRadiance"
-data "DisplayName" "hbab5946eg8740g4466g98a2g004ef00cfba3;1"
-data "Description" "h7792b966gf7b8g4a36g82a7g8357ae633290;3"
+data "DisplayName" "h350ba5243dbb4b3aabfcd6ad0acc1645a523"
+data "Description" "hfef1fb8574c34137945a9a0e1891b3938bee"
 data "DescriptionParams" "RegainHitPoints(ClassLevel(Paladin)+Cause.CharismaModifier+ProficiencyBonus);"
 data "TooltipDamageList" "RegainHitPoints(ClassLevel(Paladin)+Cause.CharismaModifier+ProficiencyBonus)"
 data "TooltipStatusApply" "ApplyStatus(HEALING_RADIANCE,100,1)"
@@ -161,6 +161,8 @@ data "PrepareEffect" "f719faf1-83e7-4407-a2f2-0880e26f9ca5"
 data "CastEffect" "a851aded-d542-482c-81ea-aa807d8b630f"
 data "TargetEffect" "1dcca477-79be-4e15-bb70-8680a6dc49e5"
 ```
+
+*Dont forget to link your uuids and handles folks!
 
 I did these 3 files really fast but if you followed my other guides it shouldn't be too confusing. I don't want to cover it anyways since this guide focuses on icons, not spells or passives to a class. If you want to see that, go view the class guide I have uploaded. Anyways, we now passives/spells that we can attach an icon to. At the moment since I copied everything from oath of ancients and just changed handles, uuids, and names, we still have the oath of ancients icons for those things. Let's finally get started with altering icons.
 
