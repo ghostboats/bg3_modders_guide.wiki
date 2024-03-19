@@ -82,14 +82,14 @@ Lets set up our initial folder for our mod. Im going to breeze through this sect
 In order to add icons, we need to have things that could have icons attached to them! Let's quickly add in some base spells, passives, etc so we can add icons to them. Its more of a setup step so going to go through this quickly. Understanding the stuff outside of icon related matters isn't important here. Essentially, what I did to get things ready for icon addition is take the level 1 passive and spell the oath of ancients subclass gets and changed the names and handles to better fit my subclass. I didnt actually change what the spells and passives do, I dont care about that here like I said. Icons only.
 
 ### Progressions.lsx
-Here is my newly updated progressions entry node for my subclass. Note the added passive and spell as well as the new name..
+Here is my newly updated progressions entry node for my subclass. Note the added passives and spell as well as the new name.
 PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Progressions\Progressions.lsx
 ```
 ...
 <node id="Progression">
   <attribute id="Level" type="uint8" value="1"/>
   <attribute id="Name" type="LSString" value="PaladinOfTheCosmicOrder"/>
-  <attribute id="PassivesAdded" type="LSString" value="Oath_Cosmics_Tenents"/>
+  <attribute id="PassivesAdded" type="LSString" value="Oath_Cosmics_Tenents;Cosmics_The_Scale_Of_Everything"/>
   <attribute id="ProgressionType" type="uint8" value="1"/>
   <attribute id="Selectors" type="LSString" value="AddSpells(0895375b-2f7a-48dd-8318-619ddfc0f8db,,,,AlwaysPrepared)"/>
   <attribute id="TableUUID" type="guid" value="d7f05d6e-a3df-4a68-8438-db3edca3f7bf"/>
@@ -99,13 +99,21 @@ PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Progressions\Progressions
 ```
 
 ### Passive.txt
-I added the Oath_Ancients_Tenents passive like I said and simply changed the handles and entry name.
+I added the Oath_Ancients_Tenents passive like I said and simply changed the handles and entry name. I also added my passive that I want to actually change, Cosmics_The_Scale_Of_Everything.
 PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Stats\Generated\Data\Passive.txt
 ```
 new entry "Oath_Cosmics_Tenents"
 type "PassiveData"
 data "DisplayName" "h3165b913b2044509b6371cf19e9a3ae32g22"
 data "Description" "ha70437670a164c4c9c9442af60639723155e"
+data "ExtraDescription" "h875a4e75g1623g490agbe57g1f7c561b4989;2"
+data "Icon" "Action_DivineIntervention_Weapon"
+data "Properties" "Highlighted"
+
+new entry "Cosmics_The_Scale_Of_Everything"
+type "PassiveData"
+data "DisplayName" "h9c2f5a247fc54f87b8fde47c5ea8af5b60f8"
+data "Description" "h5eec7660ad2c45b5bf4045b168cd90f7c360"
 data "ExtraDescription" "h875a4e75g1623g490agbe57g1f7c561b4989;2"
 data "Icon" "Action_DivineIntervention_Weapon"
 data "Properties" "Highlighted"
@@ -133,7 +141,7 @@ PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Lists\SpellLists.lsx
 ```
 
 ### Spell_Shout.txt
-And finally lets make the spell that we just put in the spell list. I use the spell that oath of ancients has at level 1, Healing Radiance, and change the entry anme and handles for my use case for my cosmic subclass.
+And finally let's make the spell that we just put in the spell list. I use the spell that oath of ancients has at level 1, Healing Radiance, and change the entry anme and handles for my use case for my cosmic subclass.
 PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Stats\Generated\Data\Spell_Shout.txt
 ```
 new entry "Shout_UpholdBalance"
@@ -168,6 +176,8 @@ I did these 4 files really fast but if you followed my other guides it shouldn't
 
 
 # Add a tooltip icon[⬆️](#goals)
+Get an icon to use
+We have the groundwork for our icon but we havent actually made an icon to use yet. If you are so artistically inclined, you can always make your own. Plenty of good free editing software to use for it, ranging in simplicity from ms paint to gimp. I suck at art so im going to make an icon using dall-e. Lets quickly as it to generate an icon related to my subclass. Obviously, it will look a bit different from base game stuff if you do it this way but im trying to show you how to add icons to stuff, not show you how to make good high quality icons 😝. Let work with the passive icon first, Oath_Cosmics_Tenents. 
 
 ## Spell Icons
 
