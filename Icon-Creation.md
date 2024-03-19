@@ -11,11 +11,11 @@ This guide is intended to help you create and work with different types of icons
 </details>
 
 <details>
-<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#get-an-icon-to-use%EF%B8%8F">Get an icon to use</a></summary>
+<summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#apply-icons%EF%B8%8F">Apply Icons</a></summary>
 <ul>
-    <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#spell-icons">Spell Icons</a></li>
+    <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#tooltip-icons">Tooltip Icons</a></li>
     <li>
-        <a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#item-icons">Item Icons</a>
+        <a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#controller-icons">Controller Icons</a>
     </li>
 </ul>
 </details>
@@ -175,14 +175,35 @@ data "TargetEffect" "1dcca477-79be-4e15-bb70-8680a6dc49e5"
 I did these 4 files really fast but if you followed my other guides it shouldn't be too confusing. I don't want to cover it anyways since this guide focuses on icons, not spells or passives to a class. If you want to see that, go view the class guide I have uploaded. Anyways, we now passives/spells that we can attach an icon to. At the moment since I copied everything from oath of ancients and just changed handles, uuids, and names, we still have the oath of ancients icons for those things. Let's finally get started with altering icons.
 
 
-# Get an icon to use[⬆️](#goals)
-We have the groundwork for our icon but we haven't actually made an icon to use yet. If you are so artistically inclined, you can always make your own. Plenty of good free editing software to use for it, ranging in simplicity from MS paint to gimp. I suck at art so I'm going to make an icon using Dall-e. Let's quickly use it to generate an icon related to my subclass. Obviously, it will look a bit different from base game stuff if you do it this way but I'm trying to show you how to add icons to stuff, not show you how to make good high-quality icons 😝. Lets work with the passive icon first, Cosmics_The_Scale_Of_Everything. (Oath_Cosmics_Tenents I added because all the paladin subclasses have an oath tenets passive, I figured I should keep it consistent a bit. They all share the same icon so I won't be changing this one). I may expand on this later to show more options to make a icon which is why I have this header here in case I add sub headers to explain.
+# Apply Icons[⬆️](#goals)
+We have the groundwork for our icon but we haven't actually made an icon to use yet. If you are so artistically inclined, you can always make your own. Plenty of good free editing software to use for it, ranging in simplicity from MS paint to gimp. I suck at art so I'm going to make an icon using Dall-e. Let's quickly use it to generate an icon related to my subclass. Lets work with the passive icon first, Cosmics_The_Scale_Of_Everything. (Oath_Cosmics_Tenents I added because all the paladin subclasses have an oath tenets passive, I figured I should keep it consistent a bit. They all share the same icon so I won't be changing this one). I have already generated one via Dall-e, so I will quickly convert it to a more usable file since Dall-e gives me a webm. I simply opened the webm in paint and saved as a png. Then I opened the image in paint 3d. Using the magic eraser in paint 3d, I basically cut out my icon from the original so I can get rid of the extra background stuff. We want a transparent background so by cutting out the icon itself and copying it, delete everything, make the canvas transparent and then paste the cut icon. Save the new image but make sure to alter the ratio of the png (380x380 for tooltips, 144x144 for controller, 64x64 for hotbar) before you save. Now we need to convert the png to a .DDS (uppercase), you can do this using an online converter. Like before, multiple way to do this, I use my vscode extension to do this for me but if you don't want to use it, you could try this png converter site, https://convertio.co/png-dds/. 
 
-## Spell Icons
+## Tooltip Icons
+In case you didn't know already, tooltips are what you see when you hover over something in game to get more info, i.e. display the tooltip. The tooltip that pops up will have the icon that is referenced in the data/Passive.txt file. So let's take look at our Passive.txt file, specifically the data icon entry for `Cosmics_The_Scale_Of_Everything`. Like I said, I just copied the ancients information to make this data entry, so our icon is the icon for ancients. Lets change this now. The value inside here should be the name of the .DDS file you made, so in my case scale_of_everything_.DDS. Here is my entry now after the change to point to my icon. 
+PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Stats\Generated\Data\Passive.txt
+```
+...
+new entry "Cosmics_The_Scale_Of_Everything"
+type "PassiveData"
+data "DisplayName" "h9c2f5a247fc54f87b8fde47c5ea8af5b60f8"
+data "Description" "h5eec7660ad2c45b5bf4045b168cd90f7c360"
+data "ExtraDescription" "h875a4e75g1623g490agbe57g1f7c561b4989;2"
+data "Icon" "scale_of_everything"
+data "Properties" "Highlighted"
+```
 
-## Item Icons
+We are now pointing to the correct icon as you can see from `data "Icon" "scale_of_everything"`. However, we haven't actually placed our icon in the correct location for it to be used for tooltips. In our setup for modding earlier, we made a folder PaladinOfTheCosmicOrder\Public\Game\GUI\Assets\Tooltips\Icons. We will be placing our .DDS file in here (don't mistake for \ItemIcons). We should also put our png in here as well. I don't know if it matters but it's good for reference at least.
 
-# Add a controller icon[⬆️](#goals)
+Tooltip icons are pretty straightforward. We can launch the game now and should be able to see out icon when viewing the tooltip for our passive.
+Here it is! Wow much beauty, such style!
+![image](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/7171633e-78fe-49b4-a4e9-d7d3470cb6d3)
+
+But hang on! You can see that the icon shows on the tooltip but it doesn't show on the part I'm hovering to display the tooltip. Similarly, on CC you may have noticed where your passive is shown, shows the same icon:
+![image](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/218fca11-bce3-46be-b420-b9aa5a9d9326)
+
+As you can see, the passive The Scale Of Everything does appear but there is a weird icon there. That is a default icon the game puts if you have an error with your current one and it can't be read. We need to add our icon to another locations for it to appear here, for it to be registered as a controller icon.
+
+# Controller Icons[⬆️](#goals)
 
 ## Skill Icons
 
