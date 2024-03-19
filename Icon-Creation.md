@@ -201,9 +201,14 @@ Here it is! Wow much beauty, such style!
 But hang on! You can see that the icon shows on the tooltip but it doesn't show on the part I'm hovering to display the tooltip. Similarly, on CC you may have noticed where your passive is shown, shows the same icon:
 ![image](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/218fca11-bce3-46be-b420-b9aa5a9d9326)
 
-As you can see, the passive The Scale Of Everything does appear but there is a weird icon there. That is a default icon the game puts if you have an error with your current one and it can't be read. We need to add our icon to another locations for it to appear here, for it to be registered as a controller icon.
+As you can see, the passive The Scale Of Everything does appear but there is a weird icon there. That is a default icon the game puts if you have an error with your current one and it can't be read. We need to add our icon to other locations for them to appear in these locations.
 
-# Controller Icons[⬆️](#goals)
+## Controller Icons
+*I'm going to level with you here, I don't know what a controller icon is. But this should be the right way to set it up.
+Remember how I suggested you make a 144x144 png on top of the 380x380 for tooltip icons? Controller icons require 144x144 ratio. Assuming you made it when I mentioned it, all we need to do here is drag it to the correct folder, which we already made earlier in our setup for modding above. The folder we need to drop our .DDS and png into is PaladinOfTheCosmicOrder\Public\Game\GUI\Assets\ControllerUIIcons\skills_png.
+
+## Hotbar Icons
+The most important icons to add as well as being the most difficult. You are going to need a 64x64 version of your icon which you should have made earlier when I mentioned it. 
 
 ## Skill Icons
 
