@@ -6,7 +6,7 @@ This guide is intended to help you create and work with different types of icons
 <summary><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Class-Modification#setup-for-modding%EF%B8%8F">Setup For Modding</a></summary>
 <ul>
       <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#mod-folder-setup">Mod Folder Setup</a></li>
-      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#holder">Holder</a></li>
+      <li><a href="https://github.com/ghostboats/bg3_modders_guide/wiki/Icon-Creation#flesh-out-paladinofthecosmicorder-for-icon-addition">Flesh out PaladinOfTheCosmicOrder for icon addition</a></li>
 </ul>
 </details>
 
