@@ -78,6 +78,9 @@ Lets set up our initial folder for our mod. Im going to breeze through this sect
 
 *<sub>If you are unsure about how to make the xml or lsx files, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name. When you convert via the converter app, make sure you specify the file name and extension</sub>
 
+## Flesh out PaladinOfTheCosmicOrder for icon addition
+In order to add icons, we need to have things that could have icons attached to them! Lets quickly add in some base spells,passives, etc so we can add icons to them. Its more of a setup step so going to go through this quickly. Understanding the stuff outside of icon related matters isn't important here.
+
 # Add a tooltip icon[⬆️](#goals)
 
 ## Spell Icons
