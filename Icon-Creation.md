@@ -79,9 +79,91 @@ Lets set up our initial folder for our mod. Im going to breeze through this sect
 *<sub>If you are unsure about how to make the xml or lsx files, just open a text document and click save as. On the save as menu, change the "Save as type" option to "All types" and change the file name to your mod name. When you convert via the converter app, make sure you specify the file name and extension</sub>
 
 ## Flesh out PaladinOfTheCosmicOrder for icon addition
-In order to add icons, we need to have things that could have icons attached to them! Lets quickly add in some base spells,passives, etc so we can add icons to them. Its more of a setup step so going to go through this quickly. Understanding the stuff outside of icon related matters isn't important here.
+In order to add icons, we need to have things that could have icons attached to them! Let's quickly add in some base spells, passives, etc so we can add icons to them. Its more of a setup step so going to go through this quickly. Understanding the stuff outside of icon related matters isn't important here. Essentially, what I did to get things ready for icon addition is take the level 1 passive and spell the oath of ancients subclass gets and changed the names and handles to better fit my subclass. I didnt actually change what the spells and passives do, I dont care about that here like I said. Icons only.
 
-Coming 3/19
+### Progressions.lsx
+Here is my newly updated progressions entry node for my subclass. Note the added passive and spell as well as the new name..
+PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Progressions\Progressions.lsx
+```
+...
+<node id="Progression">
+  <attribute id="Level" type="uint8" value="1"/>
+  <attribute id="Name" type="LSString" value="PaladinOfTheCosmicOrder"/>
+  <attribute id="PassivesAdded" type="LSString" value="Oath_Cosmics_Tenents"/>
+  <attribute id="ProgressionType" type="uint8" value="1"/>
+  <attribute id="Selectors" type="LSString" value="AddSpells(0895375b-2f7a-48dd-8318-619ddfc0f8db,,,,AlwaysPrepared)"/>
+  <attribute id="TableUUID" type="guid" value="d7f05d6e-a3df-4a68-8438-db3edca3f7bf"/>
+  <attribute id="UUID" type="guid" value="69ed8e46-6896-45f9-a2e8-abda4dc0350c"/>
+</node>
+...
+```
+
+### Passive.txt
+I added the Oath_Ancients_Tenents passive like I said and simply changed the handles and entry name.
+PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Stats\Generated\Data\Passive.txt
+```
+new entry "Oath_Cosmics_Tenents"
+type "PassiveData"
+data "DisplayName" "h3165b913b2044509b6371cf19e9a3ae32g22"
+data "Description" "ha70437670a164c4c9c9442af60639723155e"
+data "ExtraDescription" "h875a4e75g1623g490agbe57g1f7c561b4989;2"
+data "Icon" "Action_DivineIntervention_Weapon"
+data "Properties" "Highlighted"
+```
+
+### SpellLists.lsx
+Like for my Passive.txt, I grabbed the related spell the ancients subclass gets and changed the comment, the spell name, and the uuid.
+PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Lists\SpellLists.lsx
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="3" revision="0" build="300"/>
+    <region id="SpellLists">
+        <node id="root">
+            <children>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Paladin Cosmics Spells level 1"/>
+                    <attribute id="Spells" type="LSString" value="Shout_UpholdBalance"/>
+                    <attribute id="UUID" type="guid" value="0895375b-2f7a-48dd-8318-619ddfc0f8db"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
+```
+
+### Spell_Shout.txt
+And finally lets make the spell that we just put in the spell list. I use the spell that oath of ancients has at level 1, Healing Radiance, and change the entry anme and handles for my use case for my cosmic subclass.
+PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Stats\Generated\Data\Spell_Shout.txt
+```
+new entry "Shout_UpholdBalance"
+type "SpellData"
+data "SpellType" "Shout"
+data "SpellProperties" "RegainHitPoints(ClassLevel(Paladin)+Cause.CharismaModifier+ProficiencyBonus);ApplyStatus(SELF,HEALING_RADIANCE,100,1)"
+data "AreaRadius" "3"
+data "TargetConditions" "not Enemy() and not Dead() and not Tagged('UNDEAD') and not Tagged('CONSTRUCT') and Character() "
+data "Icon" "Action_Paladin_HealingRadiance"
+data "DisplayName" "hbab5946eg8740g4466g98a2g004ef00cfba3;1"
+data "Description" "h7792b966gf7b8g4a36g82a7g8357ae633290;3"
+data "DescriptionParams" "RegainHitPoints(ClassLevel(Paladin)+Cause.CharismaModifier+ProficiencyBonus);"
+data "TooltipDamageList" "RegainHitPoints(ClassLevel(Paladin)+Cause.CharismaModifier+ProficiencyBonus)"
+data "TooltipStatusApply" "ApplyStatus(HEALING_RADIANCE,100,1)"
+data "TooltipPermanentWarnings" "662e013d-e5cb-4669-9a4b-771636b24aa2"
+data "CastSound" "Action_Cast_Paladin_HealingRadiance"
+data "TargetSound" "Action_Impact_Paladin_HealingRadiance"
+data "CastTextEvent" "Cast"
+data "UseCosts" "BonusActionPoint:1;ChannelOath:1"
+data "SpellAnimation" "83fb0115-57dd-4cce-ac40-87182b2865e2,,;,,;eb4f3d5f-6815-4ad5-a5af-870942af0863,,;ba5068a2-ed31-4b9a-87cc-be28edb9ad25,,;42014429-21fb-412d-bba6-0f8216f5e502,,;,,;43fa5e31-ad7e-47a9-9ca2-f6d40ba8e1cf,,;,,;,,"
+data "VerbalIntent" "Healing"
+data "SpellStyleGroup" "Class"
+data "HitAnimationType" "MagicalNonDamage"
+data "PrepareEffect" "f719faf1-83e7-4407-a2f2-0880e26f9ca5"
+data "CastEffect" "a851aded-d542-482c-81ea-aa807d8b630f"
+data "TargetEffect" "1dcca477-79be-4e15-bb70-8680a6dc49e5"
+```
+
+I did these 3 files really fast but if you followed my other guides it shouldn't be too confusing. I don't want to cover it anyways since this guide focuses on icons, not spells or passives to a class. If you want to see that, go view the class guide I have uploaded. Anyways, we now passives/spells that we can attach an icon to. At the moment since I copied everything from oath of ancients and just changed handles, uuids, and names, we still have the oath of ancients icons for those things. Let's finally get started with altering icons.
+
 
 # Add a tooltip icon[⬆️](#goals)
 
