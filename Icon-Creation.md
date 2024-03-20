@@ -211,7 +211,7 @@ Remember how I suggested you make a 144x144 png on top of the 380x380 for toolti
 The most important icons to add as well as being the most difficult. You are going to need a 64x64 version of your icon which you should have made earlier when I mentioned it. To get hotbar icons working, 3 files need to be create/adjusted:
 1) Icon Atlas: PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Assets\Textures\Icons\Icons_PaladinOfTheCosmicOrder.dds
 2) Icon Atlas Map: PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\GUI\Icons_Skills.lsx
-3) _merged.lsx: PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Content\UI\[PAK]_UI\_merged.lsf.lsx
+3) _merged.lsx: PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Content\UI\[PAK]_UI\_merged.lsx
 
 Lets go over each one, one by one.
 
@@ -223,6 +223,7 @@ Once this is complete, we will want to convert our png atlas back to .dds, the c
 
 ### Icon Atlas Map
 The icon atlas map is meant to identify/map the locations of your icons on the atlas. We have one icon on our Icons_PaladinOfTheCosmicOrder.dds and we need to define its location for the game to find it. Let's take a look at a generic icon atlas map.
+
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <save>
@@ -250,6 +251,54 @@ The icon atlas map is meant to identify/map the locations of your icons on the a
             <children>
                 <node id="IconUV">
                     <attribute id="MapKey" type="FixedString" value=""/>
+                    <attribute id="U1" type="float" value=""/>
+                    <attribute id="U2" type="float" value=""/>
+                    <attribute id="V1" type="float" value=""/>
+                    <attribute id="V2" type="float" value=""/>
+                </node>	
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value=""/>
+                    <attribute id="U1" type="float" value=""/>
+                    <attribute id="U2" type="float" value=""/>
+                    <attribute id="V1" type="float" value=""/>
+                    <attribute id="V2" type="float" value=""/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
+```
+
+The top part of the atlas map describes the atlas size, its icon sizes, as well as its path. 64x64 for our icons like I mentioned. If you downloaded the atlas from Loz, your atlas as a whole is 2048x2048. We also know the location of our atlas, Assets/Textures/Icons/Icons_PaladinOfTheCosmicOrder.dds. The section below that `<region id="IconUVList">` describes the actual location of icons on the atlas. This all scales based of what you set as your atlas size and your icon size but I'm going to assume you did as I did (64x64 and 2048x2048). Anyways, lets look at that first node, `<node id="IconUV">`. Inside it, we see U1, U2, V1, and V2. These are basically the edges of your icons location on the atlas. These values are determined by the size of your icon and your atlas size as a whole. If you followed 64x64 and 2048x2048 you shouldn't have a problem copying the U1,U2,V1, and V2 that I use here without having to do the math to figure out what you should place for them. Let's fill out the values we need and go over them:
+
+PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\GUI\Icons_Skills.lsx
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="0" revision="6" build="5" />
+    <region id="TextureAtlasInfo">
+        <node id="root">
+            <children>
+                <node id="TextureAtlasIconSize">
+                    <attribute id="Height" type="int64" value="64"/>
+                    <attribute id="Width" type="int64" value="64"/>
+                </node>
+                <node id="TextureAtlasPath">
+                    <attribute id="Path" type="LSString" value="Assets/Textures/Icons/Icons_PaladinOfTheCosmicOrder.dds"/>
+                    <attribute id="UUID" type="FixedString" value="5099f782-7207-403e-8914-1c2efc836a06"/>
+                </node>
+                <node id="TextureAtlasTextureSize">
+                    <attribute id="Height" type="int64" value="2048"/>
+                    <attribute id="Width" type="int64" value="2048"/>
+                </node>
+            </children>
+        </node>
+    </region>
+    <region id="IconUVList">
+        <node id="root">
+            <children>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="scale_of_everything"/>
                     <attribute id="U1" type="float" value="0.0"/>
                     <attribute id="U2" type="float" value="0.03125"/>
                     <attribute id="V1" type="float" value="0.0"/>
@@ -267,9 +316,63 @@ The icon atlas map is meant to identify/map the locations of your icons on the a
     </region>
 </save>
 ```
-The top part of the atlas map describes the atlas size, its icon sizes, as well as its path. 64x64 for our icons like I mentioned. If you downloaded the atlas from Loz, your atlas as a whole is 2048x2048. We also know the location of our atlas, Assets/Textures/Icons/Icons_PaladinOfTheCosmicOrder.dds. The section below that `<region id="IconUVList">` describes the actual location of icons on the atlas. This all scales based of what you set as your atlas size and your icon size but im going to assume you did as I did (64x64 and 2048x2048). Anyways, lets look at that first node, `<node id="IconUV">`. Inside it, we see U1, U2, v1, and v2. These are basically the edges of your icons location on the atlas. These values are determined by the size of your icon and your atlas size as a whole. If you followed 64x64 ad 2048x2048Lets fill out the values we need and I will explain best I can. 
-### _merged.lsx
 
+Lets go over the attributes I added.
+
+* **Height/Width (TextureAtlasIconSize)** : What the size of your icons are. You shouldn't be getting tricky with this, make your atlas 2048x2048 so you can simply have your icon sizes as 64. Its rare you would ever use anything other then 64 for height and width
+
+* **Path** : The path to the atlas. It should typically look like `Assets/Textures/Icons/Icons_MODNAME.dds`, so in my case mine will be `Icons_PaladinOfTheCosmicOrder.dds`
+
+* **UUID** : Generate a new uuid for this. This uuid will also be used in your _merged file later so save enter your new uuid and save it for later. I generated 5099f782-7207-403e-8914-1c2efc836a06.
+
+* **Height/Width (TextureAtlasTextureSize)** : As long as you downloaded Kaz's blank .dds file, it should be 2048x2048.
+
+* **MapKey** : This is your reference to the icon. It should match the value you have for your entry in your data icon field in your Passive.txt (or whatever data file you have named your icon in. If you remember, I had min as `data "Icon" "scale_of_everything"` so i used scale_of_everything for my mapkey.
+
+* **U1/V1/U2/V2** : Like I mentioned above, these are the edges of your icon in relation to the atlas. You could use math and figure out each one or if you followed what I said and did 64 x 64 icons and 2048 x 2048 atlas, you can copy and paste most peoples since your bounds should be the same.
+
+* We only are adding one icon here, but I have two entries for IconUV. I can leave that alone for now without any issues. Id rather it be there for future use then now.
+
+### _merged.lsx
+If you have been modding other bg3 files you have probably seen a _merged file already. This one isn't as large thankfully. Here is an example of the file but with the changes for my mod.
+
+PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Content\UI\[PAK]_UI\_merged.lsx
+```
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="4" revision="4" build="602" />
+	<region id="TextureBank">
+		<node id="TextureBank">
+			<children>
+				<node id="Resource">
+					<attribute id="ID" type="FixedString" value="5099f782-7207-403e-8914-1c2efc836a06" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="PaladinOfTheCosmicOrder" />
+					<attribute id="SRGB" type="bool" value="True" />
+					<attribute id="SourceFile" type="LSString" value="Public/PaladinOfTheCosmicOrder/Assets/Textures/Icons/Icons_PaladinOfTheCosmicOrder.dds" />
+					<attribute id="Streaming" type="bool" value="True" />
+					<attribute id="Template" type="FixedString" value="Icons_Items" />
+					<attribute id="Type" type="int32" value="0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855873" />
+				</node>
+			</children>
+		</node>
+	</region>
+</save>
+```
+You will keep a few of these attributes the same but let's go over what I changed.
+
+* **ID** : Rememeber that uuid I mentioned to save from the atlas map? We will place that here for id. 
+
+* **Name** : Change this to the name of your mod.
+
+* **SourceFile** : This will be the path to your dds atlas. It should start from Public. Mentioning that because in our atlas map when we described out atlas path we started from Assets.
+
+
+and just like that, we can now see out icon in CC and ingame locations that arent the tooltip!
+![image](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/94bc918f-b237-4de8-b6f9-baa940015c6d)
+
+![image](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/6de99891-f0de-4193-80f2-026ce802c983)
 
 
 
