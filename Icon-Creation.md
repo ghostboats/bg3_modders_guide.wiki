@@ -216,8 +216,14 @@ The most important icons to add as well as being the most difficult. You are goi
 Lets go over each one, one by one.
 
 ### Icon Atlas
+Your icon atlas will be a sheet of all your sprites/icons you are using. Basically, it's like putting them in a row so another file (the icon atlas map) can then find it and use it. There are a few ways to apply your icon to an atlas. When I first started, I used [Loz's guide that he posted on discord](https://discord.com/channels/98922182746329088/1161812332721209354) to learn and used the blank atlas he provided on his initial discord post/guide so I will show that method first here. This is also valuable because Loz has posted generic background the game uses for icons so if you want to get more indepth you can add these to your icons with a bit of image editing to have a more authentic look. I suggest you vist the link and get the blank atlas from him at least to follow along and make your own icon atlas from it. Anyways, I downloaded the empty icon atlas Loz provided and converted it to a png using a converter again. Then I used paint 3d to open it as well as my icon. I copied and pasted my icon to the top left of the icon atlas. It looks a bit like this for reference (did you remember to make them 64x64, they don't always need to be but for the atlas we are using from Loz, 64 is the way. Your hotbar icon size scales with your atlas size):
+![image](https://github.com/ghostboats/bg3_modders_guide/assets/106226990/1ba0d818-a16c-441d-862e-07a87ab458b1)
+
+Once this is complete, we will want to convert our png atlas back to .dds, the casing matters so make sure its not upper case like the other .DDS files we have made. The proper name should be Icons_{ModName}.dds so in my case its Icons_PaladinOfTheCosmicOrder.dds. Like I mentioned above, move this file to PaladinOfTheCosmicOrder\Public\PaladinOfTheCosmicOrder\Assets\Textures\Icons\Icons_PaladinOfTheCosmicOrder.dds.
 
 ### Icon Atlas Map
+The icon atlas map is meant to identify/map the locations of your icons on the atlas. We have one icon on our Icons_PaladinOfTheCosmicOrder.dds and we need to define its location for the game to find it. Let's take a look at a generic icon atlas map.
+
 
 ### _merged.lsx
 
