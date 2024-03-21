@@ -1,5 +1,5 @@
-Last update: 3/19 Icon creation setup is ready, switching to using palading of cosmic order since its cool
-<br>Upcoming: Icon Creation guide by 3/19
+Last update: 3/20 Icon creation guide complete
+<br>Upcoming: No idea yet? Maybe hiatus while I figure out something to do unless someone suggests something.
 
 Welcome to the bg3_modders_guide wiki! Please follow the links on the right sidebar for guides/information!
 
